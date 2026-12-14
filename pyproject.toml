@@ -10,7 +10,7 @@ license = "MIT"
 license-files = ["LICENSE"]
 description = "Local npm and PyPI inventory vulnerability scanner with reproducible evidence"
 requires-python = ">=3.13"
-dependencies = ["packaging==25.0", "semver==3.0.4", "packageurl-python==0.17.6"]
+dependencies = ["packaging==25.0", "semver==3.1.3", "packageurl-python==0.17.6"]
 
 # PostgreSQL is a service-stage dependency: the CLI and the report pipeline stay
 # importable without it, and tests skip the database cases when it is missing.

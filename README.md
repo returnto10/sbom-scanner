@@ -2,7 +2,7 @@
 
 SBOM Scanner 从 npm 锁文件和 PyPI 依赖清单中提取组件，查询 OSV 公告，并按版本范围判断哪些依赖受影响。每次扫描都保留输入指纹和公告快照，便于离线复核、比较升级前后的变化，以及在 CI 中区分漏洞命中和扫描不完整。
 
-[安装与扫描](#安装与扫描) · [离线重放](#离线重放) · [本机服务](#本机服务) · [评测方法](docs/evaluation.md) · [安全说明](SECURITY.md)
+**[打开网页版](https://returnto10.github.io/sbom-scanner/)** · [安装与扫描](#安装与扫描) · [离线重放](#离线重放) · [本机服务](#本机服务) · [评测方法](docs/evaluation.md) · [安全说明](SECURITY.md)
 
 | 功能 | 支持范围 |
 |---|---|
@@ -10,7 +10,17 @@ SBOM Scanner 从 npm 锁文件和 PyPI 依赖清单中提取组件，查询 OSV 
 | 影响判定 | 受影响、不受影响、无法判定。未查询和查询失败单独记录 |
 | 报告导出 | JSON、单文件 HTML、SARIF 2.1.0、CycloneDX 1.6 |
 | 历史与证据 | 扫描指纹、原始响应快照、离线重放、基线差分 |
-| 运行方式 | 独立 CLI，或带 PostgreSQL 的本机 API 与多进程任务队列 |
+| 运行方式 | 浏览器、本机 CLI，或带 PostgreSQL 的本机 API 与多进程任务队列 |
+
+## 浏览器与 Windows 启动
+
+1. 在[网页版](https://returnto10.github.io/sbom-scanner/)输入有权扫描的公开仓库首页链接，指定默认分支中的清单路径，如 `frontend/package-lock.json` 或 `requirements.txt`。私有项目可选择本地清单。每次处理一份文件，最大 8 MiB。
+2. 默认只生成清单。确认依赖可公开后，勾选「查询 OSV 漏洞公告」并点击「开始扫描」。可下载 JSON、HTML、SARIF、CycloneDX。覆盖不完整时请查看诊断。
+3. 在「历史记录」中选择基线，再扫描升级后的清单。默认只保留当前页面的结果。勾选保存后，报告留在当前浏览器的站点存储中，最多 10 条。报告可能含包名和路径，敏感数据请使用本机 CLI。
+
+Windows 用户也可解压完整源码并双击 [Start-SBOM.cmd](Start-SBOM.cmd)。需要 Python 3.13，首次构建下载并校验浏览器运行时和依赖。服务只绑定 `127.0.0.1:8787`，关闭终端即可停止。网页版无需本机安装 Python。
+
+网页使用独立 Worker 中的 Pyodide 运行本项目的 Python 扫描核心。GitHub Pages 只提供静态文件。仓库路径直接请求 GitHub，授权查询直接访问 OSV，未部署接收清单的后台。原始证据在任务结束时释放，长期留证和离线重放使用 CLI。
 
 ## 安装与扫描
 
@@ -19,7 +29,7 @@ SBOM Scanner 从 npm 锁文件和 PyPI 依赖清单中提取组件，查询 OSV 
 ```powershell
 git clone https://github.com/returnto10/sbom-scanner.git
 Set-Location sbom-scanner
-py -3.13 -m venv .venv
+python -m venv .venv
 .venv/Scripts/python.exe -m pip install -e .
 .venv/Scripts/sbom-scanner.exe scan --help
 ```
@@ -121,6 +131,10 @@ curl.exe -s http://127.0.0.1:8765/healthz
 **安全边界**　API 未提供用户鉴权，仅供可信本机使用。请保持回环地址绑定。私有 Git 凭据通过 worker 的 `SBOM_GIT_TOKEN` 注入，仅用于 `SBOM_GIT_HOST` 指定主机的 HTTPS 443 端口，默认主机为 `github.com`。不要把凭据写入 URL 或提交到仓库。
 
 ## 开发与验证
+
+主分支推送后，[依赖工作流](.github/workflows/dependencies.yml) 独立检查本仓库 npm 锁文件和 Python 直接运行依赖，只允许外发[已审核的公开包名](.github/public-packages.txt)。在 Actions → Dependency scan 的运行页下载 `dependency-reports`，报告保留 7 天。命中、未查询、未知或查询失败会令该任务失败。单独的依赖图缺失以部分覆盖警告呈现，原 CLI 退出码保持不变。
+
+主分支 CI 成功后，[Pages 工作流](.github/workflows/pages.yml) 构建并部署 `dist/site`。首次需在 Settings → Pages → Source 选择 GitHub Actions。也可在 Actions → Pages 手动运行。开发者可用 `python tools/build_web.py --serve` 启动本机页面，使用 Node.js 22 执行 `node --test tests/browser_inputs.mjs` 验证输入边界。
 
 ```powershell
 .venv/Scripts/python.exe -m pip install -r requirements-dev.txt

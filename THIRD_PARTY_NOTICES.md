@@ -34,4 +34,6 @@
 
 ## 运行与开发工具
 
+网页版同时分发未改动的 [Pyodide 0.29.3 运行时](https://github.com/pyodide/pyodide/tree/0.29.3)（[MPL-2.0](third_party/licenses/mpl.txt)）和其中的 [CPython](third_party/licenses/cpython.txt)。原始代码见对应上游发布版本。浏览器归档 scanner.zip 保留了 [packaging](https://github.com/pypa/packaging)、[semver](https://github.com/python-semver/python-semver) 和 [packageurl-python](https://github.com/package-url/packageurl-python) 的署名与许可文件或源码注释。本项目网页源码随仓库提供，未修改以上库的实现。
+
 Python 依赖见 [pyproject.toml](pyproject.toml) 与 [开发依赖](requirements-dev.txt)。PostgreSQL、Node.js、npm 及其依赖由使用者按需安装，各自适用上游条款。Trellis 0.6.17 是独立开发工具，其 npm 包声明 AGPL-3.0-only。首次发布包只携带依赖声明、锁文件和项目自己的规范文档，不捆绑 Trellis 工具代码、生成的代理脚本或 node_modules。
