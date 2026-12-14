@@ -36,6 +36,8 @@ def batch(*items):
 
 
 class FakeTransport:
+    """FIFO script for sequential requests. Route parallel GETs by advisory ID."""
+
     def __init__(self, *responses):
         self.responses = list(responses)
         self.calls = []
@@ -102,7 +104,7 @@ class ScriptedDetailTransport:
         advisory_id = path.rsplit('/', 1)[-1]
         time.sleep(self.delays.get(advisory_id, 0))
         if advisory_id in self.failing:
-            raise HTTPError('x', 404, 'x', {}, None)
+            raise HTTPError('private-url', 404, 'secret', {}, None)
         return json.dumps(detail(advisory_id)).encode()
 
 
@@ -178,12 +180,13 @@ class OsvTests(unittest.TestCase):
         self.assertIn('withdrawn', json.loads(self.store.get(second.advisory_snapshots[0]).raw))
 
     def test_partial_keeps_successful_details(self):
-        fake = FakeTransport(page([summary(), summary('TEST-2')]), detail(),
-                             HTTPError('private-url', 404, 'secret', {}, None))
-        result = self.client(fake).fetch(self.public)
+        fake = ScriptedDetailTransport(['TEST-1', 'TEST-2'], failing={'TEST-2'})
+        result = self.client(fake, workers=2).fetch(self.public)
         self.assertEqual(result.status, 'partial')
         self.assertEqual(len(result.advisory_snapshots), 1)
-        self.assertNotIn('secret', str(result.diagnostics))
+        saved = self.store.get(result.advisory_snapshots[0])
+        self.assertEqual(json.loads(saved.raw)['id'], 'TEST-1')
+        self.assertEqual(result.diagnostics, ('detail_TEST-2: http_404',))
 
     def test_timeout_retry_bounded(self):
         fake = FakeTransport(URLError('secret'), TimeoutError(), page())
@@ -433,11 +436,15 @@ class BatchTests(unittest.TestCase):
         return tuple(Component(Ecosystem.NPM, name, version, source) for name, version in pairs)
 
     def test_one_request_covers_many_components(self):
-        fake = FakeTransport(batch([summary()], [], [summary('TEST-2')]), detail(), detail('TEST-2'))
+        advisories = {'a': ['TEST-1'], 'b': [], 'c': ['TEST-2']}
+        fake = RoutingTransport(vulns=advisories.__getitem__)
         items = self.components(('a', '1.0.0'), ('b', '2.0.0'), ('c', '3.0.0'))
-        results = self.client(fake).fetch_many(items)
+        results = self.client(fake, workers=2).fetch_many(items)
         self.assertEqual([r.package for r in results], [('npm', 'a'), ('npm', 'b'), ('npm', 'c')])
-        self.assertEqual([len(r.advisory_snapshots) for r in results], [1, 0, 1])
+        self.assertEqual([r.status for r in results], ['complete'] * 3)
+        ids = [[json.loads(self.store.get(key).raw)['id'] for key in r.advisory_snapshots]
+               for r in results]
+        self.assertEqual(ids, [['TEST-1'], [], ['TEST-2']])
         posts = [call for call in fake.calls if call[0] == 'POST']
         self.assertEqual(len(posts), 1)
         queries = posts[0][2]['queries']
