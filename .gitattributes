@@ -1,6 +1,11 @@
 * text=auto
 *.md text eol=lf
 *.json text eol=lf
+# Frozen inputs and benchmark indexes are hashed byte for byte, including CRLF.
+docs/validation/b5-demo-lock.json -text !eol whitespace=cr-at-eol
+docs/validation/c3-lock-b.json -text !eol whitespace=cr-at-eol
+benchmarks/manifest.json -text !eol whitespace=cr-at-eol
+benchmarks/fixtures/*/requests.json -text !eol whitespace=cr-at-eol
 *.jsonl text eol=lf
 *.py text eol=lf
 *.sh text eol=lf
