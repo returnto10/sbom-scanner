@@ -1,0 +1,6 @@
+{
+  "format": 1,
+  "releases_sha256": "afde67979aa380cf864c57a21320fd6cabb48202d2cd7060734fd65df45ad53e",
+  "prose": {"sha256":"e02525cb9c29daa3bb0c7024fe62a3fd717f2356462782bafed52ceeac47cea9","records":27,"cases":146},
+  "controls": {"sha256":"1a2fbbf934be0b3fca06c3ff8e992191e864619747b23b8f4239a4a06f0cedb4","records":12,"cases":49}
+}

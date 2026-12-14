@@ -1,0 +1,182 @@
+{
+  "schema": "sbom.d4-p2-evidence/v1",
+  "generated_at": "2026-12-13T08:09:12Z",
+  "database": {
+    "schema": "p2_543116ef"
+  },
+  "runner": {
+    "slots": 1,
+    "lease_seconds": 5,
+    "packages_per_job": 8,
+    "jobs": 4,
+    "empty_jobs": 3
+  },
+  "timing": {
+    "start_seconds": [
+      0.83,
+      0.77,
+      0.87
+    ],
+    "empty_cold_seconds": 2.53,
+    "empty_warm_seconds": 0.94,
+    "empty_saving_per_job": 0.8,
+    "cold_seconds": 12.25,
+    "warm_seconds": 10.19,
+    "saving_per_job_seconds": 0.69
+  },
+  "steps": [
+    {
+      "name": "a real child says \"ready\" in about a second",
+      "ok": true,
+      "detail": {
+        "seconds": [
+          0.83,
+          0.77,
+          0.87
+        ],
+        "median": 0.83
+      }
+    },
+    {
+      "name": "on a job with no work, a cold child costs a start and a warm one does not",
+      "ok": true,
+      "detail": {
+        "jobs": 3,
+        "cold_seconds": 2.53,
+        "warm_seconds": 0.94,
+        "cold_per_job_seconds": 0.84,
+        "warm_per_job_seconds": 0.31,
+        "saving_per_job_measured": 0.8,
+        "start_cost_measured_directly": 0.83
+      }
+    },
+    {
+      "name": "four jobs, a child each: one pid per job",
+      "ok": true,
+      "detail": {
+        "pids": [
+          "12840",
+          "41320",
+          "11120",
+          "22080"
+        ],
+        "seconds": 12.25
+      }
+    },
+    {
+      "name": "the same four jobs on one child: one pid, four jobs",
+      "ok": true,
+      "detail": {
+        "pids": [
+          "38864",
+          "38864",
+          "38864",
+          "38864"
+        ],
+        "seconds": 10.19
+      }
+    },
+    {
+      "name": "reuse removes a start-up per job, and the two estimates agree",
+      "ok": true,
+      "detail": {
+        "cold_seconds": 12.25,
+        "warm_seconds": 10.19,
+        "cold_per_job_seconds": 3.06,
+        "warm_per_job_seconds": 2.55,
+        "saving_per_job_measured": 0.69,
+        "saving_on_an_empty_job": 0.8,
+        "start_cost_measured_directly": 0.83,
+        "ratio": 1.2,
+        "share_of_a_job": 0.22
+      }
+    },
+    {
+      "name": "a warmed child reaches the same conclusions as a cold one",
+      "ok": true,
+      "detail": {
+        "inputs": 4,
+        "conclusions_match": true,
+        "verdicts": {
+          "eeda7c8c": {
+            "unknown": 0,
+            "affected": 31,
+            "unscanned": 0,
+            "advisories": 31,
+            "components": 4,
+            "occurrences": 4,
+            "not_affected": 0,
+            "incomplete_lookups": 0
+          },
+          "055223f3": {
+            "unknown": 0,
+            "affected": 60,
+            "unscanned": 0,
+            "advisories": 60,
+            "components": 6,
+            "occurrences": 6,
+            "not_affected": 0,
+            "incomplete_lookups": 0
+          },
+          "6914f5fd": {
+            "unknown": 0,
+            "affected": 42,
+            "unscanned": 0,
+            "advisories": 42,
+            "components": 7,
+            "occurrences": 7,
+            "not_affected": 0,
+            "incomplete_lookups": 0
+          },
+          "81e426bd": {
+            "unknown": 0,
+            "affected": 45,
+            "unscanned": 0,
+            "advisories": 45,
+            "components": 8,
+            "occurrences": 8,
+            "not_affected": 0,
+            "incomplete_lookups": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "a job that timed out gets a fresh child, and the next job still runs",
+      "ok": true,
+      "detail": {
+        "timed_out": {
+          "state": "queued",
+          "error": "scan_timeout"
+        },
+        "next": {
+          "state": "succeeded"
+        },
+        "pids_of_successful_jobs": [
+          "45720"
+        ],
+        "seconds": 22.82,
+        "note": "one pid here means the survivor ran on its own child"
+      }
+    },
+    {
+      "name": "killing the worker still stops the reused child mid-scan",
+      "ok": true,
+      "detail": {
+        "seconds_to_running": 0.75,
+        "objects_while_running": 1,
+        "objects_at_kill": 1,
+        "objects_two_seconds_later": 1
+      }
+    },
+    {
+      "name": "no reader thread outlived the pools that made it",
+      "ok": true,
+      "detail": {
+        "threads_before": 1,
+        "threads_after": 1
+      }
+    }
+  ],
+  "ok": true
+}

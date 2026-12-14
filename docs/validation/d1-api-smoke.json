@@ -1,0 +1,121 @@
+{
+  "base": "http://127.0.0.1:8765",
+  "lockfile": "docs/validation/d1-demo-lock.json",
+  "scan_id": "d0787be03fe068281f4957b3fb68d9889de69ce3324739b50d424b069fc87450",
+  "steps": [
+    {
+      "step": "healthz",
+      "status": 200,
+      "elapsed_ms": 89.1,
+      "content_type": "application/json; charset=utf-8"
+    },
+    {
+      "step": "submit",
+      "status": 201,
+      "elapsed_ms": 3030.7,
+      "content_type": "application/json; charset=utf-8",
+      "location": "/v1/scans/d0787be03fe068281f4957b3fb68d9889de69ce3324739b50d424b069fc87450",
+      "id": "d0787be03fe068281f4957b3fb68d9889de69ce3324739b50d424b069fc87450",
+      "idempotent_replay": false,
+      "counts": {
+        "advisories": 6,
+        "affected": 6,
+        "components": 2,
+        "incomplete_lookups": 0,
+        "not_affected": 0,
+        "occurrences": 2,
+        "unknown": 0,
+        "unscanned": 0
+      },
+      "exit_code": 1,
+      "coverage": "complete"
+    },
+    {
+      "step": "get_summary",
+      "status": 200,
+      "elapsed_ms": 17.7,
+      "content_type": "application/json; charset=utf-8",
+      "id": "d0787be03fe068281f4957b3fb68d9889de69ce3324739b50d424b069fc87450",
+      "counts": {
+        "advisories": 6,
+        "affected": 6,
+        "components": 2,
+        "incomplete_lookups": 0,
+        "not_affected": 0,
+        "occurrences": 2,
+        "unknown": 0,
+        "unscanned": 0
+      },
+      "exit_code": 1,
+      "coverage": "complete"
+    },
+    {
+      "step": "download_json",
+      "status": 200,
+      "elapsed_ms": 32.3,
+      "content_type": "application/json; charset=utf-8"
+    },
+    {
+      "step": "download_html",
+      "status": 200,
+      "elapsed_ms": 19.1,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "step": "replay_same_body",
+      "status": 200,
+      "elapsed_ms": 32.9,
+      "content_type": "application/json; charset=utf-8",
+      "id": "d0787be03fe068281f4957b3fb68d9889de69ce3324739b50d424b069fc87450",
+      "idempotent_replay": true,
+      "counts": {
+        "advisories": 6,
+        "affected": 6,
+        "components": 2,
+        "incomplete_lookups": 0,
+        "not_affected": 0,
+        "occurrences": 2,
+        "unknown": 0,
+        "unscanned": 0
+      },
+      "exit_code": 1,
+      "coverage": "complete"
+    },
+    {
+      "step": "replay_other_body",
+      "status": 409,
+      "elapsed_ms": 16.6,
+      "content_type": "application/json; charset=utf-8",
+      "error_code": "idempotency_conflict"
+    },
+    {
+      "step": "invalid_name",
+      "status": 400,
+      "elapsed_ms": 2.0,
+      "content_type": "application/json; charset=utf-8",
+      "error_code": "invalid_name"
+    },
+    {
+      "step": "unparseable_input",
+      "status": 422,
+      "elapsed_ms": 2.6,
+      "content_type": "application/json; charset=utf-8",
+      "error_code": "invalid_json: lockfile"
+    },
+    {
+      "step": "unknown_scan",
+      "status": 404,
+      "elapsed_ms": 19.0,
+      "content_type": "application/json; charset=utf-8",
+      "error_code": "scan_not_found"
+    },
+    {
+      "step": "wrong_method",
+      "status": 405,
+      "elapsed_ms": 17.7,
+      "content_type": "application/json; charset=utf-8",
+      "allow": "POST",
+      "error_code": "method_not_allowed"
+    }
+  ]
+}

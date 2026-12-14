@@ -1,0 +1,11 @@
+{
+  "name": "sbom-development-tools",
+  "private": true,
+  "description": "Project-local AI workflow tooling; not the SBOM application runtime",
+  "scripts": {
+    "trellis": "trellis"
+  },
+  "devDependencies": {
+    "@mindfoldhq/trellis": "0.6.17"
+  }
+}

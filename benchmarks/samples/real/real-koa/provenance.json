@@ -1,0 +1,12 @@
+{
+  "id": "real-koa",
+  "url": "https://raw.githubusercontent.com/koajs/koa/2.14.2/package-lock.json",
+  "ref": "2.14.2",
+  "ref_kind": "tag",
+  "http_status": 200,
+  "fetched_at": "2026-12-13T09:03:02Z",
+  "sha256": "80a840fad7b22c4de60de2ea86b8db7499b4102c90491f759e9e975c86732cea",
+  "bytes": 417003,
+  "license": "MIT",
+  "license_status": "declared"
+}

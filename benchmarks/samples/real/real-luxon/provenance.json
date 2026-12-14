@@ -1,0 +1,12 @@
+{
+  "id": "real-luxon",
+  "url": "https://raw.githubusercontent.com/moment/luxon/3.4.4/package-lock.json",
+  "ref": "3.4.4",
+  "ref_kind": "tag",
+  "http_status": 200,
+  "fetched_at": "2026-12-13T09:03:00Z",
+  "sha256": "30e48abb40d829fc3c676441c05c03bdd9013abfcfd553c5849579ed6d03e7a1",
+  "bytes": 930047,
+  "license": "MIT",
+  "license_status": "declared"
+}

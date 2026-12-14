@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SBOM 扫描报告 · c3-lock-b.json</title>
+<style>
+:root {
+  --bg: #f6f7f9; --panel: #ffffff; --ink: #1a1d21; --muted: #626a73;
+  --line: #dfe3e8; --bad: #b42318; --bad-bg: #fef3f2; --ok: #067647;
+  --ok-bg: #ecfdf3; --warn: #b54708; --warn-bg: #fffaeb; --accent: #175cd3;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14171a; --panel: #1c2024; --ink: #e9edf1; --muted: #9aa4ae;
+    --line: #2d3339; --bad: #ff8f85; --bad-bg: #2a1614; --ok: #6ce9a6;
+    --ok-bg: #12251a; --warn: #fdb022; --warn-bg: #2a1f10; --accent: #84c5ff;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; padding: 32px 20px 64px; background: var(--bg); color: var(--ink);
+  font: 15px/1.6 -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; }
+main { max-width: 1080px; margin: 0 auto; }
+h1 { font-size: 26px; margin: 4px 0 6px; letter-spacing: -.01em; }
+h2 { font-size: 17px; margin: 36px 0 12px; }
+p { margin: 0; }
+.kicker { color: var(--muted); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; }
+.sub { color: var(--muted); font-size: 13px; }
+.meta { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px; margin-top: 20px; }
+.meta div { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+.meta dt { color: var(--muted); font-size: 12px; }
+.meta dd { margin: 2px 0 0; font-size: 14px; word-break: break-all; }
+.banner { margin-top: 20px; border-radius: 10px; padding: 12px 14px; border: 1px solid var(--line); }
+.banner.complete { background: var(--ok-bg); border-color: var(--ok); }
+.banner.partial { background: var(--warn-bg); border-color: var(--warn); }
+.banner strong { display: block; margin-bottom: 4px; }
+.banner ul { margin: 6px 0 0; padding-left: 20px; font-size: 13px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; margin-top: 20px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+.card b { display: block; font-size: 24px; line-height: 1.2; }
+.card span { color: var(--muted); font-size: 12px; }
+.card.bad b { color: var(--bad); }
+.card.warn b { color: var(--warn); }
+table { width: 100%; border-collapse: collapse; background: var(--panel);
+  border: 1px solid var(--line); border-radius: 10px; overflow: hidden; font-size: 13px; }
+th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { background: rgba(127, 127, 127, .07); font-size: 12px; color: var(--muted); font-weight: 600; }
+tr:last-child td { border-bottom: 0; }
+code { font: 12px/1.5 "Cascadia Mono", "SFMono-Regular", Consolas, monospace; }
+.tag { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 12px; white-space: nowrap; }
+.tag.bad { color: var(--bad); background: var(--bad-bg); }
+.tag.warn { color: var(--warn); background: var(--warn-bg); }
+.tag.ok { color: var(--ok); background: var(--ok-bg); }
+.tag.neutral { color: var(--muted); background: rgba(127, 127, 127, .12); }
+details { margin-top: 6px; }
+details summary { cursor: pointer; color: var(--muted); font-size: 12px; }
+details ul { margin: 6px 0 0; padding-left: 18px; }
+.empty { color: var(--muted); font-size: 13px; background: var(--panel);
+  border: 1px dashed var(--line); border-radius: 10px; padding: 16px; }
+.notes { color: var(--muted); font-size: 13px; }
+.notes li { margin-bottom: 4px; }
+footer { margin-top: 40px; color: var(--muted); font-size: 12px; border-top: 1px solid var(--line); padding-top: 12px; }
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="kicker">SBOM 依赖漏洞报告</p>
+<h1>c3-lock-b.json</h1>
+<p class="sub">在线扫描 · 2026-12-12T15:29:03Z · version 作用域</p>
+</header>
+<dl class="meta">
+<div><dt>输入 SHA-256</dt><dd><code>71f187604dc7f1fd4d1c31142bb485e4a8ea94d61a8b30a6c57332980dcb8e7a</code></dd></div>
+<div><dt>报告指纹</dt><dd><code>28ee93690ee0487a2a9597b49155689aa2afc860cb21dd7e1cdcbfd3a1783c4e</code></dd></div>
+<div><dt>结论摘要</dt><dd><code>943fbea33f70379cb8464e3fa7b7ee0388342a8ad4098aa3cf86761cbf94f6e4</code></dd></div>
+<div><dt>证据清单</dt><dd><code>435b8b3ed8cb9d5b6cd762260114b8f087563f4c763f4601b8920856bb7bc801</code></dd></div>
+</dl>
+<section class="banner complete"><strong>覆盖完整</strong><p>输入解析、候选查询与逐条判定全部完成，结论可当作完整集合使用。</p></section>
+<section class="cards"><div class="card "><b>4</b><span>组件</span></div><div class="card "><b>6</b><span>适配公告判定</span></div><div class="card bad"><b>6</b><span>受影响</span></div><div class="card warn"><b>0</b><span>无法判定</span></div><div class="card "><b>0</b><span>未查询</span></div></section>
+<h2>受影响与无法判定</h2>
+<p class="sub">共 6 条受影响、0 条无法判定、0 条判定为不受影响。</p>
+<table><thead><tr><th>判定</th><th>组件</th><th>公告</th><th>修复候选</th><th>安装位置</th><th>证据</th></tr></thead><tbody><tr><td><span class="tag bad">受影响</span></td><td><code>express</code> <span class="sub">4.17.1</span></td><td><code>GHSA-qw6h-vgh9-j6wx</code><br><span class="sub">matched_affected_data</span></td><td><code>4.20.0</code>、<code>5.0.0</code></td><td><code>node_modules/express</code></td><td><details><summary>证据 2 条</summary><ul><li><code>/affected/0/ranges/0: matched</code></li><li><code>/affected/1/ranges/0: not_matched</code></li></ul></details></td></tr><tr><td><span class="tag bad">受影响</span></td><td><code>express</code> <span class="sub">4.17.1</span></td><td><code>GHSA-rv95-896h-c2vc</code><br><span class="sub">matched_affected_data</span></td><td><code>4.19.2</code>、<code>5.0.0-beta.3</code></td><td><code>node_modules/express</code></td><td><details><summary>证据 2 条</summary><ul><li><code>/affected/0/ranges/0: matched</code></li><li><code>/affected/1/ranges/0: not_matched</code></li></ul></details></td></tr><tr><td><span class="tag bad">受影响</span></td><td><code>lodash</code> <span class="sub">4.17.21</span></td><td><code>GHSA-r5fr-rjxr-66jc</code><br><span class="sub">matched_affected_data</span></td><td><code>4.18.0</code></td><td><code>node_modules/express/node_modules/lodash</code><br><code>node_modules/lodash</code></td><td><details><summary>证据 1 条</summary><ul><li><code>/affected/0/ranges/0: matched</code></li></ul></details></td></tr><tr><td><span class="tag bad">受影响</span></td><td><code>lodash</code> <span class="sub">4.17.21</span></td><td><code>GHSA-xxjr-mmjv-4gpg</code><br><span class="sub">matched_affected_data</span></td><td><code>4.17.23</code></td><td><code>node_modules/express/node_modules/lodash</code><br><code>node_modules/lodash</code></td><td><details><summary>证据 1 条</summary><ul><li><code>/affected/0/ranges/0: matched</code></li></ul></details></td></tr><tr><td><span class="tag bad">受影响</span></td><td><code>minimist</code> <span class="sub">1.2.0</span></td><td><code>GHSA-vh95-rmgr-6w4m</code><br><span class="sub">matched_affected_data</span></td><td><code>1.2.3</code></td><td><code>node_modules/minimist</code></td><td><details><summary>证据 2 条</summary><ul><li><code>/affected/0/ranges/0: not_matched</code></li><li><code>/affected/1/ranges/0: matched</code></li></ul></details></td></tr><tr><td><span class="tag bad">受影响</span></td><td><code>minimist</code> <span class="sub">1.2.0</span></td><td><code>GHSA-xvch-5gv4-984h</code><br><span class="sub">matched_affected_data</span></td><td><code>1.2.6</code></td><td><code>node_modules/minimist</code></td><td><details><summary>证据 2 条</summary><ul><li><code>/affected/0/ranges/0: matched</code></li><li><code>/affected/1/ranges/0: not_matched</code></li></ul></details></td></tr></tbody></table>
+<h2>与基线比较</h2>
+<p class="sub">基线 <code>27e586510e2b…</code>（2026-12-12T15:28:37Z，覆盖 complete）· 结论已变 · 可比</p><p class="sub">“确认修复”要求本次运行可比且覆盖完整，并仍取到公告原文、本地判定版本已落在受影响区间之外；只剩“上游不再返回”不算修复。仍在受影响 4 条（版本未变）。</p><p><span class="tag warn">升级后仍受影响 2</span> <span class="tag neutral">组件升级 2</span></p><table><thead><tr><th>类别</th><th>组件</th><th>公告</th><th>依据</th></tr></thead><tbody><tr><td><span class="tag warn">升级后仍受影响</span></td><td><code>npm:lodash@4.17.21</code></td><td><code>GHSA-r5fr-rjxr-66jc</code></td><td><code>4.17.20 -&gt; 4.17.21</code></td></tr><tr><td><span class="tag warn">升级后仍受影响</span></td><td><code>npm:lodash@4.17.21</code></td><td><code>GHSA-xxjr-mmjv-4gpg</code></td><td><code>4.17.20 -&gt; 4.17.21</code></td></tr><tr><td><span class="tag neutral">组件升级</span></td><td><code>npm:lodash@4.17.20</code></td><td><code>GHSA-29mw-wpgm-hmr9</code></td><td><code>4.17.20 -&gt; 4.17.21</code></td></tr><tr><td><span class="tag neutral">组件升级</span></td><td><code>npm:lodash@4.17.20</code></td><td><code>GHSA-35jh-r3h4-6jhm</code></td><td><code>4.17.20 -&gt; 4.17.21</code></td></tr></tbody></table>
+<h2>组件与查询状态</h2>
+<p class="sub">公告数为该组件被判定的公告条数；“上游按版本收窄”表示候选列表由 OSV 预筛，短列表不等于没有更多漏洞。</p>
+<table><thead><tr><th>组件</th><th>生态</th><th>查询</th><th>实例</th><th>公告</th><th>不受影响</th></tr></thead><tbody><tr><td><code>express</code> <span class="sub">4.17.1</span></td><td>npm</td><td><span class="tag ok">完整</span><br><span class="sub">上游按版本收窄</span></td><td>1</td><td>2</td><td>0</td></tr><tr><td><code>left-pad</code> <span class="sub">1.3.0</span></td><td>npm</td><td><span class="tag ok">完整</span><br><span class="sub">上游按版本收窄</span></td><td>1</td><td>0</td><td>0</td></tr><tr><td><code>lodash</code> <span class="sub">4.17.21</span></td><td>npm</td><td><span class="tag ok">完整</span><br><span class="sub">上游按版本收窄</span></td><td>2</td><td>2</td><td>0</td></tr><tr><td><code>minimist</code> <span class="sub">1.2.0</span></td><td>npm</td><td><span class="tag ok">完整</span><br><span class="sub">上游按版本收窄</span></td><td>1</td><td>2</td><td>0</td></tr></tbody></table>
+<h2>方法与限制</h2>
+<ul class="notes"><li>候选列表由上游按版本收窄，空列表不能当作“没有公告”的证据</li></ul>
+<footer>
+<p>本报告由在线模式生成，只包含该次查询得到的公告，不代表实时最新。
+证据存放于 <code>docs/validation/c3-evidence</code>，可用同一清单与输入离线复现。</p>
+</footer>
+</main>
+</body>
+</html>

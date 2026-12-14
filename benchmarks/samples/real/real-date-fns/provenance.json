@@ -1,0 +1,12 @@
+{
+  "id": "real-date-fns",
+  "url": "https://raw.githubusercontent.com/date-fns/date-fns/v3.0.0/package-lock.json",
+  "ref": "v3.0.0",
+  "ref_kind": "tag",
+  "http_status": 200,
+  "fetched_at": "2026-12-13T09:02:08Z",
+  "sha256": "af03173ecabe7db1c75cec726055420d6f73bc5d9e617fb6be57f0eb2d3af2cd",
+  "bytes": 384282,
+  "license": "MIT",
+  "license_status": "declared"
+}

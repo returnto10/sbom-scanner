@@ -1,0 +1,564 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-12T10:41:12Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "sbom-scanner",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    "properties": [
+      {
+        "name": "sbom:config",
+        "value": "{\"batch_size\": 100, \"public\": {\"mode\": \"all\", \"packages\": []}, \"scope\": \"version\", \"workers\": 8}"
+      },
+      {
+        "name": "sbom:coverage",
+        "value": "partial"
+      },
+      {
+        "name": "sbom:coverage_reasons",
+        "value": "[\"input_parsed_partially (1 diagnostic(s))\"]"
+      },
+      {
+        "name": "sbom:dependency_graph",
+        "value": "not_exported"
+      },
+      {
+        "name": "sbom:evidence_manifest",
+        "value": "7f891c07c07dc958fc36e4ca26f3aa407c4c3cdd79dd9e31839242156cfb6d3d"
+      },
+      {
+        "name": "sbom:input_name",
+        "value": "requirements.txt"
+      },
+      {
+        "name": "sbom:input_sha256",
+        "value": "3858b116af299d166e7cf377caef4035560cd6486d5e6b580293cd4dd417275f"
+      },
+      {
+        "name": "sbom:mode",
+        "value": "offline"
+      },
+      {
+        "name": "sbom:notes",
+        "value": "[\"upstream_version_filter\"]"
+      },
+      {
+        "name": "sbom:parse_coverage",
+        "value": "partial"
+      },
+      {
+        "name": "sbom:parse_diagnostics",
+        "value": "[\"requirements_dependency_graph_unknown\"]"
+      },
+      {
+        "name": "sbom:scan_id",
+        "value": "c20aa009af1471bc9aa61d37370fe443ca544675206d6df3c0f7708000bd0561"
+      },
+      {
+        "name": "sbom:verdict_digest",
+        "value": "ae63723566a2742c212ec93ed7b2dc065ebc1fc34919161e53d313bd731bff4f"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "component-7d18ceacc6279c3b39828a149214851c8ac75fba23bb08544f0ad0120bb9a66e",
+      "name": "requests",
+      "version": "2.19.0",
+      "purl": "pkg:pypi/requests@2.19.0",
+      "evidence": {
+        "occurrences": [
+          {
+            "bom-ref": "occurrence-bb1d12208a063e86f34139ad617d8d10604f17e41fd6c8556872d0385b4816e4",
+            "location": "requirements.txt",
+            "additionalContext": "{\"depth\": null, \"id\": \"line:2\", \"location\": \"line:2\", \"lockfile\": \"requirements.txt\", \"path\": []}",
+            "line": 2
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "sbom:component_key",
+          "value": "PyPI:requests@2.19.0"
+        },
+        {
+          "name": "sbom:lookup_diagnostics",
+          "value": "[]"
+        },
+        {
+          "name": "sbom:lookup_notes",
+          "value": "[]"
+        },
+        {
+          "name": "sbom:lookup_scope",
+          "value": "version"
+        },
+        {
+          "name": "sbom:lookup_status",
+          "value": "complete"
+        },
+        {
+          "name": "sbom:occurrences",
+          "value": "[{\"depth\": null, \"id\": \"line:2\", \"location\": \"line:2\", \"lockfile\": \"requirements.txt\", \"path\": []}]"
+        }
+      ]
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "bom-ref": "vulnerability-f1d69f91766364badf614838e6e45705f0b657844176c5c950632e57c86e7723",
+      "id": "GHSA-9hjg-9r4m-mvj7",
+      "source": {
+        "name": "OSV",
+        "url": "https://osv.dev/vulnerability/GHSA-9hjg-9r4m-mvj7"
+      },
+      "affects": [
+        {
+          "ref": "component-7d18ceacc6279c3b39828a149214851c8ac75fba23bb08544f0ad0120bb9a66e",
+          "versions": [
+            {
+              "version": "2.19.0",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "analysis": {
+        "detail": "版本判定：affected；原因：matched_affected_data。仅比较版本与公告；未验证可达性、可利用性或升级兼容性。"
+      },
+      "properties": [
+        {
+          "name": "sbom:evidence",
+          "value": "[\"/affected/0/versions/0: not_matched\", \"/affected/0/versions/1: not_matched\", \"/affected/0/versions/2: not_matched\", \"/affected/0/versions/3: not_matched\", \"/affected/0/versions/4: not_matched\", \"/affected/0/versions/5: not_matched\", \"/affected/0/versions/6: not_matched\", \"/affected/0/versions/7: not_matched\", \"/affected/0/versions/8: not_matched\", \"/affected/0/versions/9: not_matched\", \"/affected/0/versions/10: not_matched\", \"/affected/0/versions/11: not_matched\", \"/affected/0/versions/12: not_matched\", \"/affected/0/versions/13: not_matched\", \"/affected/0/versions/14: not_matched\", \"/affected/0/versions/15: not_matched\", \"/affected/0/versions/16: not_matched\", \"/affected/0/versions/17: not_matched\", \"/affected/0/versions/18: not_matched\", \"/affected/0/versions/19: not_matched\", \"/affected/0/versions/20: not_matched\", \"/affected/0/versions/21: not_matched\", \"/affected/0/versions/22: not_matched\", \"/affected/0/versions/23: not_matched\", \"/affected/0/versions/24: not_matched\", \"/affected/0/versions/25: not_matched\", \"/affected/0/versions/26: not_matched\", \"/affected/0/versions/27: not_matched\", \"/affected/0/versions/28: not_matched\", \"/affected/0/versions/29: not_matched\", \"/affected/0/versions/30: not_matched\", \"/affected/0/versions/31: not_matched\", \"/affected/0/versions/32: not_matched\", \"/affected/0/versions/33: not_matched\", \"/affected/0/versions/34: not_matched\", \"/affected/0/versions/35: not_matched\", \"/affected/0/versions/36: not_matched\", \"/affected/0/versions/37: not_matched\", \"/affected/0/versions/38: not_matched\", \"/affected/0/versions/39: not_matched\", \"/affected/0/versions/40: not_matched\", \"/affected/0/versions/41: not_matched\", \"/affected/0/versions/42: not_matched\", \"/affected/0/versions/43: not_matched\", \"/affected/0/versions/44: not_matched\", \"/affected/0/versions/45: not_matched\", \"/affected/0/versions/46: not_matched\", \"/affected/0/versions/47: not_matched\", \"/affected/0/versions/48: not_matched\", \"/affected/0/versions/49: not_matched\", \"/affected/0/versions/50: not_matched\", \"/affected/0/versions/51: not_matched\", \"/affected/0/versions/52: not_matched\", \"/affected/0/versions/53: not_matched\", \"/affected/0/versions/54: not_matched\", \"/affected/0/versions/55: not_matched\", \"/affected/0/versions/56: not_matched\", \"/affected/0/versions/57: not_matched\", \"/affected/0/versions/58: not_matched\", \"/affected/0/versions/59: not_matched\", \"/affected/0/versions/60: not_matched\", \"/affected/0/versions/61: not_matched\", \"/affected/0/versions/62: not_matched\", \"/affected/0/versions/63: not_matched\", \"/affected/0/versions/64: not_matched\", \"/affected/0/versions/65: not_matched\", \"/affected/0/versions/66: not_matched\", \"/affected/0/versions/67: not_matched\", \"/affected/0/versions/68: not_matched\", \"/affected/0/versions/69: not_matched\", \"/affected/0/versions/70: not_matched\", \"/affected/0/versions/71: not_matched\", \"/affected/0/versions/72: not_matched\", \"/affected/0/versions/73: not_matched\", \"/affected/0/versions/74: not_matched\", \"/affected/0/versions/75: not_matched\", \"/affected/0/versions/76: not_matched\", \"/affected/0/versions/77: not_matched\", \"/affected/0/versions/78: not_matched\", \"/affected/0/versions/79: not_matched\", \"/affected/0/versions/80: not_matched\", \"/affected/0/versions/81: not_matched\", \"/affected/0/versions/82: not_matched\", \"/affected/0/versions/83: not_matched\", \"/affected/0/versions/84: not_matched\", \"/affected/0/versions/85: not_matched\", \"/affected/0/versions/86: not_matched\", \"/affected/0/versions/87: not_matched\", \"/affected/0/versions/88: not_matched\", \"/affected/0/versions/89: not_matched\", \"/affected/0/versions/90: not_matched\", \"/affected/0/versions/91: not_matched\", \"/affected/0/versions/92: not_matched\", \"/affected/0/versions/93: not_matched\", \"/affected/0/versions/94: not_matched\", \"/affected/0/versions/95: not_matched\", \"/affected/0/versions/96: not_matched\", \"/affected/0/versions/97: not_matched\", \"/affected/0/versions/98: not_matched\", \"/affected/0/versions/99: not_matched\", \"/affected/0/versions/100: not_matched\", \"/affected/0/versions/101: not_matched\", \"/affected/0/versions/102: not_matched\", \"/affected/0/versions/103: not_matched\", \"/affected/0/versions/104: not_matched\", \"/affected/0/versions/105: not_matched\", \"/affected/0/versions/106: not_matched\", \"/affected/0/versions/107: not_matched\", \"/affected/0/versions/108: not_matched\", \"/affected/0/versions/109: not_matched\", \"/affected/0/versions/110: not_matched\", \"/affected/0/versions/111: not_matched\", \"/affected/0/versions/112: matched\", \"/affected/0/versions/113: not_matched\", \"/affected/0/versions/114: not_matched\", \"/affected/0/versions/115: not_matched\", \"/affected/0/versions/116: not_matched\", \"/affected/0/versions/117: not_matched\", \"/affected/0/versions/118: not_matched\", \"/affected/0/versions/119: not_matched\", \"/affected/0/versions/120: not_matched\", \"/affected/0/versions/121: not_matched\", \"/affected/0/versions/122: not_matched\", \"/affected/0/versions/123: not_matched\", \"/affected/0/versions/124: not_matched\", \"/affected/0/versions/125: not_matched\", \"/affected/0/versions/126: not_matched\", \"/affected/0/versions/127: not_matched\", \"/affected/0/versions/128: not_matched\", \"/affected/0/versions/129: not_matched\", \"/affected/0/versions/130: not_matched\", \"/affected/0/versions/131: not_matched\", \"/affected/0/versions/132: not_matched\", \"/affected/0/versions/133: not_matched\", \"/affected/0/versions/134: not_matched\", \"/affected/0/versions/135: not_matched\", \"/affected/0/versions/136: not_matched\", \"/affected/0/versions/137: not_matched\", \"/affected/0/versions/138: not_matched\", \"/affected/0/versions/139: not_matched\", \"/affected/0/versions/140: not_matched\", \"/affected/0/versions/141: not_matched\", \"/affected/0/versions/142: not_matched\", \"/affected/0/versions/143: not_matched\", \"/affected/0/versions/144: not_matched\", \"/affected/0/versions/145: not_matched\", \"/affected/0/versions/146: not_matched\", \"/affected/0/versions/147: not_matched\", \"/affected/0/versions/148: not_matched\", \"/affected/0/versions/149: not_matched\", \"/affected/0/versions/150: not_matched\", \"/affected/0/versions/151: not_matched\", \"/affected/0/versions/152: not_matched\", \"/affected/0/versions/153: not_matched\", \"/affected/0/versions/154: not_matched\", \"/affected/0/ranges/0: matched\"]"
+        },
+        {
+          "name": "sbom:fixed_candidates",
+          "value": "[\"2.32.4\"]"
+        },
+        {
+          "name": "sbom:reason",
+          "value": "matched_affected_data"
+        },
+        {
+          "name": "sbom:snapshot",
+          "value": "fdcc07179df282e7d18b01851380ba3b3e029224715f3a070121988aa44865c2"
+        },
+        {
+          "name": "sbom:verdict",
+          "value": "affected"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vulnerability-514efe34e345e6025f28233aa4f8e8fc4f2a20654410ef347d5d0f6212e31a52",
+      "id": "GHSA-9wx4-h78v-vm56",
+      "source": {
+        "name": "OSV",
+        "url": "https://osv.dev/vulnerability/GHSA-9wx4-h78v-vm56"
+      },
+      "affects": [
+        {
+          "ref": "component-7d18ceacc6279c3b39828a149214851c8ac75fba23bb08544f0ad0120bb9a66e",
+          "versions": [
+            {
+              "version": "2.19.0",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "analysis": {
+        "detail": "版本判定：affected；原因：matched_affected_data。仅比较版本与公告；未验证可达性、可利用性或升级兼容性。"
+      },
+      "properties": [
+        {
+          "name": "sbom:evidence",
+          "value": "[\"/affected/0/versions/0: not_matched\", \"/affected/0/versions/1: not_matched\", \"/affected/0/versions/2: not_matched\", \"/affected/0/versions/3: not_matched\", \"/affected/0/versions/4: not_matched\", \"/affected/0/versions/5: not_matched\", \"/affected/0/versions/6: not_matched\", \"/affected/0/versions/7: not_matched\", \"/affected/0/versions/8: not_matched\", \"/affected/0/versions/9: not_matched\", \"/affected/0/versions/10: not_matched\", \"/affected/0/versions/11: not_matched\", \"/affected/0/versions/12: not_matched\", \"/affected/0/versions/13: not_matched\", \"/affected/0/versions/14: not_matched\", \"/affected/0/versions/15: not_matched\", \"/affected/0/versions/16: not_matched\", \"/affected/0/versions/17: not_matched\", \"/affected/0/versions/18: not_matched\", \"/affected/0/versions/19: not_matched\", \"/affected/0/versions/20: not_matched\", \"/affected/0/versions/21: not_matched\", \"/affected/0/versions/22: not_matched\", \"/affected/0/versions/23: not_matched\", \"/affected/0/versions/24: not_matched\", \"/affected/0/versions/25: not_matched\", \"/affected/0/versions/26: not_matched\", \"/affected/0/versions/27: not_matched\", \"/affected/0/versions/28: not_matched\", \"/affected/0/versions/29: not_matched\", \"/affected/0/versions/30: not_matched\", \"/affected/0/versions/31: not_matched\", \"/affected/0/versions/32: not_matched\", \"/affected/0/versions/33: not_matched\", \"/affected/0/versions/34: not_matched\", \"/affected/0/versions/35: not_matched\", \"/affected/0/versions/36: not_matched\", \"/affected/0/versions/37: not_matched\", \"/affected/0/versions/38: not_matched\", \"/affected/0/versions/39: not_matched\", \"/affected/0/versions/40: not_matched\", \"/affected/0/versions/41: not_matched\", \"/affected/0/versions/42: not_matched\", \"/affected/0/versions/43: not_matched\", \"/affected/0/versions/44: not_matched\", \"/affected/0/versions/45: not_matched\", \"/affected/0/versions/46: not_matched\", \"/affected/0/versions/47: not_matched\", \"/affected/0/versions/48: not_matched\", \"/affected/0/versions/49: not_matched\", \"/affected/0/versions/50: not_matched\", \"/affected/0/versions/51: not_matched\", \"/affected/0/versions/52: not_matched\", \"/affected/0/versions/53: not_matched\", \"/affected/0/versions/54: not_matched\", \"/affected/0/versions/55: not_matched\", \"/affected/0/versions/56: not_matched\", \"/affected/0/versions/57: not_matched\", \"/affected/0/versions/58: not_matched\", \"/affected/0/versions/59: not_matched\", \"/affected/0/versions/60: not_matched\", \"/affected/0/versions/61: not_matched\", \"/affected/0/versions/62: not_matched\", \"/affected/0/versions/63: not_matched\", \"/affected/0/versions/64: not_matched\", \"/affected/0/versions/65: not_matched\", \"/affected/0/versions/66: not_matched\", \"/affected/0/versions/67: not_matched\", \"/affected/0/versions/68: not_matched\", \"/affected/0/versions/69: not_matched\", \"/affected/0/versions/70: not_matched\", \"/affected/0/versions/71: not_matched\", \"/affected/0/versions/72: not_matched\", \"/affected/0/versions/73: not_matched\", \"/affected/0/versions/74: not_matched\", \"/affected/0/versions/75: not_matched\", \"/affected/0/versions/76: not_matched\", \"/affected/0/versions/77: not_matched\", \"/affected/0/versions/78: not_matched\", \"/affected/0/versions/79: not_matched\", \"/affected/0/versions/80: not_matched\", \"/affected/0/versions/81: not_matched\", \"/affected/0/versions/82: not_matched\", \"/affected/0/versions/83: not_matched\", \"/affected/0/versions/84: not_matched\", \"/affected/0/versions/85: not_matched\", \"/affected/0/versions/86: not_matched\", \"/affected/0/versions/87: not_matched\", \"/affected/0/versions/88: not_matched\", \"/affected/0/versions/89: not_matched\", \"/affected/0/versions/90: not_matched\", \"/affected/0/versions/91: not_matched\", \"/affected/0/versions/92: not_matched\", \"/affected/0/versions/93: not_matched\", \"/affected/0/versions/94: not_matched\", \"/affected/0/versions/95: not_matched\", \"/affected/0/versions/96: not_matched\", \"/affected/0/versions/97: not_matched\", \"/affected/0/versions/98: not_matched\", \"/affected/0/versions/99: not_matched\", \"/affected/0/versions/100: not_matched\", \"/affected/0/versions/101: not_matched\", \"/affected/0/versions/102: not_matched\", \"/affected/0/versions/103: not_matched\", \"/affected/0/versions/104: not_matched\", \"/affected/0/versions/105: not_matched\", \"/affected/0/versions/106: not_matched\", \"/affected/0/versions/107: not_matched\", \"/affected/0/versions/108: not_matched\", \"/affected/0/versions/109: not_matched\", \"/affected/0/versions/110: not_matched\", \"/affected/0/versions/111: not_matched\", \"/affected/0/versions/112: matched\", \"/affected/0/versions/113: not_matched\", \"/affected/0/versions/114: not_matched\", \"/affected/0/versions/115: not_matched\", \"/affected/0/versions/116: not_matched\", \"/affected/0/versions/117: not_matched\", \"/affected/0/versions/118: not_matched\", \"/affected/0/versions/119: not_matched\", \"/affected/0/versions/120: not_matched\", \"/affected/0/versions/121: not_matched\", \"/affected/0/versions/122: not_matched\", \"/affected/0/versions/123: not_matched\", \"/affected/0/versions/124: not_matched\", \"/affected/0/versions/125: not_matched\", \"/affected/0/versions/126: not_matched\", \"/affected/0/versions/127: not_matched\", \"/affected/0/versions/128: not_matched\", \"/affected/0/versions/129: not_matched\", \"/affected/0/versions/130: not_matched\", \"/affected/0/versions/131: not_matched\", \"/affected/0/versions/132: not_matched\", \"/affected/0/versions/133: not_matched\", \"/affected/0/versions/134: not_matched\", \"/affected/0/versions/135: not_matched\", \"/affected/0/versions/136: not_matched\", \"/affected/0/versions/137: not_matched\", \"/affected/0/versions/138: not_matched\", \"/affected/0/versions/139: not_matched\", \"/affected/0/versions/140: not_matched\", \"/affected/0/versions/141: not_matched\", \"/affected/0/versions/142: not_matched\", \"/affected/0/versions/143: not_matched\", \"/affected/0/versions/144: not_matched\", \"/affected/0/versions/145: not_matched\", \"/affected/0/versions/146: not_matched\", \"/affected/0/versions/147: not_matched\", \"/affected/0/versions/148: not_matched\", \"/affected/0/versions/149: not_matched\", \"/affected/0/versions/150: not_matched\", \"/affected/0/ranges/0: matched\"]"
+        },
+        {
+          "name": "sbom:fixed_candidates",
+          "value": "[\"2.32.0\"]"
+        },
+        {
+          "name": "sbom:reason",
+          "value": "matched_affected_data"
+        },
+        {
+          "name": "sbom:snapshot",
+          "value": "922626a0191da245421267979bbdbf727410404c6e412efc8132671a13a446c6"
+        },
+        {
+          "name": "sbom:verdict",
+          "value": "affected"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vulnerability-ef649f328cd5b00eafe526c175e5e358ec496724f183b462da7c7800d7bd9fab",
+      "id": "GHSA-gc5v-m9x4-r6x2",
+      "source": {
+        "name": "OSV",
+        "url": "https://osv.dev/vulnerability/GHSA-gc5v-m9x4-r6x2"
+      },
+      "affects": [
+        {
+          "ref": "component-7d18ceacc6279c3b39828a149214851c8ac75fba23bb08544f0ad0120bb9a66e",
+          "versions": [
+            {
+              "version": "2.19.0",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "analysis": {
+        "detail": "版本判定：affected；原因：matched_affected_data。仅比较版本与公告；未验证可达性、可利用性或升级兼容性。"
+      },
+      "properties": [
+        {
+          "name": "sbom:evidence",
+          "value": "[\"/affected/0/versions/0: not_matched\", \"/affected/0/versions/1: not_matched\", \"/affected/0/versions/2: not_matched\", \"/affected/0/versions/3: not_matched\", \"/affected/0/versions/4: not_matched\", \"/affected/0/versions/5: not_matched\", \"/affected/0/versions/6: not_matched\", \"/affected/0/versions/7: not_matched\", \"/affected/0/versions/8: not_matched\", \"/affected/0/versions/9: not_matched\", \"/affected/0/versions/10: not_matched\", \"/affected/0/versions/11: not_matched\", \"/affected/0/versions/12: not_matched\", \"/affected/0/versions/13: not_matched\", \"/affected/0/versions/14: not_matched\", \"/affected/0/versions/15: not_matched\", \"/affected/0/versions/16: not_matched\", \"/affected/0/versions/17: not_matched\", \"/affected/0/versions/18: not_matched\", \"/affected/0/versions/19: not_matched\", \"/affected/0/versions/20: not_matched\", \"/affected/0/versions/21: not_matched\", \"/affected/0/versions/22: not_matched\", \"/affected/0/versions/23: not_matched\", \"/affected/0/versions/24: not_matched\", \"/affected/0/versions/25: not_matched\", \"/affected/0/versions/26: not_matched\", \"/affected/0/versions/27: not_matched\", \"/affected/0/versions/28: not_matched\", \"/affected/0/versions/29: not_matched\", \"/affected/0/versions/30: not_matched\", \"/affected/0/versions/31: not_matched\", \"/affected/0/versions/32: not_matched\", \"/affected/0/versions/33: not_matched\", \"/affected/0/versions/34: not_matched\", \"/affected/0/versions/35: not_matched\", \"/affected/0/versions/36: not_matched\", \"/affected/0/versions/37: not_matched\", \"/affected/0/versions/38: not_matched\", \"/affected/0/versions/39: not_matched\", \"/affected/0/versions/40: not_matched\", \"/affected/0/versions/41: not_matched\", \"/affected/0/versions/42: not_matched\", \"/affected/0/versions/43: not_matched\", \"/affected/0/versions/44: not_matched\", \"/affected/0/versions/45: not_matched\", \"/affected/0/versions/46: not_matched\", \"/affected/0/versions/47: not_matched\", \"/affected/0/versions/48: not_matched\", \"/affected/0/versions/49: not_matched\", \"/affected/0/versions/50: not_matched\", \"/affected/0/versions/51: not_matched\", \"/affected/0/versions/52: not_matched\", \"/affected/0/versions/53: not_matched\", \"/affected/0/versions/54: not_matched\", \"/affected/0/versions/55: not_matched\", \"/affected/0/versions/56: not_matched\", \"/affected/0/versions/57: not_matched\", \"/affected/0/versions/58: not_matched\", \"/affected/0/versions/59: not_matched\", \"/affected/0/versions/60: not_matched\", \"/affected/0/versions/61: not_matched\", \"/affected/0/versions/62: not_matched\", \"/affected/0/versions/63: not_matched\", \"/affected/0/versions/64: not_matched\", \"/affected/0/versions/65: not_matched\", \"/affected/0/versions/66: not_matched\", \"/affected/0/versions/67: not_matched\", \"/affected/0/versions/68: not_matched\", \"/affected/0/versions/69: not_matched\", \"/affected/0/versions/70: not_matched\", \"/affected/0/versions/71: not_matched\", \"/affected/0/versions/72: not_matched\", \"/affected/0/versions/73: not_matched\", \"/affected/0/versions/74: not_matched\", \"/affected/0/versions/75: not_matched\", \"/affected/0/versions/76: not_matched\", \"/affected/0/versions/77: not_matched\", \"/affected/0/versions/78: not_matched\", \"/affected/0/versions/79: not_matched\", \"/affected/0/versions/80: not_matched\", \"/affected/0/versions/81: not_matched\", \"/affected/0/versions/82: not_matched\", \"/affected/0/versions/83: not_matched\", \"/affected/0/versions/84: not_matched\", \"/affected/0/versions/85: not_matched\", \"/affected/0/versions/86: not_matched\", \"/affected/0/versions/87: not_matched\", \"/affected/0/versions/88: not_matched\", \"/affected/0/versions/89: not_matched\", \"/affected/0/versions/90: not_matched\", \"/affected/0/versions/91: not_matched\", \"/affected/0/versions/92: not_matched\", \"/affected/0/versions/93: not_matched\", \"/affected/0/versions/94: not_matched\", \"/affected/0/versions/95: not_matched\", \"/affected/0/versions/96: not_matched\", \"/affected/0/versions/97: not_matched\", \"/affected/0/versions/98: not_matched\", \"/affected/0/versions/99: not_matched\", \"/affected/0/versions/100: not_matched\", \"/affected/0/versions/101: not_matched\", \"/affected/0/versions/102: not_matched\", \"/affected/0/versions/103: not_matched\", \"/affected/0/versions/104: not_matched\", \"/affected/0/versions/105: not_matched\", \"/affected/0/versions/106: not_matched\", \"/affected/0/versions/107: not_matched\", \"/affected/0/versions/108: not_matched\", \"/affected/0/versions/109: not_matched\", \"/affected/0/versions/110: not_matched\", \"/affected/0/versions/111: not_matched\", \"/affected/0/versions/112: matched\", \"/affected/0/versions/113: not_matched\", \"/affected/0/versions/114: not_matched\", \"/affected/0/versions/115: not_matched\", \"/affected/0/versions/116: not_matched\", \"/affected/0/versions/117: not_matched\", \"/affected/0/versions/118: not_matched\", \"/affected/0/versions/119: not_matched\", \"/affected/0/versions/120: not_matched\", \"/affected/0/versions/121: not_matched\", \"/affected/0/versions/122: not_matched\", \"/affected/0/versions/123: not_matched\", \"/affected/0/versions/124: not_matched\", \"/affected/0/versions/125: not_matched\", \"/affected/0/versions/126: not_matched\", \"/affected/0/versions/127: not_matched\", \"/affected/0/versions/128: not_matched\", \"/affected/0/versions/129: not_matched\", \"/affected/0/versions/130: not_matched\", \"/affected/0/versions/131: not_matched\", \"/affected/0/versions/132: not_matched\", \"/affected/0/versions/133: not_matched\", \"/affected/0/versions/134: not_matched\", \"/affected/0/versions/135: not_matched\", \"/affected/0/versions/136: not_matched\", \"/affected/0/versions/137: not_matched\", \"/affected/0/versions/138: not_matched\", \"/affected/0/versions/139: not_matched\", \"/affected/0/versions/140: not_matched\", \"/affected/0/versions/141: not_matched\", \"/affected/0/versions/142: not_matched\", \"/affected/0/versions/143: not_matched\", \"/affected/0/versions/144: not_matched\", \"/affected/0/versions/145: not_matched\", \"/affected/0/versions/146: not_matched\", \"/affected/0/versions/147: not_matched\", \"/affected/0/versions/148: not_matched\", \"/affected/0/versions/149: not_matched\", \"/affected/0/versions/150: not_matched\", \"/affected/0/versions/151: not_matched\", \"/affected/0/versions/152: not_matched\", \"/affected/0/versions/153: not_matched\", \"/affected/0/versions/154: not_matched\", \"/affected/0/versions/155: not_matched\", \"/affected/0/versions/156: not_matched\", \"/affected/0/ranges/0: matched\"]"
+        },
+        {
+          "name": "sbom:fixed_candidates",
+          "value": "[\"2.33.0\"]"
+        },
+        {
+          "name": "sbom:reason",
+          "value": "matched_affected_data"
+        },
+        {
+          "name": "sbom:snapshot",
+          "value": "7779e362e6e39eb59bae93ca49214bf217a1735c1d39f056528a3e7dc704c80c"
+        },
+        {
+          "name": "sbom:verdict",
+          "value": "affected"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vulnerability-f81a0e7c85b00f98910e9eb3819683c0ff2d2b4565d73a07d96dbddfea3261ed",
+      "id": "GHSA-j8r2-6x86-q33q",
+      "source": {
+        "name": "OSV",
+        "url": "https://osv.dev/vulnerability/GHSA-j8r2-6x86-q33q"
+      },
+      "affects": [
+        {
+          "ref": "component-7d18ceacc6279c3b39828a149214851c8ac75fba23bb08544f0ad0120bb9a66e",
+          "versions": [
+            {
+              "version": "2.19.0",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "analysis": {
+        "detail": "版本判定：affected；原因：matched_affected_data。仅比较版本与公告；未验证可达性、可利用性或升级兼容性。"
+      },
+      "properties": [
+        {
+          "name": "sbom:evidence",
+          "value": "[\"/affected/0/versions/0: not_matched\", \"/affected/0/versions/1: not_matched\", \"/affected/0/versions/2: not_matched\", \"/affected/0/versions/3: not_matched\", \"/affected/0/versions/4: not_matched\", \"/affected/0/versions/5: not_matched\", \"/affected/0/versions/6: not_matched\", \"/affected/0/versions/7: not_matched\", \"/affected/0/versions/8: not_matched\", \"/affected/0/versions/9: not_matched\", \"/affected/0/versions/10: not_matched\", \"/affected/0/versions/11: not_matched\", \"/affected/0/versions/12: not_matched\", \"/affected/0/versions/13: not_matched\", \"/affected/0/versions/14: not_matched\", \"/affected/0/versions/15: not_matched\", \"/affected/0/versions/16: not_matched\", \"/affected/0/versions/17: not_matched\", \"/affected/0/versions/18: not_matched\", \"/affected/0/versions/19: not_matched\", \"/affected/0/versions/20: not_matched\", \"/affected/0/versions/21: not_matched\", \"/affected/0/versions/22: not_matched\", \"/affected/0/versions/23: not_matched\", \"/affected/0/versions/24: not_matched\", \"/affected/0/versions/25: not_matched\", \"/affected/0/versions/26: not_matched\", \"/affected/0/versions/27: not_matched\", \"/affected/0/versions/28: not_matched\", \"/affected/0/versions/29: not_matched\", \"/affected/0/versions/30: matched\", \"/affected/0/versions/31: not_matched\", \"/affected/0/versions/32: not_matched\", \"/affected/0/versions/33: not_matched\", \"/affected/0/versions/34: not_matched\", \"/affected/0/versions/35: not_matched\", \"/affected/0/versions/36: not_matched\", \"/affected/0/versions/37: not_matched\", \"/affected/0/versions/38: not_matched\", \"/affected/0/versions/39: not_matched\", \"/affected/0/versions/40: not_matched\", \"/affected/0/versions/41: not_matched\", \"/affected/0/versions/42: not_matched\", \"/affected/0/versions/43: not_matched\", \"/affected/0/versions/44: not_matched\", \"/affected/0/versions/45: not_matched\", \"/affected/0/versions/46: not_matched\", \"/affected/0/versions/47: not_matched\", \"/affected/0/versions/48: not_matched\", \"/affected/0/versions/49: not_matched\", \"/affected/0/versions/50: not_matched\", \"/affected/0/versions/51: not_matched\", \"/affected/0/versions/52: not_matched\", \"/affected/0/versions/53: not_matched\", \"/affected/0/versions/54: not_matched\", \"/affected/0/versions/55: not_matched\", \"/affected/0/versions/56: not_matched\", \"/affected/0/versions/57: not_matched\", \"/affected/0/versions/58: not_matched\", \"/affected/0/versions/59: not_matched\", \"/affected/0/versions/60: not_matched\", \"/affected/0/versions/61: not_matched\", \"/affected/0/versions/62: not_matched\", \"/affected/0/versions/63: not_matched\", \"/affected/0/versions/64: not_matched\", \"/affected/0/versions/65: not_matched\", \"/affected/0/ranges/0: matched\"]"
+        },
+        {
+          "name": "sbom:fixed_candidates",
+          "value": "[\"2.31.0\"]"
+        },
+        {
+          "name": "sbom:reason",
+          "value": "matched_affected_data"
+        },
+        {
+          "name": "sbom:snapshot",
+          "value": "fa85eaf0ebb600531f7be0b8ded8531553bc4f96905274d05dccfba3b59cba76"
+        },
+        {
+          "name": "sbom:verdict",
+          "value": "affected"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vulnerability-5da6d34bb2025b1981f28e65dd4b7bcc35925ae5a6adc12d3709715065254710",
+      "id": "GHSA-x84v-xcm2-53pg",
+      "source": {
+        "name": "OSV",
+        "url": "https://osv.dev/vulnerability/GHSA-x84v-xcm2-53pg"
+      },
+      "affects": [
+        {
+          "ref": "component-7d18ceacc6279c3b39828a149214851c8ac75fba23bb08544f0ad0120bb9a66e",
+          "versions": [
+            {
+              "version": "2.19.0",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "analysis": {
+        "detail": "版本判定：affected；原因：matched_affected_data。仅比较版本与公告；未验证可达性、可利用性或升级兼容性。"
+      },
+      "properties": [
+        {
+          "name": "sbom:evidence",
+          "value": "[\"/affected/0/versions/0: not_matched\", \"/affected/0/versions/1: not_matched\", \"/affected/0/versions/2: not_matched\", \"/affected/0/versions/3: not_matched\", \"/affected/0/versions/4: not_matched\", \"/affected/0/versions/5: not_matched\", \"/affected/0/versions/6: not_matched\", \"/affected/0/versions/7: not_matched\", \"/affected/0/versions/8: not_matched\", \"/affected/0/versions/9: not_matched\", \"/affected/0/versions/10: not_matched\", \"/affected/0/versions/11: not_matched\", \"/affected/0/versions/12: not_matched\", \"/affected/0/versions/13: not_matched\", \"/affected/0/versions/14: not_matched\", \"/affected/0/versions/15: not_matched\", \"/affected/0/versions/16: not_matched\", \"/affected/0/versions/17: not_matched\", \"/affected/0/versions/18: not_matched\", \"/affected/0/versions/19: not_matched\", \"/affected/0/versions/20: not_matched\", \"/affected/0/versions/21: not_matched\", \"/affected/0/versions/22: not_matched\", \"/affected/0/versions/23: not_matched\", \"/affected/0/versions/24: not_matched\", \"/affected/0/versions/25: not_matched\", \"/affected/0/versions/26: not_matched\", \"/affected/0/versions/27: not_matched\", \"/affected/0/versions/28: not_matched\", \"/affected/0/versions/29: not_matched\", \"/affected/0/versions/30: not_matched\", \"/affected/0/versions/31: not_matched\", \"/affected/0/versions/32: not_matched\", \"/affected/0/versions/33: not_matched\", \"/affected/0/versions/34: not_matched\", \"/affected/0/versions/35: not_matched\", \"/affected/0/versions/36: not_matched\", \"/affected/0/versions/37: not_matched\", \"/affected/0/versions/38: not_matched\", \"/affected/0/versions/39: not_matched\", \"/affected/0/versions/40: not_matched\", \"/affected/0/versions/41: not_matched\", \"/affected/0/versions/42: not_matched\", \"/affected/0/versions/43: not_matched\", \"/affected/0/versions/44: not_matched\", \"/affected/0/versions/45: not_matched\", \"/affected/0/versions/46: not_matched\", \"/affected/0/versions/47: not_matched\", \"/affected/0/versions/48: not_matched\", \"/affected/0/versions/49: not_matched\", \"/affected/0/versions/50: not_matched\", \"/affected/0/versions/51: not_matched\", \"/affected/0/versions/52: not_matched\", \"/affected/0/versions/53: not_matched\", \"/affected/0/versions/54: not_matched\", \"/affected/0/versions/55: not_matched\", \"/affected/0/versions/56: not_matched\", \"/affected/0/versions/57: not_matched\", \"/affected/0/versions/58: not_matched\", \"/affected/0/versions/59: not_matched\", \"/affected/0/versions/60: not_matched\", \"/affected/0/versions/61: not_matched\", \"/affected/0/versions/62: not_matched\", \"/affected/0/versions/63: not_matched\", \"/affected/0/versions/64: not_matched\", \"/affected/0/versions/65: not_matched\", \"/affected/0/versions/66: not_matched\", \"/affected/0/versions/67: not_matched\", \"/affected/0/versions/68: not_matched\", \"/affected/0/versions/69: not_matched\", \"/affected/0/versions/70: not_matched\", \"/affected/0/versions/71: not_matched\", \"/affected/0/versions/72: not_matched\", \"/affected/0/versions/73: not_matched\", \"/affected/0/versions/74: not_matched\", \"/affected/0/versions/75: not_matched\", \"/affected/0/versions/76: not_matched\", \"/affected/0/versions/77: not_matched\", \"/affected/0/versions/78: not_matched\", \"/affected/0/versions/79: not_matched\", \"/affected/0/versions/80: not_matched\", \"/affected/0/versions/81: not_matched\", \"/affected/0/versions/82: not_matched\", \"/affected/0/versions/83: not_matched\", \"/affected/0/versions/84: not_matched\", \"/affected/0/versions/85: not_matched\", \"/affected/0/versions/86: not_matched\", \"/affected/0/versions/87: not_matched\", \"/affected/0/versions/88: not_matched\", \"/affected/0/versions/89: not_matched\", \"/affected/0/versions/90: not_matched\", \"/affected/0/versions/91: not_matched\", \"/affected/0/versions/92: not_matched\", \"/affected/0/versions/93: not_matched\", \"/affected/0/versions/94: not_matched\", \"/affected/0/versions/95: not_matched\", \"/affected/0/versions/96: not_matched\", \"/affected/0/versions/97: not_matched\", \"/affected/0/versions/98: not_matched\", \"/affected/0/versions/99: not_matched\", \"/affected/0/versions/100: not_matched\", \"/affected/0/versions/101: not_matched\", \"/affected/0/versions/102: not_matched\", \"/affected/0/versions/103: not_matched\", \"/affected/0/versions/104: not_matched\", \"/affected/0/versions/105: not_matched\", \"/affected/0/versions/106: not_matched\", \"/affected/0/versions/107: not_matched\", \"/affected/0/versions/108: not_matched\", \"/affected/0/versions/109: not_matched\", \"/affected/0/versions/110: not_matched\", \"/affected/0/versions/111: not_matched\", \"/affected/0/versions/112: matched\", \"/affected/0/versions/113: not_matched\", \"/affected/0/versions/114: not_matched\", \"/affected/0/versions/115: not_matched\", \"/affected/0/versions/116: not_matched\", \"/affected/0/versions/117: not_matched\", \"/affected/0/versions/118: not_matched\", \"/affected/0/versions/119: not_matched\", \"/affected/0/versions/120: not_matched\", \"/affected/0/versions/121: not_matched\", \"/affected/0/versions/122: not_matched\", \"/affected/0/versions/123: not_matched\", \"/affected/0/versions/124: not_matched\", \"/affected/0/versions/125: not_matched\", \"/affected/0/versions/126: not_matched\", \"/affected/0/versions/127: not_matched\", \"/affected/0/versions/128: not_matched\", \"/affected/0/versions/129: not_matched\", \"/affected/0/versions/130: not_matched\", \"/affected/0/versions/131: not_matched\", \"/affected/0/versions/132: not_matched\", \"/affected/0/versions/133: not_matched\", \"/affected/0/ranges/0: matched\"]"
+        },
+        {
+          "name": "sbom:fixed_candidates",
+          "value": "[\"2.20.0\"]"
+        },
+        {
+          "name": "sbom:reason",
+          "value": "matched_affected_data"
+        },
+        {
+          "name": "sbom:snapshot",
+          "value": "7cda7152885b417f629e02470042faeeb7d4298194f6cbd950c2694032ace027"
+        },
+        {
+          "name": "sbom:verdict",
+          "value": "affected"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vulnerability-ef438dbd024f1a62c8b5bddfa008abc4633dfae7324b2a5728f7956958378d33",
+      "id": "PYSEC-2018-28",
+      "source": {
+        "name": "OSV",
+        "url": "https://osv.dev/vulnerability/PYSEC-2018-28"
+      },
+      "affects": [
+        {
+          "ref": "component-7d18ceacc6279c3b39828a149214851c8ac75fba23bb08544f0ad0120bb9a66e",
+          "versions": [
+            {
+              "version": "2.19.0",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "analysis": {
+        "detail": "版本判定：affected；原因：matched_affected_data。仅比较版本与公告；未验证可达性、可利用性或升级兼容性。"
+      },
+      "properties": [
+        {
+          "name": "sbom:evidence",
+          "value": "[\"/affected/0/versions/0: not_matched\", \"/affected/0/versions/1: not_matched\", \"/affected/0/versions/2: not_matched\", \"/affected/0/versions/3: not_matched\", \"/affected/0/versions/4: not_matched\", \"/affected/0/versions/5: not_matched\", \"/affected/0/versions/6: not_matched\", \"/affected/0/versions/7: not_matched\", \"/affected/0/versions/8: not_matched\", \"/affected/0/versions/9: not_matched\", \"/affected/0/versions/10: not_matched\", \"/affected/0/versions/11: not_matched\", \"/affected/0/versions/12: not_matched\", \"/affected/0/versions/13: not_matched\", \"/affected/0/versions/14: not_matched\", \"/affected/0/versions/15: not_matched\", \"/affected/0/versions/16: not_matched\", \"/affected/0/versions/17: not_matched\", \"/affected/0/versions/18: not_matched\", \"/affected/0/versions/19: not_matched\", \"/affected/0/versions/20: not_matched\", \"/affected/0/versions/21: not_matched\", \"/affected/0/versions/22: not_matched\", \"/affected/0/versions/23: not_matched\", \"/affected/0/versions/24: not_matched\", \"/affected/0/versions/25: not_matched\", \"/affected/0/versions/26: not_matched\", \"/affected/0/versions/27: not_matched\", \"/affected/0/versions/28: not_matched\", \"/affected/0/versions/29: not_matched\", \"/affected/0/versions/30: not_matched\", \"/affected/0/versions/31: not_matched\", \"/affected/0/versions/32: not_matched\", \"/affected/0/versions/33: not_matched\", \"/affected/0/versions/34: not_matched\", \"/affected/0/versions/35: not_matched\", \"/affected/0/versions/36: not_matched\", \"/affected/0/versions/37: not_matched\", \"/affected/0/versions/38: not_matched\", \"/affected/0/versions/39: not_matched\", \"/affected/0/versions/40: not_matched\", \"/affected/0/versions/41: not_matched\", \"/affected/0/versions/42: not_matched\", \"/affected/0/versions/43: not_matched\", \"/affected/0/versions/44: not_matched\", \"/affected/0/versions/45: not_matched\", \"/affected/0/versions/46: not_matched\", \"/affected/0/versions/47: not_matched\", \"/affected/0/versions/48: not_matched\", \"/affected/0/versions/49: not_matched\", \"/affected/0/versions/50: not_matched\", \"/affected/0/versions/51: not_matched\", \"/affected/0/versions/52: not_matched\", \"/affected/0/versions/53: not_matched\", \"/affected/0/versions/54: not_matched\", \"/affected/0/versions/55: not_matched\", \"/affected/0/versions/56: not_matched\", \"/affected/0/versions/57: not_matched\", \"/affected/0/versions/58: not_matched\", \"/affected/0/versions/59: not_matched\", \"/affected/0/versions/60: not_matched\", \"/affected/0/versions/61: not_matched\", \"/affected/0/versions/62: not_matched\", \"/affected/0/versions/63: not_matched\", \"/affected/0/versions/64: not_matched\", \"/affected/0/versions/65: not_matched\", \"/affected/0/versions/66: not_matched\", \"/affected/0/versions/67: not_matched\", \"/affected/0/versions/68: not_matched\", \"/affected/0/versions/69: not_matched\", \"/affected/0/versions/70: not_matched\", \"/affected/0/versions/71: not_matched\", \"/affected/0/versions/72: not_matched\", \"/affected/0/versions/73: not_matched\", \"/affected/0/versions/74: not_matched\", \"/affected/0/versions/75: not_matched\", \"/affected/0/versions/76: not_matched\", \"/affected/0/versions/77: not_matched\", \"/affected/0/versions/78: not_matched\", \"/affected/0/versions/79: not_matched\", \"/affected/0/versions/80: not_matched\", \"/affected/0/versions/81: not_matched\", \"/affected/0/versions/82: not_matched\", \"/affected/0/versions/83: not_matched\", \"/affected/0/versions/84: not_matched\", \"/affected/0/versions/85: not_matched\", \"/affected/0/versions/86: not_matched\", \"/affected/0/versions/87: not_matched\", \"/affected/0/versions/88: not_matched\", \"/affected/0/versions/89: not_matched\", \"/affected/0/versions/90: not_matched\", \"/affected/0/versions/91: not_matched\", \"/affected/0/versions/92: not_matched\", \"/affected/0/versions/93: not_matched\", \"/affected/0/versions/94: not_matched\", \"/affected/0/versions/95: not_matched\", \"/affected/0/versions/96: not_matched\", \"/affected/0/versions/97: not_matched\", \"/affected/0/versions/98: not_matched\", \"/affected/0/versions/99: not_matched\", \"/affected/0/versions/100: not_matched\", \"/affected/0/versions/101: not_matched\", \"/affected/0/versions/102: not_matched\", \"/affected/0/versions/103: not_matched\", \"/affected/0/versions/104: not_matched\", \"/affected/0/versions/105: not_matched\", \"/affected/0/versions/106: not_matched\", \"/affected/0/versions/107: not_matched\", \"/affected/0/versions/108: not_matched\", \"/affected/0/versions/109: not_matched\", \"/affected/0/versions/110: not_matched\", \"/affected/0/versions/111: not_matched\", \"/affected/0/versions/112: matched\", \"/affected/0/versions/113: not_matched\", \"/affected/0/versions/114: not_matched\", \"/affected/0/versions/115: not_matched\", \"/affected/0/versions/116: not_matched\", \"/affected/0/versions/117: not_matched\", \"/affected/0/versions/118: not_matched\", \"/affected/0/versions/119: not_matched\", \"/affected/0/versions/120: not_matched\", \"/affected/0/versions/121: not_matched\", \"/affected/0/versions/122: not_matched\", \"/affected/0/versions/123: not_matched\", \"/affected/0/versions/124: not_matched\", \"/affected/0/versions/125: not_matched\", \"/affected/0/versions/126: not_matched\", \"/affected/0/versions/127: not_matched\", \"/affected/0/versions/128: not_matched\", \"/affected/0/versions/129: not_matched\", \"/affected/0/versions/130: not_matched\", \"/affected/0/versions/131: not_matched\", \"/affected/0/versions/132: not_matched\", \"/affected/0/versions/133: not_matched\", \"/affected/0/ranges/1: matched\", \"/affected/0/ranges/0: unsupported_range_type\"]"
+        },
+        {
+          "name": "sbom:fixed_candidates",
+          "value": "[]"
+        },
+        {
+          "name": "sbom:reason",
+          "value": "matched_affected_data"
+        },
+        {
+          "name": "sbom:snapshot",
+          "value": "e580badefacd7db1cd65014a86da48d762a9de669d35d805bf179c7444ea146d"
+        },
+        {
+          "name": "sbom:verdict",
+          "value": "affected"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vulnerability-e60aef7e65a7c93aecffecec137063f4051c7fcc9efa288d71676af2e7e32e88",
+      "id": "PYSEC-2023-74",
+      "source": {
+        "name": "OSV",
+        "url": "https://osv.dev/vulnerability/PYSEC-2023-74"
+      },
+      "affects": [
+        {
+          "ref": "component-7d18ceacc6279c3b39828a149214851c8ac75fba23bb08544f0ad0120bb9a66e",
+          "versions": [
+            {
+              "version": "2.19.0",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "analysis": {
+        "detail": "版本判定：affected；原因：matched_affected_data。仅比较版本与公告；未验证可达性、可利用性或升级兼容性。"
+      },
+      "properties": [
+        {
+          "name": "sbom:evidence",
+          "value": "[\"/affected/0/versions/0: not_matched\", \"/affected/0/versions/1: not_matched\", \"/affected/0/versions/2: not_matched\", \"/affected/0/versions/3: not_matched\", \"/affected/0/versions/4: not_matched\", \"/affected/0/versions/5: not_matched\", \"/affected/0/versions/6: not_matched\", \"/affected/0/versions/7: not_matched\", \"/affected/0/versions/8: not_matched\", \"/affected/0/versions/9: not_matched\", \"/affected/0/versions/10: not_matched\", \"/affected/0/versions/11: not_matched\", \"/affected/0/versions/12: not_matched\", \"/affected/0/versions/13: not_matched\", \"/affected/0/versions/14: not_matched\", \"/affected/0/versions/15: not_matched\", \"/affected/0/versions/16: not_matched\", \"/affected/0/versions/17: not_matched\", \"/affected/0/versions/18: not_matched\", \"/affected/0/versions/19: not_matched\", \"/affected/0/versions/20: not_matched\", \"/affected/0/versions/21: not_matched\", \"/affected/0/versions/22: not_matched\", \"/affected/0/versions/23: not_matched\", \"/affected/0/versions/24: not_matched\", \"/affected/0/versions/25: not_matched\", \"/affected/0/versions/26: not_matched\", \"/affected/0/versions/27: not_matched\", \"/affected/0/versions/28: not_matched\", \"/affected/0/versions/29: not_matched\", \"/affected/0/versions/30: matched\", \"/affected/0/versions/31: not_matched\", \"/affected/0/versions/32: not_matched\", \"/affected/0/versions/33: not_matched\", \"/affected/0/versions/34: not_matched\", \"/affected/0/versions/35: not_matched\", \"/affected/0/versions/36: not_matched\", \"/affected/0/versions/37: not_matched\", \"/affected/0/versions/38: not_matched\", \"/affected/0/versions/39: not_matched\", \"/affected/0/versions/40: not_matched\", \"/affected/0/versions/41: not_matched\", \"/affected/0/versions/42: not_matched\", \"/affected/0/versions/43: not_matched\", \"/affected/0/versions/44: not_matched\", \"/affected/0/versions/45: not_matched\", \"/affected/0/versions/46: not_matched\", \"/affected/0/versions/47: not_matched\", \"/affected/0/versions/48: not_matched\", \"/affected/0/versions/49: not_matched\", \"/affected/0/versions/50: not_matched\", \"/affected/0/versions/51: not_matched\", \"/affected/0/versions/52: not_matched\", \"/affected/0/versions/53: not_matched\", \"/affected/0/versions/54: not_matched\", \"/affected/0/versions/55: not_matched\", \"/affected/0/versions/56: not_matched\", \"/affected/0/versions/57: not_matched\", \"/affected/0/versions/58: not_matched\", \"/affected/0/versions/59: not_matched\", \"/affected/0/versions/60: not_matched\", \"/affected/0/versions/61: not_matched\", \"/affected/0/versions/62: not_matched\", \"/affected/0/versions/63: not_matched\", \"/affected/0/versions/64: not_matched\", \"/affected/0/versions/65: not_matched\", \"/affected/0/ranges/1: matched\", \"/affected/0/ranges/0: unsupported_range_type\"]"
+        },
+        {
+          "name": "sbom:fixed_candidates",
+          "value": "[]"
+        },
+        {
+          "name": "sbom:reason",
+          "value": "matched_affected_data"
+        },
+        {
+          "name": "sbom:snapshot",
+          "value": "e020f0ab3592792b7a5509e55a736d440127f984e7e4f4da02c9e3c9a00a08e6"
+        },
+        {
+          "name": "sbom:verdict",
+          "value": "affected"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vulnerability-353a6af1d2cb2007fe7274e03bf4abb1ce4195e542d757310bafff39c67feddb",
+      "id": "PYSEC-2026-1872",
+      "source": {
+        "name": "OSV",
+        "url": "https://osv.dev/vulnerability/PYSEC-2026-1872"
+      },
+      "affects": [
+        {
+          "ref": "component-7d18ceacc6279c3b39828a149214851c8ac75fba23bb08544f0ad0120bb9a66e",
+          "versions": [
+            {
+              "version": "2.19.0",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "analysis": {
+        "detail": "版本判定：affected；原因：matched_affected_data。仅比较版本与公告；未验证可达性、可利用性或升级兼容性。"
+      },
+      "properties": [
+        {
+          "name": "sbom:evidence",
+          "value": "[\"/affected/0/versions/0: not_matched\", \"/affected/0/versions/1: not_matched\", \"/affected/0/versions/2: not_matched\", \"/affected/0/versions/3: not_matched\", \"/affected/0/versions/4: not_matched\", \"/affected/0/versions/5: not_matched\", \"/affected/0/versions/6: not_matched\", \"/affected/0/versions/7: not_matched\", \"/affected/0/versions/8: not_matched\", \"/affected/0/versions/9: not_matched\", \"/affected/0/versions/10: not_matched\", \"/affected/0/versions/11: not_matched\", \"/affected/0/versions/12: not_matched\", \"/affected/0/versions/13: not_matched\", \"/affected/0/versions/14: not_matched\", \"/affected/0/versions/15: not_matched\", \"/affected/0/versions/16: not_matched\", \"/affected/0/versions/17: not_matched\", \"/affected/0/versions/18: not_matched\", \"/affected/0/versions/19: not_matched\", \"/affected/0/versions/20: not_matched\", \"/affected/0/versions/21: not_matched\", \"/affected/0/versions/22: not_matched\", \"/affected/0/versions/23: not_matched\", \"/affected/0/versions/24: not_matched\", \"/affected/0/versions/25: not_matched\", \"/affected/0/versions/26: not_matched\", \"/affected/0/versions/27: not_matched\", \"/affected/0/versions/28: not_matched\", \"/affected/0/versions/29: not_matched\", \"/affected/0/versions/30: not_matched\", \"/affected/0/versions/31: not_matched\", \"/affected/0/versions/32: not_matched\", \"/affected/0/versions/33: not_matched\", \"/affected/0/versions/34: not_matched\", \"/affected/0/versions/35: not_matched\", \"/affected/0/versions/36: not_matched\", \"/affected/0/versions/37: not_matched\", \"/affected/0/versions/38: not_matched\", \"/affected/0/versions/39: not_matched\", \"/affected/0/versions/40: not_matched\", \"/affected/0/versions/41: not_matched\", \"/affected/0/versions/42: not_matched\", \"/affected/0/versions/43: not_matched\", \"/affected/0/versions/44: not_matched\", \"/affected/0/versions/45: not_matched\", \"/affected/0/versions/46: not_matched\", \"/affected/0/versions/47: not_matched\", \"/affected/0/versions/48: not_matched\", \"/affected/0/versions/49: not_matched\", \"/affected/0/versions/50: not_matched\", \"/affected/0/versions/51: not_matched\", \"/affected/0/versions/52: not_matched\", \"/affected/0/versions/53: not_matched\", \"/affected/0/versions/54: not_matched\", \"/affected/0/versions/55: not_matched\", \"/affected/0/versions/56: not_matched\", \"/affected/0/versions/57: not_matched\", \"/affected/0/versions/58: not_matched\", \"/affected/0/versions/59: not_matched\", \"/affected/0/versions/60: not_matched\", \"/affected/0/versions/61: not_matched\", \"/affected/0/versions/62: not_matched\", \"/affected/0/versions/63: not_matched\", \"/affected/0/versions/64: not_matched\", \"/affected/0/versions/65: not_matched\", \"/affected/0/versions/66: not_matched\", \"/affected/0/versions/67: not_matched\", \"/affected/0/versions/68: not_matched\", \"/affected/0/versions/69: not_matched\", \"/affected/0/versions/70: not_matched\", \"/affected/0/versions/71: not_matched\", \"/affected/0/versions/72: not_matched\", \"/affected/0/versions/73: not_matched\", \"/affected/0/versions/74: not_matched\", \"/affected/0/versions/75: not_matched\", \"/affected/0/versions/76: not_matched\", \"/affected/0/versions/77: not_matched\", \"/affected/0/versions/78: not_matched\", \"/affected/0/versions/79: not_matched\", \"/affected/0/versions/80: not_matched\", \"/affected/0/versions/81: not_matched\", \"/affected/0/versions/82: not_matched\", \"/affected/0/versions/83: not_matched\", \"/affected/0/versions/84: not_matched\", \"/affected/0/versions/85: not_matched\", \"/affected/0/versions/86: not_matched\", \"/affected/0/versions/87: not_matched\", \"/affected/0/versions/88: not_matched\", \"/affected/0/versions/89: not_matched\", \"/affected/0/versions/90: not_matched\", \"/affected/0/versions/91: not_matched\", \"/affected/0/versions/92: not_matched\", \"/affected/0/versions/93: not_matched\", \"/affected/0/versions/94: not_matched\", \"/affected/0/versions/95: not_matched\", \"/affected/0/versions/96: not_matched\", \"/affected/0/versions/97: not_matched\", \"/affected/0/versions/98: not_matched\", \"/affected/0/versions/99: not_matched\", \"/affected/0/versions/100: not_matched\", \"/affected/0/versions/101: not_matched\", \"/affected/0/versions/102: not_matched\", \"/affected/0/versions/103: not_matched\", \"/affected/0/versions/104: not_matched\", \"/affected/0/versions/105: not_matched\", \"/affected/0/versions/106: not_matched\", \"/affected/0/versions/107: not_matched\", \"/affected/0/versions/108: not_matched\", \"/affected/0/versions/109: not_matched\", \"/affected/0/versions/110: not_matched\", \"/affected/0/versions/111: not_matched\", \"/affected/0/versions/112: matched\", \"/affected/0/versions/113: not_matched\", \"/affected/0/versions/114: not_matched\", \"/affected/0/versions/115: not_matched\", \"/affected/0/versions/116: not_matched\", \"/affected/0/versions/117: not_matched\", \"/affected/0/versions/118: not_matched\", \"/affected/0/versions/119: not_matched\", \"/affected/0/versions/120: not_matched\", \"/affected/0/versions/121: not_matched\", \"/affected/0/versions/122: not_matched\", \"/affected/0/versions/123: not_matched\", \"/affected/0/versions/124: not_matched\", \"/affected/0/versions/125: not_matched\", \"/affected/0/versions/126: not_matched\", \"/affected/0/versions/127: not_matched\", \"/affected/0/versions/128: not_matched\", \"/affected/0/versions/129: not_matched\", \"/affected/0/versions/130: not_matched\", \"/affected/0/versions/131: not_matched\", \"/affected/0/versions/132: not_matched\", \"/affected/0/versions/133: not_matched\", \"/affected/0/versions/134: not_matched\", \"/affected/0/versions/135: not_matched\", \"/affected/0/versions/136: not_matched\", \"/affected/0/versions/137: not_matched\", \"/affected/0/versions/138: not_matched\", \"/affected/0/versions/139: not_matched\", \"/affected/0/versions/140: not_matched\", \"/affected/0/versions/141: not_matched\", \"/affected/0/versions/142: not_matched\", \"/affected/0/versions/143: not_matched\", \"/affected/0/versions/144: not_matched\", \"/affected/0/versions/145: not_matched\", \"/affected/0/versions/146: not_matched\", \"/affected/0/versions/147: not_matched\", \"/affected/0/versions/148: not_matched\", \"/affected/0/versions/149: not_matched\", \"/affected/0/versions/150: not_matched\", \"/affected/0/versions/151: not_matched\", \"/affected/0/versions/152: not_matched\", \"/affected/0/versions/153: not_matched\", \"/affected/0/versions/154: not_matched\", \"/affected/0/ranges/0: matched\"]"
+        },
+        {
+          "name": "sbom:fixed_candidates",
+          "value": "[\"2.32.4\"]"
+        },
+        {
+          "name": "sbom:reason",
+          "value": "matched_affected_data"
+        },
+        {
+          "name": "sbom:snapshot",
+          "value": "d2b9072ea201f93bf848d7914e99419f1561b6d084fe58ff85cc3fe0cd8ed5e0"
+        },
+        {
+          "name": "sbom:verdict",
+          "value": "affected"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vulnerability-62e750502cfaa0df1f2b5be9a1aa68f4301ae0816f418aec4e159fde598845a7",
+      "id": "PYSEC-2026-1873",
+      "source": {
+        "name": "OSV",
+        "url": "https://osv.dev/vulnerability/PYSEC-2026-1873"
+      },
+      "affects": [
+        {
+          "ref": "component-7d18ceacc6279c3b39828a149214851c8ac75fba23bb08544f0ad0120bb9a66e",
+          "versions": [
+            {
+              "version": "2.19.0",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "analysis": {
+        "detail": "版本判定：affected；原因：matched_affected_data。仅比较版本与公告；未验证可达性、可利用性或升级兼容性。"
+      },
+      "properties": [
+        {
+          "name": "sbom:evidence",
+          "value": "[\"/affected/0/versions/0: not_matched\", \"/affected/0/versions/1: not_matched\", \"/affected/0/versions/2: not_matched\", \"/affected/0/versions/3: not_matched\", \"/affected/0/versions/4: not_matched\", \"/affected/0/versions/5: not_matched\", \"/affected/0/versions/6: not_matched\", \"/affected/0/versions/7: not_matched\", \"/affected/0/versions/8: not_matched\", \"/affected/0/versions/9: not_matched\", \"/affected/0/versions/10: not_matched\", \"/affected/0/versions/11: not_matched\", \"/affected/0/versions/12: not_matched\", \"/affected/0/versions/13: not_matched\", \"/affected/0/versions/14: not_matched\", \"/affected/0/versions/15: not_matched\", \"/affected/0/versions/16: not_matched\", \"/affected/0/versions/17: not_matched\", \"/affected/0/versions/18: not_matched\", \"/affected/0/versions/19: not_matched\", \"/affected/0/versions/20: not_matched\", \"/affected/0/versions/21: not_matched\", \"/affected/0/versions/22: not_matched\", \"/affected/0/versions/23: not_matched\", \"/affected/0/versions/24: not_matched\", \"/affected/0/versions/25: not_matched\", \"/affected/0/versions/26: not_matched\", \"/affected/0/versions/27: not_matched\", \"/affected/0/versions/28: not_matched\", \"/affected/0/versions/29: not_matched\", \"/affected/0/versions/30: not_matched\", \"/affected/0/versions/31: not_matched\", \"/affected/0/versions/32: not_matched\", \"/affected/0/versions/33: not_matched\", \"/affected/0/versions/34: not_matched\", \"/affected/0/versions/35: not_matched\", \"/affected/0/versions/36: not_matched\", \"/affected/0/versions/37: not_matched\", \"/affected/0/versions/38: not_matched\", \"/affected/0/versions/39: not_matched\", \"/affected/0/versions/40: not_matched\", \"/affected/0/versions/41: not_matched\", \"/affected/0/versions/42: not_matched\", \"/affected/0/versions/43: not_matched\", \"/affected/0/versions/44: not_matched\", \"/affected/0/versions/45: not_matched\", \"/affected/0/versions/46: not_matched\", \"/affected/0/versions/47: not_matched\", \"/affected/0/versions/48: not_matched\", \"/affected/0/versions/49: not_matched\", \"/affected/0/versions/50: not_matched\", \"/affected/0/versions/51: not_matched\", \"/affected/0/versions/52: not_matched\", \"/affected/0/versions/53: not_matched\", \"/affected/0/versions/54: not_matched\", \"/affected/0/versions/55: not_matched\", \"/affected/0/versions/56: not_matched\", \"/affected/0/versions/57: not_matched\", \"/affected/0/versions/58: not_matched\", \"/affected/0/versions/59: not_matched\", \"/affected/0/versions/60: not_matched\", \"/affected/0/versions/61: not_matched\", \"/affected/0/versions/62: not_matched\", \"/affected/0/versions/63: not_matched\", \"/affected/0/versions/64: not_matched\", \"/affected/0/versions/65: not_matched\", \"/affected/0/versions/66: not_matched\", \"/affected/0/versions/67: not_matched\", \"/affected/0/versions/68: not_matched\", \"/affected/0/versions/69: not_matched\", \"/affected/0/versions/70: not_matched\", \"/affected/0/versions/71: not_matched\", \"/affected/0/versions/72: not_matched\", \"/affected/0/versions/73: not_matched\", \"/affected/0/versions/74: not_matched\", \"/affected/0/versions/75: not_matched\", \"/affected/0/versions/76: not_matched\", \"/affected/0/versions/77: not_matched\", \"/affected/0/versions/78: not_matched\", \"/affected/0/versions/79: not_matched\", \"/affected/0/versions/80: not_matched\", \"/affected/0/versions/81: not_matched\", \"/affected/0/versions/82: not_matched\", \"/affected/0/versions/83: not_matched\", \"/affected/0/versions/84: not_matched\", \"/affected/0/versions/85: not_matched\", \"/affected/0/versions/86: not_matched\", \"/affected/0/versions/87: not_matched\", \"/affected/0/versions/88: not_matched\", \"/affected/0/versions/89: not_matched\", \"/affected/0/versions/90: not_matched\", \"/affected/0/versions/91: not_matched\", \"/affected/0/versions/92: not_matched\", \"/affected/0/versions/93: not_matched\", \"/affected/0/versions/94: not_matched\", \"/affected/0/versions/95: not_matched\", \"/affected/0/versions/96: not_matched\", \"/affected/0/versions/97: not_matched\", \"/affected/0/versions/98: not_matched\", \"/affected/0/versions/99: not_matched\", \"/affected/0/versions/100: not_matched\", \"/affected/0/versions/101: not_matched\", \"/affected/0/versions/102: not_matched\", \"/affected/0/versions/103: not_matched\", \"/affected/0/versions/104: not_matched\", \"/affected/0/versions/105: not_matched\", \"/affected/0/versions/106: not_matched\", \"/affected/0/versions/107: not_matched\", \"/affected/0/versions/108: not_matched\", \"/affected/0/versions/109: not_matched\", \"/affected/0/versions/110: not_matched\", \"/affected/0/versions/111: not_matched\", \"/affected/0/versions/112: matched\", \"/affected/0/versions/113: not_matched\", \"/affected/0/versions/114: not_matched\", \"/affected/0/versions/115: not_matched\", \"/affected/0/versions/116: not_matched\", \"/affected/0/versions/117: not_matched\", \"/affected/0/versions/118: not_matched\", \"/affected/0/versions/119: not_matched\", \"/affected/0/versions/120: not_matched\", \"/affected/0/versions/121: not_matched\", \"/affected/0/versions/122: not_matched\", \"/affected/0/versions/123: not_matched\", \"/affected/0/versions/124: not_matched\", \"/affected/0/versions/125: not_matched\", \"/affected/0/versions/126: not_matched\", \"/affected/0/versions/127: not_matched\", \"/affected/0/versions/128: not_matched\", \"/affected/0/versions/129: not_matched\", \"/affected/0/versions/130: not_matched\", \"/affected/0/versions/131: not_matched\", \"/affected/0/versions/132: not_matched\", \"/affected/0/versions/133: not_matched\", \"/affected/0/versions/134: not_matched\", \"/affected/0/versions/135: not_matched\", \"/affected/0/versions/136: not_matched\", \"/affected/0/versions/137: not_matched\", \"/affected/0/versions/138: not_matched\", \"/affected/0/versions/139: not_matched\", \"/affected/0/versions/140: not_matched\", \"/affected/0/versions/141: not_matched\", \"/affected/0/versions/142: not_matched\", \"/affected/0/versions/143: not_matched\", \"/affected/0/versions/144: not_matched\", \"/affected/0/versions/145: not_matched\", \"/affected/0/versions/146: not_matched\", \"/affected/0/versions/147: not_matched\", \"/affected/0/versions/148: not_matched\", \"/affected/0/versions/149: not_matched\", \"/affected/0/versions/150: not_matched\", \"/affected/0/ranges/0: matched\"]"
+        },
+        {
+          "name": "sbom:fixed_candidates",
+          "value": "[\"2.32.0\"]"
+        },
+        {
+          "name": "sbom:reason",
+          "value": "matched_affected_data"
+        },
+        {
+          "name": "sbom:snapshot",
+          "value": "655c3bdffa2a023caaba544fda65691e60ee0f633c53f5fe02cfd63f5cfb6c48"
+        },
+        {
+          "name": "sbom:verdict",
+          "value": "affected"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vulnerability-fda617c879d9679ed7e34dd9250595c8b4e290ddc602724fb87c0a00eb18c4da",
+      "id": "PYSEC-2026-2275",
+      "source": {
+        "name": "OSV",
+        "url": "https://osv.dev/vulnerability/PYSEC-2026-2275"
+      },
+      "affects": [
+        {
+          "ref": "component-7d18ceacc6279c3b39828a149214851c8ac75fba23bb08544f0ad0120bb9a66e",
+          "versions": [
+            {
+              "version": "2.19.0",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "analysis": {
+        "detail": "版本判定：affected；原因：matched_affected_data。仅比较版本与公告；未验证可达性、可利用性或升级兼容性。"
+      },
+      "properties": [
+        {
+          "name": "sbom:evidence",
+          "value": "[\"/affected/0/versions/0: not_matched\", \"/affected/0/versions/1: not_matched\", \"/affected/0/versions/2: not_matched\", \"/affected/0/versions/3: not_matched\", \"/affected/0/versions/4: not_matched\", \"/affected/0/versions/5: not_matched\", \"/affected/0/versions/6: not_matched\", \"/affected/0/versions/7: not_matched\", \"/affected/0/versions/8: not_matched\", \"/affected/0/versions/9: not_matched\", \"/affected/0/versions/10: not_matched\", \"/affected/0/versions/11: not_matched\", \"/affected/0/versions/12: not_matched\", \"/affected/0/versions/13: not_matched\", \"/affected/0/versions/14: not_matched\", \"/affected/0/versions/15: not_matched\", \"/affected/0/versions/16: not_matched\", \"/affected/0/versions/17: not_matched\", \"/affected/0/versions/18: not_matched\", \"/affected/0/versions/19: not_matched\", \"/affected/0/versions/20: not_matched\", \"/affected/0/versions/21: not_matched\", \"/affected/0/versions/22: not_matched\", \"/affected/0/versions/23: not_matched\", \"/affected/0/versions/24: not_matched\", \"/affected/0/versions/25: not_matched\", \"/affected/0/versions/26: not_matched\", \"/affected/0/versions/27: not_matched\", \"/affected/0/versions/28: not_matched\", \"/affected/0/versions/29: not_matched\", \"/affected/0/versions/30: not_matched\", \"/affected/0/versions/31: not_matched\", \"/affected/0/versions/32: not_matched\", \"/affected/0/versions/33: not_matched\", \"/affected/0/versions/34: not_matched\", \"/affected/0/versions/35: not_matched\", \"/affected/0/versions/36: not_matched\", \"/affected/0/versions/37: not_matched\", \"/affected/0/versions/38: not_matched\", \"/affected/0/versions/39: not_matched\", \"/affected/0/versions/40: not_matched\", \"/affected/0/versions/41: not_matched\", \"/affected/0/versions/42: not_matched\", \"/affected/0/versions/43: not_matched\", \"/affected/0/versions/44: not_matched\", \"/affected/0/versions/45: not_matched\", \"/affected/0/versions/46: not_matched\", \"/affected/0/versions/47: not_matched\", \"/affected/0/versions/48: not_matched\", \"/affected/0/versions/49: not_matched\", \"/affected/0/versions/50: not_matched\", \"/affected/0/versions/51: not_matched\", \"/affected/0/versions/52: not_matched\", \"/affected/0/versions/53: not_matched\", \"/affected/0/versions/54: not_matched\", \"/affected/0/versions/55: not_matched\", \"/affected/0/versions/56: not_matched\", \"/affected/0/versions/57: not_matched\", \"/affected/0/versions/58: not_matched\", \"/affected/0/versions/59: not_matched\", \"/affected/0/versions/60: not_matched\", \"/affected/0/versions/61: not_matched\", \"/affected/0/versions/62: not_matched\", \"/affected/0/versions/63: not_matched\", \"/affected/0/versions/64: not_matched\", \"/affected/0/versions/65: not_matched\", \"/affected/0/versions/66: not_matched\", \"/affected/0/versions/67: not_matched\", \"/affected/0/versions/68: not_matched\", \"/affected/0/versions/69: not_matched\", \"/affected/0/versions/70: not_matched\", \"/affected/0/versions/71: not_matched\", \"/affected/0/versions/72: not_matched\", \"/affected/0/versions/73: not_matched\", \"/affected/0/versions/74: not_matched\", \"/affected/0/versions/75: not_matched\", \"/affected/0/versions/76: not_matched\", \"/affected/0/versions/77: not_matched\", \"/affected/0/versions/78: not_matched\", \"/affected/0/versions/79: not_matched\", \"/affected/0/versions/80: not_matched\", \"/affected/0/versions/81: not_matched\", \"/affected/0/versions/82: not_matched\", \"/affected/0/versions/83: not_matched\", \"/affected/0/versions/84: not_matched\", \"/affected/0/versions/85: not_matched\", \"/affected/0/versions/86: not_matched\", \"/affected/0/versions/87: not_matched\", \"/affected/0/versions/88: not_matched\", \"/affected/0/versions/89: not_matched\", \"/affected/0/versions/90: not_matched\", \"/affected/0/versions/91: not_matched\", \"/affected/0/versions/92: not_matched\", \"/affected/0/versions/93: not_matched\", \"/affected/0/versions/94: not_matched\", \"/affected/0/versions/95: not_matched\", \"/affected/0/versions/96: not_matched\", \"/affected/0/versions/97: not_matched\", \"/affected/0/versions/98: not_matched\", \"/affected/0/versions/99: not_matched\", \"/affected/0/versions/100: not_matched\", \"/affected/0/versions/101: not_matched\", \"/affected/0/versions/102: not_matched\", \"/affected/0/versions/103: not_matched\", \"/affected/0/versions/104: not_matched\", \"/affected/0/versions/105: not_matched\", \"/affected/0/versions/106: not_matched\", \"/affected/0/versions/107: not_matched\", \"/affected/0/versions/108: not_matched\", \"/affected/0/versions/109: not_matched\", \"/affected/0/versions/110: not_matched\", \"/affected/0/versions/111: not_matched\", \"/affected/0/versions/112: matched\", \"/affected/0/versions/113: not_matched\", \"/affected/0/versions/114: not_matched\", \"/affected/0/versions/115: not_matched\", \"/affected/0/versions/116: not_matched\", \"/affected/0/versions/117: not_matched\", \"/affected/0/versions/118: not_matched\", \"/affected/0/versions/119: not_matched\", \"/affected/0/versions/120: not_matched\", \"/affected/0/versions/121: not_matched\", \"/affected/0/versions/122: not_matched\", \"/affected/0/versions/123: not_matched\", \"/affected/0/versions/124: not_matched\", \"/affected/0/versions/125: not_matched\", \"/affected/0/versions/126: not_matched\", \"/affected/0/versions/127: not_matched\", \"/affected/0/versions/128: not_matched\", \"/affected/0/versions/129: not_matched\", \"/affected/0/versions/130: not_matched\", \"/affected/0/versions/131: not_matched\", \"/affected/0/versions/132: not_matched\", \"/affected/0/versions/133: not_matched\", \"/affected/0/versions/134: not_matched\", \"/affected/0/versions/135: not_matched\", \"/affected/0/versions/136: not_matched\", \"/affected/0/versions/137: not_matched\", \"/affected/0/versions/138: not_matched\", \"/affected/0/versions/139: not_matched\", \"/affected/0/versions/140: not_matched\", \"/affected/0/versions/141: not_matched\", \"/affected/0/versions/142: not_matched\", \"/affected/0/versions/143: not_matched\", \"/affected/0/versions/144: not_matched\", \"/affected/0/versions/145: not_matched\", \"/affected/0/versions/146: not_matched\", \"/affected/0/versions/147: not_matched\", \"/affected/0/versions/148: not_matched\", \"/affected/0/versions/149: not_matched\", \"/affected/0/versions/150: not_matched\", \"/affected/0/versions/151: not_matched\", \"/affected/0/versions/152: not_matched\", \"/affected/0/versions/153: not_matched\", \"/affected/0/versions/154: not_matched\", \"/affected/0/versions/155: not_matched\", \"/affected/0/versions/156: not_matched\", \"/affected/0/ranges/0: matched\"]"
+        },
+        {
+          "name": "sbom:fixed_candidates",
+          "value": "[\"2.33.0\"]"
+        },
+        {
+          "name": "sbom:reason",
+          "value": "matched_affected_data"
+        },
+        {
+          "name": "sbom:snapshot",
+          "value": "728eff9861245573f0cfc3f9bed16c1f702d10295a9b4a8e3a5379377def5859"
+        },
+        {
+          "name": "sbom:verdict",
+          "value": "affected"
+        }
+      ]
+    }
+  ],
+  "compositions": [
+    {
+      "aggregate": "incomplete"
+    }
+  ]
+}

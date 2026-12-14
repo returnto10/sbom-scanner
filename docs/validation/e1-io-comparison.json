@@ -1,0 +1,135 @@
+{
+  "before": {
+    "cold": {
+      "seconds": 8.9759,
+      "cpu_seconds": 3.8281,
+      "pid": 24720,
+      "requests": {
+        "querybatch": 17,
+        "detail": 236
+      },
+      "misses": [],
+      "components": 1622,
+      "affected": 326,
+      "coverage": "partial",
+      "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+      "counts": {
+        "components": 1622,
+        "occurrences": 2056,
+        "advisories": 326,
+        "affected": 326,
+        "unknown": 0,
+        "not_affected": 0,
+        "unscanned": 0,
+        "incomplete_lookups": 0
+      },
+      "rss_before": 32546816,
+      "peak_rss": 43675648,
+      "new_files": {
+        "sbom:osv-fetch-result/v1": 1622,
+        "detail": 236,
+        "index": 236,
+        "https://api.osv.dev/v1/querybatch": 17,
+        "sbom:scan-manifest/v1": 1
+      }
+    },
+    "warm": {
+      "seconds": 9.1454,
+      "cpu_seconds": 3.1094,
+      "pid": 24720,
+      "requests": {
+        "querybatch": 17
+      },
+      "misses": [],
+      "components": 1622,
+      "affected": 326,
+      "coverage": "partial",
+      "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+      "counts": {
+        "components": 1622,
+        "occurrences": 2056,
+        "advisories": 326,
+        "affected": 326,
+        "unknown": 0,
+        "not_affected": 0,
+        "unscanned": 0,
+        "incomplete_lookups": 0
+      },
+      "rss_before": 40538112,
+      "peak_rss": 49655808,
+      "new_files": {
+        "sbom:osv-fetch-result/v1": 1622,
+        "https://api.osv.dev/v1/querybatch": 17,
+        "sbom:scan-manifest/v1": 1
+      }
+    }
+  },
+  "after": {
+    "cold": {
+      "seconds": 1.1313,
+      "cpu_seconds": 1.1875,
+      "pid": 1796,
+      "requests": {
+        "querybatch": 17,
+        "detail": 236
+      },
+      "misses": [],
+      "components": 1622,
+      "affected": 326,
+      "coverage": "partial",
+      "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+      "counts": {
+        "components": 1622,
+        "occurrences": 2056,
+        "advisories": 326,
+        "affected": 326,
+        "unknown": 0,
+        "not_affected": 0,
+        "unscanned": 0,
+        "incomplete_lookups": 0
+      },
+      "rss_before": 32800768,
+      "peak_rss": 43929600,
+      "new_files": {
+        "index": 236,
+        "detail": 236,
+        "sbom:osv-fetch-batch/v1": 13,
+        "https://api.osv.dev/v1/querybatch": 17,
+        "sbom:scan-manifest/v2": 1
+      }
+    },
+    "warm": {
+      "seconds": 0.5021,
+      "cpu_seconds": 0.5312,
+      "pid": 1796,
+      "requests": {
+        "querybatch": 17
+      },
+      "misses": [],
+      "components": 1622,
+      "affected": 326,
+      "coverage": "partial",
+      "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+      "counts": {
+        "components": 1622,
+        "occurrences": 2056,
+        "advisories": 326,
+        "affected": 326,
+        "unknown": 0,
+        "not_affected": 0,
+        "unscanned": 0,
+        "incomplete_lookups": 0
+      },
+      "rss_before": 40603648,
+      "peak_rss": 45400064,
+      "new_files": {
+        "sbom:scan-manifest/v2": 1,
+        "sbom:osv-fetch-batch/v1": 13,
+        "https://api.osv.dev/v1/querybatch": 17
+      }
+    }
+  },
+  "protocol": "one parent process per version, fresh directory, cold then warm, net new JSON paths, diagnostic only",
+  "sample": "real-axios",
+  "fixture_sha256": "a9b9b36c63651f38e2f0b66a5e2a337570bbf3800dcaaaabcfd6be2cdd6e4efb"
+}

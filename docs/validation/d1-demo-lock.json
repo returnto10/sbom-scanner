@@ -1,0 +1,26 @@
+{
+  "name": "d1-demo",
+  "version": "1.0.0",
+  "lockfileVersion": 3,
+  "requires": true,
+  "packages": {
+    "": {
+      "name": "d1-demo",
+      "version": "1.0.0",
+      "dependencies": {
+        "express": "4.17.1",
+        "lodash": "4.17.20"
+      }
+    },
+    "node_modules/express": {
+      "version": "4.17.1",
+      "resolved": "https://registry.npmjs.org/express/-/express-4.17.1.tgz",
+      "integrity": "sha512-V6eEEUuSbFhFCVFxYGVFhvHlO0jFc0NCFpTnG7wL4QbM3jH5fOGPk/tMSDxjINJn1ZoQZ3gTQZ2w9RAXBXDqGmw=="
+    },
+    "node_modules/lodash": {
+      "version": "4.17.20",
+      "resolved": "https://registry.npmjs.org/lodash/-/lodash-4.17.20.tgz",
+      "integrity": "sha512-PlhdFcillOINfeV7Ni6oF1TAEayyZSIykJPJUl0uXdWvRpjwGz5sTj0M6jrGKuX5syQf1wRGr2Jg2sT7hX2DFXA=="
+    }
+  }
+}

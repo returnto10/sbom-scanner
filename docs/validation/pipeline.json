@@ -1,0 +1,1135 @@
+{
+  "comparison": {
+    "agree": 124,
+    "differences": [],
+    "label_differences": [
+      {
+        "advisory": "GHSA-343g-5v7x-x325",
+        "expected": "not_affected",
+        "npm": "affected",
+        "probe": "demo-probe-038",
+        "sbom": "affected",
+        "version": "7.5.23"
+      },
+      {
+        "advisory": "GHSA-343g-5v7x-x325",
+        "expected": "not_affected",
+        "npm": "affected",
+        "probe": "demo-probe-039",
+        "sbom": "affected",
+        "version": "7.6.0"
+      },
+      {
+        "advisory": "GHSA-2g4f-4pwh-qvx6",
+        "expected": "not_affected",
+        "npm": "affected",
+        "probe": "demo-probe-098",
+        "sbom": "affected",
+        "version": "8.17.2"
+      }
+    ],
+    "total": 124
+  },
+  "format": 1,
+  "historical": {
+    "negative_alerts": 0,
+    "positive_alerts": 9,
+    "positive_candidates": 9,
+    "positive_labels": 9,
+    "rows": {
+      "demo-probe-002": {
+        "advisory": "GHSA-29mw-wpgm-hmr9",
+        "expected": "not_affected",
+        "result": "not_returned",
+        "samples": [
+          "syn-5000-a",
+          "syn-5000-b",
+          "syn-5000-c"
+        ]
+      },
+      "demo-probe-004": {
+        "advisory": "GHSA-qw6h-vgh9-j6wx",
+        "expected": "affected",
+        "result": "affected",
+        "samples": [
+          "syn-5000-a",
+          "syn-5000-b",
+          "syn-5000-c"
+        ]
+      },
+      "demo-probe-008": {
+        "advisory": "GHSA-rv95-896h-c2vc",
+        "expected": "affected",
+        "result": "affected",
+        "samples": [
+          "syn-5000-a",
+          "syn-5000-b",
+          "syn-5000-c"
+        ]
+      },
+      "demo-probe-017": {
+        "advisory": "GHSA-35jh-r3h4-6jhm",
+        "expected": "not_affected",
+        "result": "not_returned",
+        "samples": [
+          "syn-5000-a",
+          "syn-5000-b",
+          "syn-5000-c"
+        ]
+      },
+      "demo-probe-021": {
+        "advisory": "GHSA-xvch-5gv4-984h",
+        "expected": "affected",
+        "result": "affected",
+        "samples": [
+          "syn-5000-a",
+          "syn-5000-b",
+          "syn-5000-c"
+        ]
+      },
+      "demo-probe-023": {
+        "advisory": "GHSA-xvch-5gv4-984h",
+        "expected": "not_affected",
+        "result": "not_returned",
+        "samples": [
+          "syn-5000-a",
+          "syn-5000-b",
+          "syn-5000-c"
+        ]
+      },
+      "demo-probe-024": {
+        "advisory": "GHSA-xvch-5gv4-984h",
+        "expected": "not_affected",
+        "result": "not_returned",
+        "samples": [
+          "syn-5000-a",
+          "syn-5000-b",
+          "syn-5000-c"
+        ]
+      },
+      "demo-probe-025": {
+        "advisory": "GHSA-3xgq-45jj-v275",
+        "expected": "affected",
+        "result": "affected",
+        "samples": [
+          "syn-5000-a",
+          "syn-5000-b",
+          "syn-5000-c"
+        ]
+      },
+      "demo-probe-075": {
+        "advisory": "GHSA-rc47-6667-2j5j",
+        "expected": "affected",
+        "result": "affected",
+        "samples": [
+          "syn-5000-a",
+          "syn-5000-b",
+          "syn-5000-c"
+        ]
+      },
+      "demo-probe-076": {
+        "advisory": "GHSA-rc47-6667-2j5j",
+        "expected": "not_affected",
+        "result": "not_returned",
+        "samples": [
+          "syn-5000-a",
+          "syn-5000-b",
+          "syn-5000-c"
+        ]
+      },
+      "demo-probe-089": {
+        "advisory": "GHSA-pq67-2wwv-3xjx",
+        "expected": "affected",
+        "result": "affected",
+        "samples": [
+          "syn-5000-a",
+          "syn-5000-b",
+          "syn-5000-c"
+        ]
+      },
+      "demo-probe-100": {
+        "advisory": "GHSA-6pq8-jhm2-2vcw",
+        "expected": "affected",
+        "result": "affected",
+        "samples": [
+          "syn-5000-a",
+          "syn-5000-b",
+          "syn-5000-c"
+        ]
+      },
+      "demo-probe-106": {
+        "advisory": "GHSA-hrpp-h998-j3pp",
+        "expected": "affected",
+        "result": "affected",
+        "samples": [
+          "syn-5000-a",
+          "syn-5000-b",
+          "syn-5000-c"
+        ]
+      },
+      "demo-probe-109": {
+        "advisory": "GHSA-hrpp-h998-j3pp",
+        "expected": "affected",
+        "result": "affected",
+        "samples": [
+          "syn-5000-a",
+          "syn-5000-b",
+          "syn-5000-c"
+        ]
+      },
+      "demo-probe-118": {
+        "advisory": "GHSA-hrpp-h998-j3pp",
+        "expected": "not_affected",
+        "result": "not_returned",
+        "samples": [
+          "syn-5000-a",
+          "syn-5000-b",
+          "syn-5000-c"
+        ]
+      },
+      "demo-probe-123": {
+        "advisory": "GHSA-hrpp-h998-j3pp",
+        "expected": "not_affected",
+        "result": "not_returned",
+        "samples": [
+          "syn-5000-b",
+          "syn-5000-c"
+        ]
+      }
+    },
+    "samples": [
+      {
+        "index_sha256": "018e363f4e77d5395c40fd2c33795e5bd2faf57eeb25dc070c7189c37095adb7",
+        "input_sha256": "63cd856b3416c87061dc251c778ba6219063546a3a93b3da46c7b3f34e7eee13",
+        "overlap": 15,
+        "recorded_at": "2026-12-13T09:36:05Z",
+        "requests": {
+          "detail": 545,
+          "querybatch": 50
+        },
+        "sample": "syn-5000-a"
+      },
+      {
+        "index_sha256": "7ff461e948cb67e4fff59c987a129f10f0024774bf813ad15a0c7cfd4177cb39",
+        "input_sha256": "320de8670e6f0d195f3c3259066ea49f6eba131d8f351361eb8c8af7764b7305",
+        "overlap": 16,
+        "recorded_at": "2026-12-13T09:39:04Z",
+        "requests": {
+          "detail": 524,
+          "querybatch": 50
+        },
+        "sample": "syn-5000-b"
+      },
+      {
+        "index_sha256": "80ee7a2b7416548fdf10de47cb3c4e6d120ebf07f9741d252e5009f967122e08",
+        "input_sha256": "0cbbab872d265dad6d7d4e379f19a920f0ea9f8ce34d22f5ff104802c0df4b4a",
+        "overlap": 16,
+        "recorded_at": "2026-12-13T09:41:55Z",
+        "requests": {
+          "detail": 545,
+          "querybatch": 50
+        },
+        "sample": "syn-5000-c"
+      }
+    ]
+  },
+  "npm_audit": {
+    "exit": 1,
+    "input_sha256": "09c50354f9e7a7f6220fb643e30529f4ddc8eafbec831711a3d479779bea7ec8",
+    "inventory": {
+      "demo-probe-000": [
+        "4.17.19"
+      ],
+      "demo-probe-001": [
+        "4.17.20"
+      ],
+      "demo-probe-002": [
+        "4.17.21"
+      ],
+      "demo-probe-003": [
+        "4.17.22"
+      ],
+      "demo-probe-004": [
+        "4.17.1"
+      ],
+      "demo-probe-005": [
+        "4.19.2"
+      ],
+      "demo-probe-006": [
+        "4.20.0"
+      ],
+      "demo-probe-007": [
+        "4.21.0"
+      ],
+      "demo-probe-008": [
+        "4.17.1"
+      ],
+      "demo-probe-009": [
+        "4.19.1"
+      ],
+      "demo-probe-010": [
+        "5.0.0-beta.2"
+      ],
+      "demo-probe-011": [
+        "4.19.2"
+      ],
+      "demo-probe-012": [
+        "4.20.0"
+      ],
+      "demo-probe-013": [
+        "5.0.0-beta.3"
+      ],
+      "demo-probe-014": [
+        "5.0.0"
+      ],
+      "demo-probe-015": [
+        "4.17.19"
+      ],
+      "demo-probe-016": [
+        "4.17.20"
+      ],
+      "demo-probe-017": [
+        "4.17.21"
+      ],
+      "demo-probe-018": [
+        "4.17.22"
+      ],
+      "demo-probe-019": [
+        "0.2.3"
+      ],
+      "demo-probe-020": [
+        "1.2.0"
+      ],
+      "demo-probe-021": [
+        "1.2.5"
+      ],
+      "demo-probe-022": [
+        "0.2.4"
+      ],
+      "demo-probe-023": [
+        "1.2.6"
+      ],
+      "demo-probe-024": [
+        "1.2.8"
+      ],
+      "demo-probe-025": [
+        "7.0.3"
+      ],
+      "demo-probe-026": [
+        "7.0.4"
+      ],
+      "demo-probe-027": [
+        "7.0.5"
+      ],
+      "demo-probe-028": [
+        "7.0.6"
+      ],
+      "demo-probe-029": [
+        "3.0.0"
+      ],
+      "demo-probe-030": [
+        "3.0.1"
+      ],
+      "demo-probe-031": [
+        "3.0.2"
+      ],
+      "demo-probe-032": [
+        "5.1.14"
+      ],
+      "demo-probe-033": [
+        "5.1.15"
+      ],
+      "demo-probe-034": [
+        "5.1.16"
+      ],
+      "demo-probe-035": [
+        "5.1.17"
+      ],
+      "demo-probe-036": [
+        "7.5.21"
+      ],
+      "demo-probe-037": [
+        "7.5.22"
+      ],
+      "demo-probe-038": [
+        "7.5.23"
+      ],
+      "demo-probe-039": [
+        "7.6.0"
+      ],
+      "demo-probe-040": [
+        "3.9.16"
+      ],
+      "demo-probe-041": [
+        "3.9.17"
+      ],
+      "demo-probe-042": [
+        "3.9.18"
+      ],
+      "demo-probe-043": [
+        "3.9.19"
+      ],
+      "demo-probe-044": [
+        "3.11.6"
+      ],
+      "demo-probe-045": [
+        "3.12.0"
+      ],
+      "demo-probe-046": [
+        "3.12.1"
+      ],
+      "demo-probe-047": [
+        "3.12.2"
+      ],
+      "demo-probe-048": [
+        "3.3.4"
+      ],
+      "demo-probe-049": [
+        "3.4.0"
+      ],
+      "demo-probe-050": [
+        "3.4.3"
+      ],
+      "demo-probe-051": [
+        "4.0.0"
+      ],
+      "demo-probe-052": [
+        "4.2.5"
+      ],
+      "demo-probe-053": [
+        "3.3.5"
+      ],
+      "demo-probe-054": [
+        "3.4.4"
+      ],
+      "demo-probe-055": [
+        "3.4.5"
+      ],
+      "demo-probe-056": [
+        "4.2.6"
+      ],
+      "demo-probe-057": [
+        "4.2.7"
+      ],
+      "demo-probe-058": [
+        "7.0.1"
+      ],
+      "demo-probe-059": [
+        "7.0.2"
+      ],
+      "demo-probe-060": [
+        "7.0.3"
+      ],
+      "demo-probe-061": [
+        "7.0.4"
+      ],
+      "demo-probe-062": [
+        "2.0.1"
+      ],
+      "demo-probe-063": [
+        "2.0.2"
+      ],
+      "demo-probe-064": [
+        "2.1.0"
+      ],
+      "demo-probe-065": [
+        "2.1.1"
+      ],
+      "demo-probe-066": [
+        "7.5.1"
+      ],
+      "demo-probe-067": [
+        "7.5.2"
+      ],
+      "demo-probe-068": [
+        "7.5.3"
+      ],
+      "demo-probe-069": [
+        "7.5.4"
+      ],
+      "demo-probe-070": [
+        "5.1.4"
+      ],
+      "demo-probe-071": [
+        "5.1.5"
+      ],
+      "demo-probe-072": [
+        "5.1.6"
+      ],
+      "demo-probe-073": [
+        "5.1.7"
+      ],
+      "demo-probe-074": [
+        "4.0.0"
+      ],
+      "demo-probe-075": [
+        "4.1.0"
+      ],
+      "demo-probe-076": [
+        "4.1.1"
+      ],
+      "demo-probe-077": [
+        "4.1.2"
+      ],
+      "demo-probe-078": [
+        "3.3.5"
+      ],
+      "demo-probe-079": [
+        "3.4.0"
+      ],
+      "demo-probe-080": [
+        "3.4.4"
+      ],
+      "demo-probe-081": [
+        "4.0.0"
+      ],
+      "demo-probe-082": [
+        "4.2.6"
+      ],
+      "demo-probe-083": [
+        "3.3.6"
+      ],
+      "demo-probe-084": [
+        "3.4.5"
+      ],
+      "demo-probe-085": [
+        "4.2.7"
+      ],
+      "demo-probe-086": [
+        "4.2.8"
+      ],
+      "demo-probe-087": [
+        "1.16.3"
+      ],
+      "demo-probe-088": [
+        "2.0.0"
+      ],
+      "demo-probe-089": [
+        "2.1.1"
+      ],
+      "demo-probe-090": [
+        "3.0.0"
+      ],
+      "demo-probe-091": [
+        "3.0.6"
+      ],
+      "demo-probe-092": [
+        "1.16.4"
+      ],
+      "demo-probe-093": [
+        "2.1.2"
+      ],
+      "demo-probe-094": [
+        "3.0.7"
+      ],
+      "demo-probe-095": [
+        "3.0.8"
+      ],
+      "demo-probe-096": [
+        "8.17.0"
+      ],
+      "demo-probe-097": [
+        "8.17.1"
+      ],
+      "demo-probe-098": [
+        "8.17.2"
+      ],
+      "demo-probe-099": [
+        "8.18.0"
+      ],
+      "demo-probe-100": [
+        "6.7.0"
+      ],
+      "demo-probe-101": [
+        "6.15.0"
+      ],
+      "demo-probe-102": [
+        "6.16.0"
+      ],
+      "demo-probe-103": [
+        "6.6.1"
+      ],
+      "demo-probe-104": [
+        "6.16.1"
+      ],
+      "demo-probe-105": [
+        "6.17.0"
+      ],
+      "demo-probe-106": [
+        "6.2.3"
+      ],
+      "demo-probe-107": [
+        "6.3.2"
+      ],
+      "demo-probe-108": [
+        "6.4.0"
+      ],
+      "demo-probe-109": [
+        "6.5.2"
+      ],
+      "demo-probe-110": [
+        "6.6.0"
+      ],
+      "demo-probe-111": [
+        "6.7.2"
+      ],
+      "demo-probe-112": [
+        "6.8.2"
+      ],
+      "demo-probe-113": [
+        "6.9.6"
+      ],
+      "demo-probe-114": [
+        "6.10.2"
+      ],
+      "demo-probe-115": [
+        "6.2.4"
+      ],
+      "demo-probe-116": [
+        "6.3.3"
+      ],
+      "demo-probe-117": [
+        "6.4.1"
+      ],
+      "demo-probe-118": [
+        "6.5.3"
+      ],
+      "demo-probe-119": [
+        "6.6.1"
+      ],
+      "demo-probe-120": [
+        "6.7.3"
+      ],
+      "demo-probe-121": [
+        "6.8.3"
+      ],
+      "demo-probe-122": [
+        "6.9.7"
+      ],
+      "demo-probe-123": [
+        "6.10.3"
+      ]
+    },
+    "outcomes": {
+      "demo-probe-000": "affected",
+      "demo-probe-001": "affected",
+      "demo-probe-002": "not_affected",
+      "demo-probe-003": "not_affected",
+      "demo-probe-004": "affected",
+      "demo-probe-005": "affected",
+      "demo-probe-006": "not_affected",
+      "demo-probe-007": "not_affected",
+      "demo-probe-008": "affected",
+      "demo-probe-009": "affected",
+      "demo-probe-010": "affected",
+      "demo-probe-011": "not_affected",
+      "demo-probe-012": "not_affected",
+      "demo-probe-013": "not_affected",
+      "demo-probe-014": "not_affected",
+      "demo-probe-015": "affected",
+      "demo-probe-016": "affected",
+      "demo-probe-017": "not_affected",
+      "demo-probe-018": "not_affected",
+      "demo-probe-019": "affected",
+      "demo-probe-020": "affected",
+      "demo-probe-021": "affected",
+      "demo-probe-022": "not_affected",
+      "demo-probe-023": "not_affected",
+      "demo-probe-024": "not_affected",
+      "demo-probe-025": "affected",
+      "demo-probe-026": "affected",
+      "demo-probe-027": "not_affected",
+      "demo-probe-028": "not_affected",
+      "demo-probe-029": "affected",
+      "demo-probe-030": "not_affected",
+      "demo-probe-031": "not_affected",
+      "demo-probe-032": "affected",
+      "demo-probe-033": "affected",
+      "demo-probe-034": "not_affected",
+      "demo-probe-035": "not_affected",
+      "demo-probe-036": "affected",
+      "demo-probe-037": "affected",
+      "demo-probe-038": "affected",
+      "demo-probe-039": "affected",
+      "demo-probe-040": "affected",
+      "demo-probe-041": "affected",
+      "demo-probe-042": "not_affected",
+      "demo-probe-043": "not_affected",
+      "demo-probe-044": "affected",
+      "demo-probe-045": "affected",
+      "demo-probe-046": "not_affected",
+      "demo-probe-047": "not_affected",
+      "demo-probe-048": "affected",
+      "demo-probe-049": "affected",
+      "demo-probe-050": "affected",
+      "demo-probe-051": "affected",
+      "demo-probe-052": "affected",
+      "demo-probe-053": "not_affected",
+      "demo-probe-054": "not_affected",
+      "demo-probe-055": "not_affected",
+      "demo-probe-056": "not_affected",
+      "demo-probe-057": "not_affected",
+      "demo-probe-058": "affected",
+      "demo-probe-059": "affected",
+      "demo-probe-060": "not_affected",
+      "demo-probe-061": "not_affected",
+      "demo-probe-062": "affected",
+      "demo-probe-063": "affected",
+      "demo-probe-064": "not_affected",
+      "demo-probe-065": "not_affected",
+      "demo-probe-066": "affected",
+      "demo-probe-067": "affected",
+      "demo-probe-068": "not_affected",
+      "demo-probe-069": "not_affected",
+      "demo-probe-070": "affected",
+      "demo-probe-071": "affected",
+      "demo-probe-072": "not_affected",
+      "demo-probe-073": "not_affected",
+      "demo-probe-074": "affected",
+      "demo-probe-075": "affected",
+      "demo-probe-076": "not_affected",
+      "demo-probe-077": "not_affected",
+      "demo-probe-078": "affected",
+      "demo-probe-079": "affected",
+      "demo-probe-080": "affected",
+      "demo-probe-081": "affected",
+      "demo-probe-082": "affected",
+      "demo-probe-083": "not_affected",
+      "demo-probe-084": "not_affected",
+      "demo-probe-085": "not_affected",
+      "demo-probe-086": "not_affected",
+      "demo-probe-087": "affected",
+      "demo-probe-088": "affected",
+      "demo-probe-089": "affected",
+      "demo-probe-090": "affected",
+      "demo-probe-091": "affected",
+      "demo-probe-092": "not_affected",
+      "demo-probe-093": "not_affected",
+      "demo-probe-094": "not_affected",
+      "demo-probe-095": "not_affected",
+      "demo-probe-096": "affected",
+      "demo-probe-097": "affected",
+      "demo-probe-098": "affected",
+      "demo-probe-099": "not_affected",
+      "demo-probe-100": "affected",
+      "demo-probe-101": "affected",
+      "demo-probe-102": "affected",
+      "demo-probe-103": "not_affected",
+      "demo-probe-104": "not_affected",
+      "demo-probe-105": "not_affected",
+      "demo-probe-106": "affected",
+      "demo-probe-107": "affected",
+      "demo-probe-108": "affected",
+      "demo-probe-109": "affected",
+      "demo-probe-110": "affected",
+      "demo-probe-111": "affected",
+      "demo-probe-112": "affected",
+      "demo-probe-113": "affected",
+      "demo-probe-114": "affected",
+      "demo-probe-115": "not_affected",
+      "demo-probe-116": "not_affected",
+      "demo-probe-117": "not_affected",
+      "demo-probe-118": "not_affected",
+      "demo-probe-119": "not_affected",
+      "demo-probe-120": "not_affected",
+      "demo-probe-121": "not_affected",
+      "demo-probe-122": "not_affected",
+      "demo-probe-123": "not_affected"
+    },
+    "score": {
+      "abstentions_on_known": 0,
+      "accuracy": 0.975806,
+      "decision_rate": 1.0,
+      "f1": 0.976378,
+      "fn": 0,
+      "fp": 3,
+      "known": 124,
+      "matrix": {
+        "affected": {
+          "affected": 62,
+          "missing": 0,
+          "not_affected": 0,
+          "unknown": 0
+        },
+        "not_affected": {
+          "affected": 3,
+          "missing": 0,
+          "not_affected": 59,
+          "unknown": 0
+        },
+        "unknown": {
+          "affected": 0,
+          "missing": 0,
+          "not_affected": 0,
+          "unknown": 0
+        }
+      },
+      "missing": 0,
+      "negatives": 62,
+      "positives": 62,
+      "precision": 0.953846,
+      "recall": 1.0,
+      "tn": 59,
+      "total": 124,
+      "tp": 62,
+      "unknown_correct": 0,
+      "unknown_expected": 0
+    },
+    "version": "11.17.0"
+  },
+  "sbom": {
+    "drop_one": {
+      "batches": [
+        100,
+        24
+      ],
+      "coverage": "complete",
+      "exit": 1,
+      "missing": [
+        "demo-probe-000"
+      ],
+      "outcomes": {
+        "demo-probe-000": "missing",
+        "demo-probe-001": "affected",
+        "demo-probe-002": "not_affected",
+        "demo-probe-003": "not_affected",
+        "demo-probe-004": "affected",
+        "demo-probe-005": "affected",
+        "demo-probe-006": "not_affected",
+        "demo-probe-007": "not_affected",
+        "demo-probe-008": "affected",
+        "demo-probe-009": "affected",
+        "demo-probe-010": "affected",
+        "demo-probe-011": "not_affected",
+        "demo-probe-012": "not_affected",
+        "demo-probe-013": "not_affected",
+        "demo-probe-014": "not_affected",
+        "demo-probe-015": "affected",
+        "demo-probe-016": "affected",
+        "demo-probe-017": "not_affected",
+        "demo-probe-018": "not_affected",
+        "demo-probe-019": "affected",
+        "demo-probe-020": "affected",
+        "demo-probe-021": "affected",
+        "demo-probe-022": "not_affected",
+        "demo-probe-023": "not_affected",
+        "demo-probe-024": "not_affected",
+        "demo-probe-025": "affected",
+        "demo-probe-026": "affected",
+        "demo-probe-027": "not_affected",
+        "demo-probe-028": "not_affected",
+        "demo-probe-029": "affected",
+        "demo-probe-030": "not_affected",
+        "demo-probe-031": "not_affected",
+        "demo-probe-032": "affected",
+        "demo-probe-033": "affected",
+        "demo-probe-034": "not_affected",
+        "demo-probe-035": "not_affected",
+        "demo-probe-036": "affected",
+        "demo-probe-037": "affected",
+        "demo-probe-038": "affected",
+        "demo-probe-039": "affected",
+        "demo-probe-040": "affected",
+        "demo-probe-041": "affected",
+        "demo-probe-042": "not_affected",
+        "demo-probe-043": "not_affected",
+        "demo-probe-044": "affected",
+        "demo-probe-045": "affected",
+        "demo-probe-046": "not_affected",
+        "demo-probe-047": "not_affected",
+        "demo-probe-048": "affected",
+        "demo-probe-049": "affected",
+        "demo-probe-050": "affected",
+        "demo-probe-051": "affected",
+        "demo-probe-052": "affected",
+        "demo-probe-053": "not_affected",
+        "demo-probe-054": "not_affected",
+        "demo-probe-055": "not_affected",
+        "demo-probe-056": "not_affected",
+        "demo-probe-057": "not_affected",
+        "demo-probe-058": "affected",
+        "demo-probe-059": "affected",
+        "demo-probe-060": "not_affected",
+        "demo-probe-061": "not_affected",
+        "demo-probe-062": "affected",
+        "demo-probe-063": "affected",
+        "demo-probe-064": "not_affected",
+        "demo-probe-065": "not_affected",
+        "demo-probe-066": "affected",
+        "demo-probe-067": "affected",
+        "demo-probe-068": "not_affected",
+        "demo-probe-069": "not_affected",
+        "demo-probe-070": "affected",
+        "demo-probe-071": "affected",
+        "demo-probe-072": "not_affected",
+        "demo-probe-073": "not_affected",
+        "demo-probe-074": "affected",
+        "demo-probe-075": "affected",
+        "demo-probe-076": "not_affected",
+        "demo-probe-077": "not_affected",
+        "demo-probe-078": "affected",
+        "demo-probe-079": "affected",
+        "demo-probe-080": "affected",
+        "demo-probe-081": "affected",
+        "demo-probe-082": "affected",
+        "demo-probe-083": "not_affected",
+        "demo-probe-084": "not_affected",
+        "demo-probe-085": "not_affected",
+        "demo-probe-086": "not_affected",
+        "demo-probe-087": "affected",
+        "demo-probe-088": "affected",
+        "demo-probe-089": "affected",
+        "demo-probe-090": "affected",
+        "demo-probe-091": "affected",
+        "demo-probe-092": "not_affected",
+        "demo-probe-093": "not_affected",
+        "demo-probe-094": "not_affected",
+        "demo-probe-095": "not_affected",
+        "demo-probe-096": "affected",
+        "demo-probe-097": "affected",
+        "demo-probe-098": "affected",
+        "demo-probe-099": "not_affected",
+        "demo-probe-100": "affected",
+        "demo-probe-101": "affected",
+        "demo-probe-102": "affected",
+        "demo-probe-103": "not_affected",
+        "demo-probe-104": "not_affected",
+        "demo-probe-105": "not_affected",
+        "demo-probe-106": "affected",
+        "demo-probe-107": "affected",
+        "demo-probe-108": "affected",
+        "demo-probe-109": "affected",
+        "demo-probe-110": "affected",
+        "demo-probe-111": "affected",
+        "demo-probe-112": "affected",
+        "demo-probe-113": "affected",
+        "demo-probe-114": "affected",
+        "demo-probe-115": "not_affected",
+        "demo-probe-116": "not_affected",
+        "demo-probe-117": "not_affected",
+        "demo-probe-118": "not_affected",
+        "demo-probe-119": "not_affected",
+        "demo-probe-120": "not_affected",
+        "demo-probe-121": "not_affected",
+        "demo-probe-122": "not_affected",
+        "demo-probe-123": "not_affected"
+      },
+      "replay_equal": true,
+      "score": {
+        "abstentions_on_known": 0,
+        "accuracy": 0.967742,
+        "decision_rate": 0.991935,
+        "f1": 0.968254,
+        "fn": 1,
+        "fp": 3,
+        "known": 124,
+        "matrix": {
+          "affected": {
+            "affected": 61,
+            "missing": 1,
+            "not_affected": 0,
+            "unknown": 0
+          },
+          "not_affected": {
+            "affected": 3,
+            "missing": 0,
+            "not_affected": 59,
+            "unknown": 0
+          },
+          "unknown": {
+            "affected": 0,
+            "missing": 0,
+            "not_affected": 0,
+            "unknown": 0
+          }
+        },
+        "missing": 1,
+        "negatives": 62,
+        "positives": 62,
+        "precision": 0.953125,
+        "recall": 0.983871,
+        "tn": 59,
+        "total": 124,
+        "tp": 61,
+        "unknown_correct": 0,
+        "unknown_expected": 0
+      }
+    },
+    "input_sha256": "09c50354f9e7a7f6220fb643e30529f4ddc8eafbec831711a3d479779bea7ec8",
+    "normal": {
+      "batches": [
+        100,
+        24
+      ],
+      "coverage": "complete",
+      "exit": 1,
+      "missing": [],
+      "outcomes": {
+        "demo-probe-000": "affected",
+        "demo-probe-001": "affected",
+        "demo-probe-002": "not_affected",
+        "demo-probe-003": "not_affected",
+        "demo-probe-004": "affected",
+        "demo-probe-005": "affected",
+        "demo-probe-006": "not_affected",
+        "demo-probe-007": "not_affected",
+        "demo-probe-008": "affected",
+        "demo-probe-009": "affected",
+        "demo-probe-010": "affected",
+        "demo-probe-011": "not_affected",
+        "demo-probe-012": "not_affected",
+        "demo-probe-013": "not_affected",
+        "demo-probe-014": "not_affected",
+        "demo-probe-015": "affected",
+        "demo-probe-016": "affected",
+        "demo-probe-017": "not_affected",
+        "demo-probe-018": "not_affected",
+        "demo-probe-019": "affected",
+        "demo-probe-020": "affected",
+        "demo-probe-021": "affected",
+        "demo-probe-022": "not_affected",
+        "demo-probe-023": "not_affected",
+        "demo-probe-024": "not_affected",
+        "demo-probe-025": "affected",
+        "demo-probe-026": "affected",
+        "demo-probe-027": "not_affected",
+        "demo-probe-028": "not_affected",
+        "demo-probe-029": "affected",
+        "demo-probe-030": "not_affected",
+        "demo-probe-031": "not_affected",
+        "demo-probe-032": "affected",
+        "demo-probe-033": "affected",
+        "demo-probe-034": "not_affected",
+        "demo-probe-035": "not_affected",
+        "demo-probe-036": "affected",
+        "demo-probe-037": "affected",
+        "demo-probe-038": "affected",
+        "demo-probe-039": "affected",
+        "demo-probe-040": "affected",
+        "demo-probe-041": "affected",
+        "demo-probe-042": "not_affected",
+        "demo-probe-043": "not_affected",
+        "demo-probe-044": "affected",
+        "demo-probe-045": "affected",
+        "demo-probe-046": "not_affected",
+        "demo-probe-047": "not_affected",
+        "demo-probe-048": "affected",
+        "demo-probe-049": "affected",
+        "demo-probe-050": "affected",
+        "demo-probe-051": "affected",
+        "demo-probe-052": "affected",
+        "demo-probe-053": "not_affected",
+        "demo-probe-054": "not_affected",
+        "demo-probe-055": "not_affected",
+        "demo-probe-056": "not_affected",
+        "demo-probe-057": "not_affected",
+        "demo-probe-058": "affected",
+        "demo-probe-059": "affected",
+        "demo-probe-060": "not_affected",
+        "demo-probe-061": "not_affected",
+        "demo-probe-062": "affected",
+        "demo-probe-063": "affected",
+        "demo-probe-064": "not_affected",
+        "demo-probe-065": "not_affected",
+        "demo-probe-066": "affected",
+        "demo-probe-067": "affected",
+        "demo-probe-068": "not_affected",
+        "demo-probe-069": "not_affected",
+        "demo-probe-070": "affected",
+        "demo-probe-071": "affected",
+        "demo-probe-072": "not_affected",
+        "demo-probe-073": "not_affected",
+        "demo-probe-074": "affected",
+        "demo-probe-075": "affected",
+        "demo-probe-076": "not_affected",
+        "demo-probe-077": "not_affected",
+        "demo-probe-078": "affected",
+        "demo-probe-079": "affected",
+        "demo-probe-080": "affected",
+        "demo-probe-081": "affected",
+        "demo-probe-082": "affected",
+        "demo-probe-083": "not_affected",
+        "demo-probe-084": "not_affected",
+        "demo-probe-085": "not_affected",
+        "demo-probe-086": "not_affected",
+        "demo-probe-087": "affected",
+        "demo-probe-088": "affected",
+        "demo-probe-089": "affected",
+        "demo-probe-090": "affected",
+        "demo-probe-091": "affected",
+        "demo-probe-092": "not_affected",
+        "demo-probe-093": "not_affected",
+        "demo-probe-094": "not_affected",
+        "demo-probe-095": "not_affected",
+        "demo-probe-096": "affected",
+        "demo-probe-097": "affected",
+        "demo-probe-098": "affected",
+        "demo-probe-099": "not_affected",
+        "demo-probe-100": "affected",
+        "demo-probe-101": "affected",
+        "demo-probe-102": "affected",
+        "demo-probe-103": "not_affected",
+        "demo-probe-104": "not_affected",
+        "demo-probe-105": "not_affected",
+        "demo-probe-106": "affected",
+        "demo-probe-107": "affected",
+        "demo-probe-108": "affected",
+        "demo-probe-109": "affected",
+        "demo-probe-110": "affected",
+        "demo-probe-111": "affected",
+        "demo-probe-112": "affected",
+        "demo-probe-113": "affected",
+        "demo-probe-114": "affected",
+        "demo-probe-115": "not_affected",
+        "demo-probe-116": "not_affected",
+        "demo-probe-117": "not_affected",
+        "demo-probe-118": "not_affected",
+        "demo-probe-119": "not_affected",
+        "demo-probe-120": "not_affected",
+        "demo-probe-121": "not_affected",
+        "demo-probe-122": "not_affected",
+        "demo-probe-123": "not_affected"
+      },
+      "replay_equal": true,
+      "score": {
+        "abstentions_on_known": 0,
+        "accuracy": 0.975806,
+        "decision_rate": 1.0,
+        "f1": 0.976378,
+        "fn": 0,
+        "fp": 3,
+        "known": 124,
+        "matrix": {
+          "affected": {
+            "affected": 62,
+            "missing": 0,
+            "not_affected": 0,
+            "unknown": 0
+          },
+          "not_affected": {
+            "affected": 3,
+            "missing": 0,
+            "not_affected": 59,
+            "unknown": 0
+          },
+          "unknown": {
+            "affected": 0,
+            "missing": 0,
+            "not_affected": 0,
+            "unknown": 0
+          }
+        },
+        "missing": 0,
+        "negatives": 62,
+        "positives": 62,
+        "precision": 0.953846,
+        "recall": 1.0,
+        "tn": 59,
+        "total": 124,
+        "tp": 62,
+        "unknown_correct": 0,
+        "unknown_expected": 0
+      }
+    }
+  }
+}

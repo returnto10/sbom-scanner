@@ -1,0 +1,291 @@
+{
+  "format": 1,
+  "generated_at": "2026-12-13T16:16:23Z",
+  "repeats": 2,
+  "states": [
+    "cold",
+    "warm"
+  ],
+  "live": false,
+  "manifest_sha256": "f553843badb7125c3124002ae779c3bbb998c5d3c23020c219b7ca5377f1d50a",
+  "scan_config": {
+    "scope": "version",
+    "batch_size": 100,
+    "workers": 8,
+    "public": true,
+    "note": [
+      "public=true is required: the default policy blocks every package it was not",
+      "told is public, which would measure the blocked path instead of the scan.",
+      "scope=version lets OSV pre-match, matching what the CLI does by default."
+    ]
+  },
+  "environment": {
+    "python": "3.13.0",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "cpu_count": 22,
+    "tool_version": "sbom-scanner/0.1.0"
+  },
+  "host_probe": {
+    "before": {
+      "cpu_iterations_per_second": 22954154,
+      "create_median_us": 920.1,
+      "create_p95_us": 1739.0,
+      "read_median_us": 136.8,
+      "files": 60,
+      "iterations": 1000000
+    },
+    "after": {
+      "cpu_iterations_per_second": 21989718,
+      "create_median_us": 829.7,
+      "create_p95_us": 1983.7,
+      "read_median_us": 133.8,
+      "files": 60,
+      "iterations": 1000000
+    },
+    "accepted": false
+  },
+  "samples": [
+    {
+      "sample": "syn-100-a",
+      "kind": "synthetic",
+      "input": {
+        "target_components": 100,
+        "picked": 100,
+        "pool_available": 5053,
+        "shortfall": 0,
+        "kind": "synthetic",
+        "bytes": 7158
+      },
+      "states": {
+        "cold": {
+          "sample": "syn-100-a",
+          "state": "cold",
+          "repeats": 2,
+          "live": false,
+          "warmup": null,
+          "runs": [
+            {
+              "seconds": 0.9665,
+              "cpu_seconds": 0.3906,
+              "pid": 40724,
+              "requests": {
+                "querybatch": 1,
+                "detail": 21
+              },
+              "misses": [],
+              "components": 100,
+              "affected": 23,
+              "coverage": "complete",
+              "verdict_digest": "ecd3039f74b3f916a2567156ecc66047a607eb606613440be0d4beeb4ecd721f",
+              "counts": {
+                "components": 100,
+                "occurrences": 100,
+                "advisories": 23,
+                "affected": 23,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 36089856,
+              "peak_rss": 37195776
+            },
+            {
+              "seconds": 0.9837,
+              "cpu_seconds": 0.4375,
+              "pid": 36524,
+              "requests": {
+                "querybatch": 1,
+                "detail": 21
+              },
+              "misses": [],
+              "components": 100,
+              "affected": 23,
+              "coverage": "complete",
+              "verdict_digest": "ecd3039f74b3f916a2567156ecc66047a607eb606613440be0d4beeb4ecd721f",
+              "counts": {
+                "components": 100,
+                "occurrences": 100,
+                "advisories": 23,
+                "affected": 23,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 35917824,
+              "peak_rss": 37085184
+            }
+          ],
+          "fixture_meta": {
+            "sample": "syn-100-a",
+            "kind": "synthetic",
+            "recorded_at": "2026-12-13T09:04:11Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "target_components": 100,
+              "picked": 100,
+              "pool_available": 5053,
+              "shortfall": 0,
+              "kind": "synthetic",
+              "bytes": 7158
+            },
+            "components": 100,
+            "advisories": 23,
+            "affected": 23,
+            "coverage": "complete",
+            "verdict_digest": "ecd3039f74b3f916a2567156ecc66047a607eb606613440be0d4beeb4ecd721f",
+            "counts": {
+              "components": 100,
+              "occurrences": 100,
+              "advisories": 23,
+              "affected": 23,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 1,
+              "detail": 21
+            },
+            "live_requests": 22,
+            "frozen_requests": 22,
+            "failures": [],
+            "record_seconds": 5.956
+          }
+        },
+        "warm": {
+          "sample": "syn-100-a",
+          "state": "warm",
+          "repeats": 2,
+          "live": false,
+          "warmup": {
+            "seconds": 0.8475,
+            "cpu_seconds": 0.1562,
+            "pid": 37728,
+            "requests": {
+              "querybatch": 1,
+              "detail": 21
+            },
+            "misses": [],
+            "components": 100,
+            "affected": 23,
+            "coverage": "complete",
+            "verdict_digest": "ecd3039f74b3f916a2567156ecc66047a607eb606613440be0d4beeb4ecd721f",
+            "rss_before": 41418752,
+            "peak_rss": 42975232
+          },
+          "runs": [
+            {
+              "seconds": 0.8599,
+              "cpu_seconds": 0.2188,
+              "pid": 4216,
+              "requests": {
+                "querybatch": 1
+              },
+              "misses": [],
+              "components": 100,
+              "affected": 23,
+              "coverage": "complete",
+              "verdict_digest": "ecd3039f74b3f916a2567156ecc66047a607eb606613440be0d4beeb4ecd721f",
+              "counts": {
+                "components": 100,
+                "occurrences": 100,
+                "advisories": 23,
+                "affected": 23,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 35885056,
+              "peak_rss": 36687872
+            },
+            {
+              "seconds": 0.8634,
+              "cpu_seconds": 0.2188,
+              "pid": 21100,
+              "requests": {
+                "querybatch": 1
+              },
+              "misses": [],
+              "components": 100,
+              "affected": 23,
+              "coverage": "complete",
+              "verdict_digest": "ecd3039f74b3f916a2567156ecc66047a607eb606613440be0d4beeb4ecd721f",
+              "counts": {
+                "components": 100,
+                "occurrences": 100,
+                "advisories": 23,
+                "affected": 23,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 35950592,
+              "peak_rss": 36864000
+            }
+          ],
+          "fixture_meta": {
+            "sample": "syn-100-a",
+            "kind": "synthetic",
+            "recorded_at": "2026-12-13T09:04:11Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "target_components": 100,
+              "picked": 100,
+              "pool_available": 5053,
+              "shortfall": 0,
+              "kind": "synthetic",
+              "bytes": 7158
+            },
+            "components": 100,
+            "advisories": 23,
+            "affected": 23,
+            "coverage": "complete",
+            "verdict_digest": "ecd3039f74b3f916a2567156ecc66047a607eb606613440be0d4beeb4ecd721f",
+            "counts": {
+              "components": 100,
+              "occurrences": 100,
+              "advisories": 23,
+              "affected": 23,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 1,
+              "detail": 21
+            },
+            "live_requests": 22,
+            "frozen_requests": 22,
+            "failures": [],
+            "record_seconds": 5.956
+          }
+        }
+      }
+    }
+  ]
+}

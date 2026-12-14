@@ -1,0 +1,470 @@
+[
+  {
+    "advisory": "CTRL-REOPEN",
+    "ecosystem": "npm",
+    "name": "demo-reopen",
+    "basis": "[1,2) + [3,4)",
+    "affected": [
+      "1.0.0",
+      "1.9.9",
+      "3.0.0",
+      "3.9.9"
+    ],
+    "not_affected": [
+      "0.9.9",
+      "2.0.0",
+      "2.9.9",
+      "4.0.0"
+    ],
+    "unknown": [],
+    "record": {
+      "id": "CTRL-REOPEN",
+      "modified": "2026-01-01T00:00:00Z",
+      "affected": [
+        {
+          "package": {
+            "name": "demo-reopen",
+            "ecosystem": "npm"
+          },
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "fixed": "4.0.0"
+                },
+                {
+                  "introduced": "1.0.0"
+                },
+                {
+                  "introduced": "3.0.0"
+                },
+                {
+                  "fixed": "2.0.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "advisory": "CTRL-PRERELEASE",
+    "ecosystem": "npm",
+    "name": "demo-prerelease",
+    "basis": "[rc.2, release)",
+    "affected": [
+      "1.0.0-rc.2",
+      "1.0.0-rc.10"
+    ],
+    "not_affected": [
+      "1.0.0-rc.1",
+      "1.0.0",
+      "1.0.0+local"
+    ],
+    "unknown": [],
+    "record": {
+      "id": "CTRL-PRERELEASE",
+      "modified": "2026-01-01T00:00:00Z",
+      "affected": [
+        {
+          "package": {
+            "name": "demo-prerelease",
+            "ecosystem": "npm"
+          },
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "1.0.0-rc.2"
+                },
+                {
+                  "fixed": "1.0.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "advisory": "CTRL-LIMIT",
+    "ecosystem": "npm",
+    "name": "demo-limit",
+    "basis": "[0,2.0.0)",
+    "affected": [
+      "0.0.0-alpha",
+      "1.9.9"
+    ],
+    "not_affected": [
+      "2.0.0",
+      "2.0.1"
+    ],
+    "unknown": [],
+    "record": {
+      "id": "CTRL-LIMIT",
+      "modified": "2026-01-01T00:00:00Z",
+      "affected": [
+        {
+          "package": {
+            "name": "demo-limit",
+            "ecosystem": "npm"
+          },
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "limit": "2.0.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "advisory": "CTRL-BUILD",
+    "ecosystem": "npm",
+    "name": "demo-build",
+    "basis": "explicit versions, build metadata ignored",
+    "affected": [
+      "1.0.0",
+      "1.0.0+abc"
+    ],
+    "not_affected": [
+      "1.0.0-rc.1",
+      "1.0.1"
+    ],
+    "unknown": [],
+    "record": {
+      "id": "CTRL-BUILD",
+      "modified": "2026-01-01T00:00:00Z",
+      "affected": [
+        {
+          "package": {
+            "name": "demo-build",
+            "ecosystem": "npm"
+          },
+          "versions": [
+            "1.0.0+xyz"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "advisory": "CTRL-CLOSED",
+    "ecosystem": "PyPI",
+    "name": "demo-closed",
+    "basis": "[1.1rc1,1.1]",
+    "affected": [
+      "1.1rc1",
+      "1.1",
+      "1.1.0"
+    ],
+    "not_affected": [
+      "1.1b1",
+      "1.1.post1",
+      "1.2"
+    ],
+    "unknown": [],
+    "record": {
+      "id": "CTRL-CLOSED",
+      "modified": "2026-01-01T00:00:00Z",
+      "affected": [
+        {
+          "package": {
+            "name": "demo-closed",
+            "ecosystem": "PyPI"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "1.1rc1"
+                },
+                {
+                  "last_affected": "1.1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "advisory": "CTRL-EPOCH",
+    "ecosystem": "PyPI",
+    "name": "demo-epoch",
+    "basis": "[1!1.0,1!2.0)",
+    "affected": [
+      "1!1.0",
+      "1!2.0rc1"
+    ],
+    "not_affected": [
+      "9999.0",
+      "1!2.0",
+      "2!0.1"
+    ],
+    "unknown": [],
+    "record": {
+      "id": "CTRL-EPOCH",
+      "modified": "2026-01-01T00:00:00Z",
+      "affected": [
+        {
+          "package": {
+            "name": "demo-epoch",
+            "ecosystem": "PyPI"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "1!1.0"
+                },
+                {
+                  "fixed": "1!2.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "advisory": "CTRL-UNION",
+    "ecosystem": "PyPI",
+    "name": "demo-union",
+    "basis": "before 1.0 plus 2.0",
+    "affected": [
+      "0.9",
+      "1.0.dev1",
+      "2.0.0"
+    ],
+    "not_affected": [
+      "1.0",
+      "1.0+local",
+      "2.0.post1"
+    ],
+    "unknown": [],
+    "record": {
+      "id": "CTRL-UNION",
+      "modified": "2026-01-01T00:00:00Z",
+      "affected": [
+        {
+          "package": {
+            "name": "demo-union",
+            "ecosystem": "PyPI"
+          },
+          "versions": [
+            "2.0"
+          ],
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "1.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "advisory": "CTRL-WITHDRAWN",
+    "ecosystem": "npm",
+    "name": "demo-withdrawn",
+    "basis": "withdrawn",
+    "affected": [],
+    "not_affected": [],
+    "unknown": [
+      "0.0.1",
+      "1.0.0"
+    ],
+    "record": {
+      "id": "CTRL-WITHDRAWN",
+      "modified": "2026-01-01T00:00:00Z",
+      "affected": [
+        {
+          "package": {
+            "name": "demo-withdrawn",
+            "ecosystem": "npm"
+          },
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "withdrawn": "2026-01-01T00:00:00Z"
+    }
+  },
+  {
+    "advisory": "CTRL-UNSUPPORTED",
+    "ecosystem": "PyPI",
+    "name": "demo-unsupported",
+    "basis": "git-only range",
+    "affected": [],
+    "not_affected": [],
+    "unknown": [
+      "1.0",
+      "2.0"
+    ],
+    "record": {
+      "id": "CTRL-UNSUPPORTED",
+      "modified": "2026-01-01T00:00:00Z",
+      "affected": [
+        {
+          "package": {
+            "name": "demo-unsupported",
+            "ecosystem": "PyPI"
+          },
+          "ranges": [
+            {
+              "type": "GIT",
+              "events": [
+                {
+                  "introduced": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "advisory": "CTRL-CONFLICT",
+    "ecosystem": "npm",
+    "name": "demo-conflict",
+    "basis": "same endpoint conflict",
+    "affected": [],
+    "not_affected": [],
+    "unknown": [
+      "1.0.0",
+      "2.0.0"
+    ],
+    "record": {
+      "id": "CTRL-CONFLICT",
+      "modified": "2026-01-01T00:00:00Z",
+      "affected": [
+        {
+          "package": {
+            "name": "demo-conflict",
+            "ecosystem": "npm"
+          },
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "1.0.0"
+                },
+                {
+                  "fixed": "1.0.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "advisory": "CTRL-MIXED",
+    "ecosystem": "PyPI",
+    "name": "demo-mixed",
+    "basis": "positive evidence wins, otherwise unknown",
+    "affected": [
+      "1.0"
+    ],
+    "not_affected": [],
+    "unknown": [
+      "1.1",
+      "1.2"
+    ],
+    "record": {
+      "id": "CTRL-MIXED",
+      "modified": "2026-01-01T00:00:00Z",
+      "affected": [
+        {
+          "package": {
+            "name": "demo-mixed",
+            "ecosystem": "PyPI"
+          },
+          "versions": [
+            "1.0"
+          ],
+          "ranges": [
+            {
+              "type": "GIT",
+              "events": [
+                {
+                  "introduced": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "advisory": "CTRL-BAD",
+    "ecosystem": "npm",
+    "name": "demo-bad",
+    "basis": "missing introduction",
+    "affected": [],
+    "not_affected": [],
+    "unknown": [
+      "1.0.0",
+      "2.0.0"
+    ],
+    "record": {
+      "id": "CTRL-BAD",
+      "modified": "2026-01-01T00:00:00Z",
+      "affected": [
+        {
+          "package": {
+            "name": "demo-bad",
+            "ecosystem": "npm"
+          },
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "fixed": "2.0.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

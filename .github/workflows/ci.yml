@@ -1,0 +1,65 @@
+# tools/ci_local.py reads the run steps from this workflow for local verification.
+name: ci
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    # The suite requires PostgreSQL for storage, history, diff, the job
+    # queue, leases, cancellation. Without a database they skip, and a suite that
+    # skips its hardest half is not a gate. So the service is not optional here.
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: sbom
+          POSTGRES_PASSWORD: sbom_ci_only
+          POSTGRES_DB: sbom
+        ports:
+          - 127.0.0.1:5432:5432
+        options: >-
+          --health-cmd "pg_isready -U sbom -d sbom"
+          --health-interval 5s
+          --health-timeout 3s
+          --health-retries 12
+    env:
+      SBOM_TEST_DSN: postgresql://sbom:sbom_ci_only@127.0.0.1:5432/sbom
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+
+      - name: install
+        # requirements-dev.txt pins setuptools too, which is what makes
+        # --no-build-isolation safe: the build backend is the pinned one, not
+        # whatever pip would download at build time.
+        run: |
+          python -m pip install -r requirements-dev.txt
+          python -m pip install --no-build-isolation -e '.[postgres]'
+
+      - name: tests
+        # Coverage wraps the run instead of following it, so the expensive suite
+        # executes once. A failing test still fails the step: coverage passes the
+        # exit status through.
+        run: python -m coverage run --branch --source=sbom_scanner -m unittest discover -s tests -q
+
+      - name: coverage floor
+        # Database availability is enforced separately in test_storage.
+        run: python -m coverage report -m --fail-under=90
+
+      - name: committed evidence still adds up
+        # Re-aggregates docs/validation/e1-runs.json against the consistency
+        # checks (warm sends no detail request, every repeat agrees, cold and warm
+        # reach the same verdicts). No scanning, no network: it audits the numbers
+        # in the repository instead of re-measuring them.
+        run: python tools/benchmark.py report > /dev/null

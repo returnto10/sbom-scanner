@@ -1,0 +1,12 @@
+{
+  "id": "real-mocha",
+  "url": "https://raw.githubusercontent.com/mochajs/mocha/v10.2.0/package-lock.json",
+  "ref": "v10.2.0",
+  "ref_kind": "tag",
+  "http_status": 200,
+  "fetched_at": "2026-12-13T09:03:27Z",
+  "sha256": "dbc8dd8b3d6d0d5de280106dd54df2df629bf2f76fcc08bab203c360a23338a4",
+  "bytes": 1585606,
+  "license": "MIT",
+  "license_status": "declared"
+}

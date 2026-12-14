@@ -1,0 +1,25 @@
+name: sbom
+
+# Local-only by design: the API binds to 127.0.0.1 and this database is not
+# published beyond loopback. Nothing here is meant for a shared network.
+services:
+  postgres:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-sbom}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-sbom_local_only}
+      POSTGRES_DB: ${POSTGRES_DB:-sbom}
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+      start_period: 5s
+
+volumes:
+  pgdata:

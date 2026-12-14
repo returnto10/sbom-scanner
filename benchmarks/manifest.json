@@ -1,0 +1,270 @@
+{
+  "format": 1,
+  "note": [
+    "What is measured, on what, with which settings. Everything here is a claim that",
+    "docs/evaluation.md repeats; tools/benchmark.py refuses to run when a sample it",
+    "declares is missing or its bytes no longer hash to the recorded value.",
+    "Real samples are pinned by tag *and* by sha256 of the lockfile: the GitHub API",
+    "was rate limited from this network, so a commit sha could not be resolved for",
+    "each tag. A tag can be moved upstream; the sha256 cannot. provenance.json in",
+    "each sample directory records the URL that was fetched, when, and the digest.",
+    "Licenses are declared from the repository's own metadata and were not verified",
+    "against a LICENSE file; that is why the field says \"declared\"."
+  ],
+  "tool": "sbom-scanner",
+  "osv": {
+    "base_url": "https://api.osv.dev"
+  },
+  "scan_config": {
+    "scope": "version",
+    "batch_size": 100,
+    "workers": 8,
+    "public": true,
+    "note": [
+      "public=true is required: the default policy blocks every package it was not",
+      "told is public, which would measure the blocked path instead of the scan.",
+      "scope=version lets OSV pre-match, matching what the CLI does by default."
+    ]
+  },
+  "scenarios": {
+    "cold": "an empty evidence directory: every candidate sweep and every advisory detail is a request",
+    "warm": "the evidence directory left behind by the cold run: candidate sweeps still go out, details are cache hits",
+    "note": [
+      "cold vs warm separates network cost from local cost, and the request counters",
+      "prove it: a warm run must issue zero detail requests. If it issues any, the",
+      "cache did not do what this benchmark claims it does."
+    ]
+  },
+  "samples": [
+    {
+      "id": "real-axios",
+      "kind": "real",
+      "ecosystem": "npm",
+      "source": {
+        "repo": "axios/axios",
+        "ref": "v1.6.0",
+        "ref_kind": "tag",
+        "path": "package-lock.json",
+        "license": "MIT",
+        "license_status": "declared"
+      }
+    },
+    {
+      "id": "real-tailwindcss",
+      "kind": "real",
+      "ecosystem": "npm",
+      "source": {
+        "repo": "tailwindlabs/tailwindcss",
+        "ref": "v3.3.6",
+        "ref_kind": "tag",
+        "path": "package-lock.json",
+        "license": "MIT",
+        "license_status": "declared"
+      }
+    },
+    {
+      "id": "real-handlebars",
+      "kind": "real",
+      "ecosystem": "npm",
+      "source": {
+        "repo": "handlebars-lang/handlebars.js",
+        "ref": "v4.7.8",
+        "ref_kind": "tag",
+        "path": "package-lock.json",
+        "license": "MIT",
+        "license_status": "declared"
+      }
+    },
+    {
+      "id": "real-luxon",
+      "kind": "real",
+      "ecosystem": "npm",
+      "source": {
+        "repo": "moment/luxon",
+        "ref": "3.4.4",
+        "ref_kind": "tag",
+        "path": "package-lock.json",
+        "license": "MIT",
+        "license_status": "declared"
+      }
+    },
+    {
+      "id": "real-koa",
+      "kind": "real",
+      "ecosystem": "npm",
+      "source": {
+        "repo": "koajs/koa",
+        "ref": "2.14.2",
+        "ref_kind": "tag",
+        "path": "package-lock.json",
+        "license": "MIT",
+        "license_status": "declared"
+      }
+    },
+    {
+      "id": "real-date-fns",
+      "kind": "real",
+      "ecosystem": "npm",
+      "source": {
+        "repo": "date-fns/date-fns",
+        "ref": "v3.0.0",
+        "ref_kind": "tag",
+        "path": "package-lock.json",
+        "license": "MIT",
+        "license_status": "declared"
+      }
+    },
+    {
+      "id": "real-marked",
+      "kind": "real",
+      "ecosystem": "npm",
+      "source": {
+        "repo": "markedjs/marked",
+        "ref": "v9.1.6",
+        "ref_kind": "tag",
+        "path": "package-lock.json",
+        "license": "MIT",
+        "license_status": "declared"
+      }
+    },
+    {
+      "id": "real-socketio",
+      "kind": "real",
+      "ecosystem": "npm",
+      "source": {
+        "repo": "socketio/socket.io",
+        "ref": "4.7.2",
+        "ref_kind": "tag",
+        "path": "package-lock.json",
+        "license": "MIT",
+        "license_status": "declared"
+      }
+    },
+    {
+      "id": "real-highlightjs",
+      "kind": "real",
+      "ecosystem": "npm",
+      "source": {
+        "repo": "highlightjs/highlight.js",
+        "ref": "11.9.0",
+        "ref_kind": "tag",
+        "path": "package-lock.json",
+        "license": "BSD-3-Clause",
+        "license_status": "declared"
+      }
+    },
+    {
+      "id": "real-mocha",
+      "kind": "real",
+      "ecosystem": "npm",
+      "source": {
+        "repo": "mochajs/mocha",
+        "ref": "v10.2.0",
+        "ref_kind": "tag",
+        "path": "package-lock.json",
+        "license": "MIT",
+        "license_status": "declared"
+      }
+    },
+    {
+      "id": "syn-100-a",
+      "kind": "synthetic",
+      "ecosystem": "npm",
+      "generator": {
+        "pool": "real",
+        "target_components": 100,
+        "seed": 2026121311
+      }
+    },
+    {
+      "id": "syn-100-b",
+      "kind": "synthetic",
+      "ecosystem": "npm",
+      "generator": {
+        "pool": "real",
+        "target_components": 100,
+        "seed": 2026121312
+      }
+    },
+    {
+      "id": "syn-100-c",
+      "kind": "synthetic",
+      "ecosystem": "npm",
+      "generator": {
+        "pool": "real",
+        "target_components": 100,
+        "seed": 2026121313
+      }
+    },
+    {
+      "id": "syn-100-d",
+      "kind": "synthetic",
+      "ecosystem": "npm",
+      "generator": {
+        "pool": "real",
+        "target_components": 100,
+        "seed": 2026121314
+      }
+    },
+    {
+      "id": "syn-1000-a",
+      "kind": "synthetic",
+      "ecosystem": "npm",
+      "generator": {
+        "pool": "real",
+        "target_components": 1000,
+        "seed": 2026121321
+      }
+    },
+    {
+      "id": "syn-1000-b",
+      "kind": "synthetic",
+      "ecosystem": "npm",
+      "generator": {
+        "pool": "real",
+        "target_components": 1000,
+        "seed": 2026121322
+      }
+    },
+    {
+      "id": "syn-1000-c",
+      "kind": "synthetic",
+      "ecosystem": "npm",
+      "generator": {
+        "pool": "real",
+        "target_components": 1000,
+        "seed": 2026121323
+      }
+    },
+    {
+      "id": "syn-5000-a",
+      "kind": "synthetic",
+      "ecosystem": "npm",
+      "generator": {
+        "pool": "real",
+        "target_components": 5000,
+        "seed": 2026121331
+      }
+    },
+    {
+      "id": "syn-5000-b",
+      "kind": "synthetic",
+      "ecosystem": "npm",
+      "generator": {
+        "pool": "real",
+        "target_components": 5000,
+        "seed": 2026121332
+      }
+    },
+    {
+      "id": "syn-5000-c",
+      "kind": "synthetic",
+      "ecosystem": "npm",
+      "generator": {
+        "pool": "real",
+        "target_components": 5000,
+        "seed": 2026121333
+      }
+    }
+  ]
+}

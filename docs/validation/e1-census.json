@@ -1,0 +1,862 @@
+[
+  {
+    "sample": "real-axios",
+    "input_sha256": "cf36031a287963f632e56605703a798124964751c3646602fed49c7c7c8dbb5c",
+    "fixture_sha256": "a9b9b36c63651f38e2f0b66a5e2a337570bbf3800dcaaaabcfd6be2cdd6e4efb",
+    "responses": 253,
+    "cold": {
+      "new_files": {
+        "detail": 236,
+        "https://api.osv.dev/v1/querybatch": 17,
+        "index": 236,
+        "sbom:osv-fetch-batch/v1": 13,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 503,
+      "requests": {
+        "querybatch": 17,
+        "detail": 236
+      }
+    },
+    "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+    "coverage": "partial",
+    "counts": {
+      "components": 1622,
+      "occurrences": 2056,
+      "advisories": 326,
+      "affected": 326,
+      "unknown": 0,
+      "not_affected": 0,
+      "unscanned": 0,
+      "incomplete_lookups": 0
+    },
+    "warm": {
+      "new_files": {
+        "https://api.osv.dev/v1/querybatch": 17,
+        "sbom:osv-fetch-batch/v1": 13,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 31,
+      "requests": {
+        "querybatch": 17
+      }
+    }
+  },
+  {
+    "sample": "real-tailwindcss",
+    "input_sha256": "93ff09c518a833850e55ad46836d5cea3c341184a11b5fd78f005f58ab711d93",
+    "fixture_sha256": "f316a1b653889724823b9a29e25280df0600b87f6e8ab6577b14cca0289c77f0",
+    "responses": 130,
+    "cold": {
+      "new_files": {
+        "detail": 118,
+        "https://api.osv.dev/v1/querybatch": 12,
+        "index": 118,
+        "sbom:osv-fetch-batch/v1": 9,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 258,
+      "requests": {
+        "querybatch": 12,
+        "detail": 118
+      }
+    },
+    "verdict_digest": "5d478296b0d052dfde5525bea9b1ff1a3fa47fff1e9fed11c6c234fac3241af5",
+    "coverage": "partial",
+    "counts": {
+      "components": 1121,
+      "occurrences": 1286,
+      "advisories": 152,
+      "affected": 152,
+      "unknown": 0,
+      "not_affected": 0,
+      "unscanned": 0,
+      "incomplete_lookups": 0
+    },
+    "warm": {
+      "new_files": {
+        "https://api.osv.dev/v1/querybatch": 12,
+        "sbom:osv-fetch-batch/v1": 9,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 22,
+      "requests": {
+        "querybatch": 12
+      }
+    }
+  },
+  {
+    "sample": "real-handlebars",
+    "input_sha256": "12b3b86c9dfb30b52585487098edeb09b34d6268c1f85390237ad2c4edd4ac89",
+    "fixture_sha256": "b25888f16a2921b8f4dd1a463955b44284fb5e1cefec569ebf57ffc52a0ab623",
+    "responses": 165,
+    "cold": {
+      "new_files": {
+        "detail": 154,
+        "https://api.osv.dev/v1/querybatch": 11,
+        "index": 154,
+        "sbom:osv-fetch-batch/v1": 9,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 329,
+      "requests": {
+        "querybatch": 11,
+        "detail": 154
+      }
+    },
+    "verdict_digest": "b01e1e005b93a97e12fcebc6abf08dceb363457acbc33822f1e1ca687b40549c",
+    "coverage": "partial",
+    "counts": {
+      "components": 1080,
+      "occurrences": 1382,
+      "advisories": 202,
+      "affected": 202,
+      "unknown": 0,
+      "not_affected": 0,
+      "unscanned": 0,
+      "incomplete_lookups": 0
+    },
+    "warm": {
+      "new_files": {
+        "https://api.osv.dev/v1/querybatch": 11,
+        "sbom:osv-fetch-batch/v1": 9,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 21,
+      "requests": {
+        "querybatch": 11
+      }
+    }
+  },
+  {
+    "sample": "real-luxon",
+    "input_sha256": "30e48abb40d829fc3c676441c05c03bdd9013abfcfd553c5849579ed6d03e7a1",
+    "fixture_sha256": "6c0196584b9a0de552ba1a178e817779ac47d80af31965e7f56154f2c45f606f",
+    "responses": 67,
+    "cold": {
+      "new_files": {
+        "detail": 59,
+        "https://api.osv.dev/v1/querybatch": 8,
+        "index": 59,
+        "sbom:osv-fetch-batch/v1": 6,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 133,
+      "requests": {
+        "querybatch": 8,
+        "detail": 59
+      }
+    },
+    "verdict_digest": "bde9d874e3c6bc08f8e24fdd93fb068159e2ce3774754cb49ca8975c508f1109",
+    "coverage": "partial",
+    "counts": {
+      "components": 723,
+      "occurrences": 1051,
+      "advisories": 77,
+      "affected": 77,
+      "unknown": 0,
+      "not_affected": 0,
+      "unscanned": 0,
+      "incomplete_lookups": 0
+    },
+    "warm": {
+      "new_files": {
+        "https://api.osv.dev/v1/querybatch": 8,
+        "sbom:osv-fetch-batch/v1": 6,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 15,
+      "requests": {
+        "querybatch": 8
+      }
+    }
+  },
+  {
+    "sample": "real-koa",
+    "input_sha256": "80a840fad7b22c4de60de2ea86b8db7499b4102c90491f759e9e975c86732cea",
+    "fixture_sha256": "bec5150ce5d1f77e35e9ff586b9e8641fd192e63bdc063995c3cc36a952e5e77",
+    "responses": 60,
+    "cold": {
+      "new_files": {
+        "detail": 54,
+        "https://api.osv.dev/v1/querybatch": 6,
+        "index": 54,
+        "sbom:osv-fetch-batch/v1": 4,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 119,
+      "requests": {
+        "querybatch": 6,
+        "detail": 54
+      }
+    },
+    "verdict_digest": "184cecba208b9f703b9b0247fc5dc338ccb6e214d31df9f63d30055b4a2982a1",
+    "coverage": "partial",
+    "counts": {
+      "components": 507,
+      "occurrences": 532,
+      "advisories": 59,
+      "affected": 59,
+      "unknown": 0,
+      "not_affected": 0,
+      "unscanned": 0,
+      "incomplete_lookups": 0
+    },
+    "warm": {
+      "new_files": {
+        "https://api.osv.dev/v1/querybatch": 6,
+        "sbom:osv-fetch-batch/v1": 4,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 11,
+      "requests": {
+        "querybatch": 6
+      }
+    }
+  },
+  {
+    "sample": "real-date-fns",
+    "input_sha256": "af03173ecabe7db1c75cec726055420d6f73bc5d9e617fb6be57f0eb2d3af2cd",
+    "fixture_sha256": "e41be72ebabe218be37325101d2fdb31336b674099a2b1b6aac2f7887cf57203",
+    "responses": 196,
+    "cold": {
+      "new_files": {
+        "detail": 188,
+        "https://api.osv.dev/v1/querybatch": 8,
+        "index": 188,
+        "sbom:osv-fetch-batch/v1": 6,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 391,
+      "requests": {
+        "querybatch": 8,
+        "detail": 188
+      }
+    },
+    "verdict_digest": "e8b1152886f4061ab563c0f2efff3ff8cfe1300994de314c7bbc52c74586749b",
+    "coverage": "partial",
+    "counts": {
+      "components": 757,
+      "occurrences": 818,
+      "advisories": 233,
+      "affected": 233,
+      "unknown": 0,
+      "not_affected": 0,
+      "unscanned": 0,
+      "incomplete_lookups": 0
+    },
+    "warm": {
+      "new_files": {
+        "https://api.osv.dev/v1/querybatch": 8,
+        "sbom:osv-fetch-batch/v1": 6,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 15,
+      "requests": {
+        "querybatch": 8
+      }
+    }
+  },
+  {
+    "sample": "real-marked",
+    "input_sha256": "241d331c3515aeab8208971afa1e5075d046df548c9727158fbdd8c856c6fc2e",
+    "fixture_sha256": "1853955a1a2345eaee8ac7db50875b4c45d57678cbcb936434c2fa9b30d478f3",
+    "responses": 106,
+    "cold": {
+      "new_files": {
+        "detail": 98,
+        "https://api.osv.dev/v1/querybatch": 8,
+        "index": 98,
+        "sbom:osv-fetch-batch/v1": 6,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 211,
+      "requests": {
+        "querybatch": 8,
+        "detail": 98
+      }
+    },
+    "verdict_digest": "df6cc58436c6281e21ab9630a93f30f53b5fce6da5d55bbee4f6452f3f3211f2",
+    "coverage": "partial",
+    "counts": {
+      "components": 747,
+      "occurrences": 905,
+      "advisories": 128,
+      "affected": 128,
+      "unknown": 0,
+      "not_affected": 0,
+      "unscanned": 0,
+      "incomplete_lookups": 0
+    },
+    "warm": {
+      "new_files": {
+        "https://api.osv.dev/v1/querybatch": 8,
+        "sbom:osv-fetch-batch/v1": 6,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 15,
+      "requests": {
+        "querybatch": 8
+      }
+    }
+  },
+  {
+    "sample": "real-socketio",
+    "input_sha256": "6b2610ecec7de744aeb15a5e2ac0901dc7785d3815f5d067212ca5c4baee4b56",
+    "fixture_sha256": "6b4bf2cef96c26d4dea8d2338f468719b74f2f53b6b50e9cdfda476c4c220922",
+    "responses": 64,
+    "cold": {
+      "new_files": {
+        "detail": 60,
+        "https://api.osv.dev/v1/querybatch": 4,
+        "index": 60,
+        "sbom:osv-fetch-batch/v1": 3,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 128,
+      "requests": {
+        "querybatch": 4,
+        "detail": 60
+      }
+    },
+    "verdict_digest": "67ec073d77dc9389104dbbbf75175967650c9aa76187fbbaec64cc34119e16d6",
+    "coverage": "partial",
+    "counts": {
+      "components": 363,
+      "occurrences": 381,
+      "advisories": 84,
+      "affected": 84,
+      "unknown": 0,
+      "not_affected": 0,
+      "unscanned": 0,
+      "incomplete_lookups": 0
+    },
+    "warm": {
+      "new_files": {
+        "https://api.osv.dev/v1/querybatch": 4,
+        "sbom:osv-fetch-batch/v1": 3,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 8,
+      "requests": {
+        "querybatch": 4
+      }
+    }
+  },
+  {
+    "sample": "real-highlightjs",
+    "input_sha256": "9740cccb0493a80fb2e153284c2b3efdd1d9c6f48ff75a9ce77ad042aa3fe69f",
+    "fixture_sha256": "6905a140132ec3338ee832e74d8646e1df5040ad07fa2437aa3eb1e0aafdfd51",
+    "responses": 75,
+    "cold": {
+      "new_files": {
+        "detail": 71,
+        "https://api.osv.dev/v1/querybatch": 4,
+        "index": 71,
+        "sbom:osv-fetch-batch/v1": 4,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 151,
+      "requests": {
+        "querybatch": 4,
+        "detail": 71
+      }
+    },
+    "verdict_digest": "dfdb26ca2a5273888c2c3c587bb4d4244c3d4d8e067efdffb3371a178c0cdcba",
+    "coverage": "partial",
+    "counts": {
+      "components": 400,
+      "occurrences": 413,
+      "advisories": 88,
+      "affected": 88,
+      "unknown": 0,
+      "not_affected": 0,
+      "unscanned": 0,
+      "incomplete_lookups": 0
+    },
+    "warm": {
+      "new_files": {
+        "https://api.osv.dev/v1/querybatch": 4,
+        "sbom:osv-fetch-batch/v1": 4,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 9,
+      "requests": {
+        "querybatch": 4
+      }
+    }
+  },
+  {
+    "sample": "real-mocha",
+    "input_sha256": "dbc8dd8b3d6d0d5de280106dd54df2df629bf2f76fcc08bab203c360a23338a4",
+    "fixture_sha256": "0e211d8ea89f8ba9a086dd62b0b5851e61368afa6e33511eaec5e1865fc73b34",
+    "responses": 274,
+    "cold": {
+      "new_files": {
+        "detail": 256,
+        "https://api.osv.dev/v1/querybatch": 18,
+        "index": 256,
+        "sbom:osv-fetch-batch/v1": 14,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 545,
+      "requests": {
+        "querybatch": 18,
+        "detail": 256
+      }
+    },
+    "verdict_digest": "1c05984de1ef0fc7bab5fa3817a4775022286864841aac977f081cb8c6471a9d",
+    "coverage": "partial",
+    "counts": {
+      "components": 1708,
+      "occurrences": 2091,
+      "advisories": 341,
+      "affected": 341,
+      "unknown": 0,
+      "not_affected": 0,
+      "unscanned": 0,
+      "incomplete_lookups": 0
+    },
+    "warm": {
+      "new_files": {
+        "https://api.osv.dev/v1/querybatch": 18,
+        "sbom:osv-fetch-batch/v1": 14,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 33,
+      "requests": {
+        "querybatch": 18
+      }
+    }
+  },
+  {
+    "sample": "syn-100-a",
+    "input_sha256": "ff244e6e0336228e6b048db0026c5a9af19d250cf1f9f975fedb4954abd8f51f",
+    "fixture_sha256": "1f7ac809673c10f7ef307051fdd1b3fc0561554e882641ee7183184380a9edc7",
+    "responses": 22,
+    "cold": {
+      "new_files": {
+        "detail": 21,
+        "https://api.osv.dev/v1/querybatch": 1,
+        "index": 21,
+        "sbom:osv-fetch-batch/v1": 1,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 45,
+      "requests": {
+        "querybatch": 1,
+        "detail": 21
+      }
+    },
+    "verdict_digest": "ecd3039f74b3f916a2567156ecc66047a607eb606613440be0d4beeb4ecd721f",
+    "coverage": "complete",
+    "counts": {
+      "components": 100,
+      "occurrences": 100,
+      "advisories": 23,
+      "affected": 23,
+      "unknown": 0,
+      "not_affected": 0,
+      "unscanned": 0,
+      "incomplete_lookups": 0
+    },
+    "warm": {
+      "new_files": {
+        "https://api.osv.dev/v1/querybatch": 1,
+        "sbom:osv-fetch-batch/v1": 1,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 3,
+      "requests": {
+        "querybatch": 1
+      }
+    }
+  },
+  {
+    "sample": "syn-100-b",
+    "input_sha256": "34e48d780776c09e95217ce77bea25ab66d9247bae8e4354404b447ca338a532",
+    "fixture_sha256": "206b46c2d335226c3ee78e1327e62ce5536bb51280c50edd1db8df20f2834f4b",
+    "responses": 32,
+    "cold": {
+      "new_files": {
+        "detail": 31,
+        "https://api.osv.dev/v1/querybatch": 1,
+        "index": 31,
+        "sbom:osv-fetch-batch/v1": 1,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 65,
+      "requests": {
+        "querybatch": 1,
+        "detail": 31
+      }
+    },
+    "verdict_digest": "04322fdbfb8f068d121da13c071af2d75d18e5dbfd8ff871b40b815055336a98",
+    "coverage": "complete",
+    "counts": {
+      "components": 100,
+      "occurrences": 100,
+      "advisories": 31,
+      "affected": 31,
+      "unknown": 0,
+      "not_affected": 0,
+      "unscanned": 0,
+      "incomplete_lookups": 0
+    },
+    "warm": {
+      "new_files": {
+        "https://api.osv.dev/v1/querybatch": 1,
+        "sbom:osv-fetch-batch/v1": 1,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 3,
+      "requests": {
+        "querybatch": 1
+      }
+    }
+  },
+  {
+    "sample": "syn-100-c",
+    "input_sha256": "e92af80a2bc73268219b7d0c5577d9915478fdb20bece95351207781e04e4e17",
+    "fixture_sha256": "4cc463eb0eb7177473f28b590fcdd3798ef7dfd37e8001cdc202b2e27d1fdb16",
+    "responses": 14,
+    "cold": {
+      "new_files": {
+        "detail": 13,
+        "https://api.osv.dev/v1/querybatch": 1,
+        "index": 13,
+        "sbom:osv-fetch-batch/v1": 1,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 29,
+      "requests": {
+        "querybatch": 1,
+        "detail": 13
+      }
+    },
+    "verdict_digest": "38de84c2889c74699ef56b82b56adfb7b41c68cdabae71f3eacc0783528848ab",
+    "coverage": "complete",
+    "counts": {
+      "components": 100,
+      "occurrences": 100,
+      "advisories": 13,
+      "affected": 13,
+      "unknown": 0,
+      "not_affected": 0,
+      "unscanned": 0,
+      "incomplete_lookups": 0
+    },
+    "warm": {
+      "new_files": {
+        "https://api.osv.dev/v1/querybatch": 1,
+        "sbom:osv-fetch-batch/v1": 1,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 3,
+      "requests": {
+        "querybatch": 1
+      }
+    }
+  },
+  {
+    "sample": "syn-100-d",
+    "input_sha256": "7c07ed6759b2d33992488f4125e5f50ab6a9fda2ec32072770697ab0674accd6",
+    "fixture_sha256": "9f9d633483f3156c84b993ff381a173f107e533ca7b2b9072d685f0a3be539d4",
+    "responses": 15,
+    "cold": {
+      "new_files": {
+        "detail": 14,
+        "https://api.osv.dev/v1/querybatch": 1,
+        "index": 14,
+        "sbom:osv-fetch-batch/v1": 1,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 31,
+      "requests": {
+        "querybatch": 1,
+        "detail": 14
+      }
+    },
+    "verdict_digest": "33a3e0eb8a8bf0303da4b17102cc1c4adce0c057fb0ace4e54e364f5c83e70a1",
+    "coverage": "complete",
+    "counts": {
+      "components": 100,
+      "occurrences": 100,
+      "advisories": 14,
+      "affected": 14,
+      "unknown": 0,
+      "not_affected": 0,
+      "unscanned": 0,
+      "incomplete_lookups": 0
+    },
+    "warm": {
+      "new_files": {
+        "https://api.osv.dev/v1/querybatch": 1,
+        "sbom:osv-fetch-batch/v1": 1,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 3,
+      "requests": {
+        "querybatch": 1
+      }
+    }
+  },
+  {
+    "sample": "syn-1000-a",
+    "input_sha256": "1b0f4ef4d61495e93019a217e435b93d178f5345f1b5c173b372eb60172815ad",
+    "fixture_sha256": "ff4163365982e3db0d09a07c50dde4545320326ec7a6aed16d3ee95b452484eb",
+    "responses": 141,
+    "cold": {
+      "new_files": {
+        "detail": 131,
+        "https://api.osv.dev/v1/querybatch": 10,
+        "index": 131,
+        "sbom:osv-fetch-batch/v1": 8,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 281,
+      "requests": {
+        "querybatch": 10,
+        "detail": 131
+      }
+    },
+    "verdict_digest": "115ed25ce539c7abcf34d5b23ce625d6a205c9284bd353891f2d8e2483ebfab1",
+    "coverage": "complete",
+    "counts": {
+      "components": 1000,
+      "occurrences": 1000,
+      "advisories": 163,
+      "affected": 163,
+      "unknown": 0,
+      "not_affected": 0,
+      "unscanned": 0,
+      "incomplete_lookups": 0
+    },
+    "warm": {
+      "new_files": {
+        "https://api.osv.dev/v1/querybatch": 10,
+        "sbom:osv-fetch-batch/v1": 8,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 19,
+      "requests": {
+        "querybatch": 10
+      }
+    }
+  },
+  {
+    "sample": "syn-1000-b",
+    "input_sha256": "d62393ad9258a476096a6bb3eeae82188e0bef93f5ce625a54f7e3b3e5620407",
+    "fixture_sha256": "0e246c2eb774e01408c1d82a516159413d0fab97d4d83f30d6b2acea42ee5a9e",
+    "responses": 236,
+    "cold": {
+      "new_files": {
+        "detail": 226,
+        "https://api.osv.dev/v1/querybatch": 10,
+        "index": 226,
+        "sbom:osv-fetch-batch/v1": 8,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 471,
+      "requests": {
+        "querybatch": 10,
+        "detail": 226
+      }
+    },
+    "verdict_digest": "6915c951ad3003d2937d424a69f75da56ee26fa9084f7a32d5d89863ddff7c62",
+    "coverage": "complete",
+    "counts": {
+      "components": 1000,
+      "occurrences": 1000,
+      "advisories": 254,
+      "affected": 254,
+      "unknown": 0,
+      "not_affected": 0,
+      "unscanned": 0,
+      "incomplete_lookups": 0
+    },
+    "warm": {
+      "new_files": {
+        "https://api.osv.dev/v1/querybatch": 10,
+        "sbom:osv-fetch-batch/v1": 8,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 19,
+      "requests": {
+        "querybatch": 10
+      }
+    }
+  },
+  {
+    "sample": "syn-1000-c",
+    "input_sha256": "92ea92dc3f5a54c57baaabd3380ce642c407ced71a0ab1e36c2b11cc05ff3c7d",
+    "fixture_sha256": "7e676601b900aa33edf381759eb71a68f30c830949ccb9238ce6773e6dbc8693",
+    "responses": 162,
+    "cold": {
+      "new_files": {
+        "detail": 152,
+        "https://api.osv.dev/v1/querybatch": 10,
+        "index": 152,
+        "sbom:osv-fetch-batch/v1": 8,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 323,
+      "requests": {
+        "querybatch": 10,
+        "detail": 152
+      }
+    },
+    "verdict_digest": "60316ad6057eec9215d7beee1628921c833fd63db62a6c1ff35bb48b179413b7",
+    "coverage": "complete",
+    "counts": {
+      "components": 1000,
+      "occurrences": 1000,
+      "advisories": 207,
+      "affected": 207,
+      "unknown": 0,
+      "not_affected": 0,
+      "unscanned": 0,
+      "incomplete_lookups": 0
+    },
+    "warm": {
+      "new_files": {
+        "https://api.osv.dev/v1/querybatch": 10,
+        "sbom:osv-fetch-batch/v1": 8,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 19,
+      "requests": {
+        "querybatch": 10
+      }
+    }
+  },
+  {
+    "sample": "syn-5000-a",
+    "input_sha256": "63cd856b3416c87061dc251c778ba6219063546a3a93b3da46c7b3f34e7eee13",
+    "fixture_sha256": "018e363f4e77d5395c40fd2c33795e5bd2faf57eeb25dc070c7189c37095adb7",
+    "responses": 595,
+    "cold": {
+      "new_files": {
+        "detail": 545,
+        "https://api.osv.dev/v1/querybatch": 50,
+        "index": 545,
+        "sbom:osv-fetch-batch/v1": 40,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 1181,
+      "requests": {
+        "querybatch": 50,
+        "detail": 545
+      }
+    },
+    "verdict_digest": "43f465f503daaf7bbf7e2e811faf115af476c922d207ef536e9bb7d7adcb7f50",
+    "coverage": "complete",
+    "counts": {
+      "components": 5000,
+      "occurrences": 5000,
+      "advisories": 1055,
+      "affected": 1055,
+      "unknown": 0,
+      "not_affected": 0,
+      "unscanned": 0,
+      "incomplete_lookups": 0
+    },
+    "warm": {
+      "new_files": {
+        "https://api.osv.dev/v1/querybatch": 50,
+        "sbom:osv-fetch-batch/v1": 40,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 91,
+      "requests": {
+        "querybatch": 50
+      }
+    }
+  },
+  {
+    "sample": "syn-5000-b",
+    "input_sha256": "320de8670e6f0d195f3c3259066ea49f6eba131d8f351361eb8c8af7764b7305",
+    "fixture_sha256": "7ff461e948cb67e4fff59c987a129f10f0024774bf813ad15a0c7cfd4177cb39",
+    "responses": 574,
+    "cold": {
+      "new_files": {
+        "detail": 524,
+        "https://api.osv.dev/v1/querybatch": 50,
+        "index": 524,
+        "sbom:osv-fetch-batch/v1": 40,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 1139,
+      "requests": {
+        "querybatch": 50,
+        "detail": 524
+      }
+    },
+    "verdict_digest": "d8410422f58d1215c4cc8a587f334acf2b1abe8dc906cc3be6fb5974ddaf3bbc",
+    "coverage": "complete",
+    "counts": {
+      "components": 5000,
+      "occurrences": 5000,
+      "advisories": 1045,
+      "affected": 1045,
+      "unknown": 0,
+      "not_affected": 0,
+      "unscanned": 0,
+      "incomplete_lookups": 0
+    },
+    "warm": {
+      "new_files": {
+        "https://api.osv.dev/v1/querybatch": 50,
+        "sbom:osv-fetch-batch/v1": 40,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 91,
+      "requests": {
+        "querybatch": 50
+      }
+    }
+  },
+  {
+    "sample": "syn-5000-c",
+    "input_sha256": "0cbbab872d265dad6d7d4e379f19a920f0ea9f8ce34d22f5ff104802c0df4b4a",
+    "fixture_sha256": "80ee7a2b7416548fdf10de47cb3c4e6d120ebf07f9741d252e5009f967122e08",
+    "responses": 595,
+    "cold": {
+      "new_files": {
+        "detail": 545,
+        "https://api.osv.dev/v1/querybatch": 50,
+        "index": 545,
+        "sbom:osv-fetch-batch/v1": 40,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 1181,
+      "requests": {
+        "querybatch": 50,
+        "detail": 545
+      }
+    },
+    "verdict_digest": "b5016b25444c1bcb2f002a305d2cfbcdd6ba40a7eac8ea95eac148ebceeffc7a",
+    "coverage": "complete",
+    "counts": {
+      "components": 5000,
+      "occurrences": 5000,
+      "advisories": 1062,
+      "affected": 1062,
+      "unknown": 0,
+      "not_affected": 0,
+      "unscanned": 0,
+      "incomplete_lookups": 0
+    },
+    "warm": {
+      "new_files": {
+        "https://api.osv.dev/v1/querybatch": 50,
+        "sbom:osv-fetch-batch/v1": 40,
+        "sbom:scan-manifest/v2": 1
+      },
+      "total": 91,
+      "requests": {
+        "querybatch": 50
+      }
+    }
+  }
+]

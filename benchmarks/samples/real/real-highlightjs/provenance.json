@@ -1,0 +1,12 @@
+{
+  "id": "real-highlightjs",
+  "url": "https://raw.githubusercontent.com/highlightjs/highlight.js/11.9.0/package-lock.json",
+  "ref": "11.9.0",
+  "ref_kind": "tag",
+  "http_status": 200,
+  "fetched_at": "2026-12-13T09:02:11Z",
+  "sha256": "9740cccb0493a80fb2e153284c2b3efdd1d9c6f48ff75a9ce77ad042aa3fe69f",
+  "bytes": 330268,
+  "license": "BSD-3-Clause",
+  "license_status": "declared"
+}

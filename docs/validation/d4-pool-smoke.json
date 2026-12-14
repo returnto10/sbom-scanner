@@ -1,0 +1,168 @@
+{
+  "schema": "sbom.d4-evidence/v1",
+  "generated_at": "2026-12-13T00:53:18Z",
+  "database": {
+    "schema": "d4_4136f1d9",
+    "migrations": [
+      "0001",
+      "0002",
+      "0003"
+    ]
+  },
+  "runner": {
+    "slots_serial": 1,
+    "slots_parallel": 3,
+    "lease_seconds": 5,
+    "heavy_packages": 24
+  },
+  "timing": {
+    "serial_seconds": 43.98,
+    "parallel_seconds": 19.42,
+    "ratio": 2.26,
+    "full_scan_seconds": 30.3
+  },
+  "steps": [
+    {
+      "name": "migrations applied to a fresh schema",
+      "ok": true,
+      "detail": {
+        "applied": [
+          "0001",
+          "0002",
+          "0003"
+        ]
+      }
+    },
+    {
+      "name": "one slot finishes six jobs and writes six scans",
+      "ok": true,
+      "detail": {
+        "jobs": 6,
+        "scans": 6,
+        "seconds": 43.98,
+        "peak_in_flight": 1
+      }
+    },
+    {
+      "name": "three slots finish the same six jobs with the same conclusions",
+      "ok": true,
+      "detail": {
+        "jobs": 6,
+        "scans": 6,
+        "seconds": 19.42,
+        "conclusions_match": true
+      }
+    },
+    {
+      "name": "the pool really had several jobs in flight at once",
+      "ok": true,
+      "detail": {
+        "peak_in_flight_one_slot": 1,
+        "peak_in_flight_three_slots": 3
+      }
+    },
+    {
+      "name": "three slots beat one slot, though not by the ideal 3x",
+      "ok": true,
+      "detail": {
+        "serial_seconds": 43.98,
+        "parallel_seconds": 19.42,
+        "ratio": 2.26,
+        "floor": 1.8,
+        "ideal": 3.0,
+        "per_job_seconds_one_slot": 7.33,
+        "per_job_seconds_three_slots": 9.71,
+        "why_not_three": "a job gets slower when three run at once"
+      }
+    },
+    {
+      "name": "a timeout is recorded against a scan that was cut off",
+      "ok": true,
+      "detail": {
+        "state": "queued",
+        "error": "scan_timeout",
+        "scans": 0,
+        "seconds": 1.07,
+        "log": [
+          "claimed 414752e8ac8a34d7268851ba4c43c9b4 attempt 1/3 package-lock.json",
+          "414752e8ac8a34d7268851ba4c43c9b4: scan_timeout -> queued (attempt 1/3)"
+        ]
+      }
+    },
+    {
+      "name": "the same job, left alone, takes much longer than that timeout",
+      "ok": true,
+      "detail": {
+        "full_scan_seconds": 30.3,
+        "timeout_given": 1,
+        "scans": 1
+      }
+    },
+    {
+      "name": "a cancel reaches a running scan and stops it",
+      "ok": true,
+      "detail": {
+        "seconds_to_running": 0.06,
+        "seconds_to_cancelled": 1.86,
+        "cancel_to_exit": 1.86,
+        "scans": 0,
+        "log": [
+          "claimed beb9ee4483ac25344172eef1002c2312 attempt 1/3 package-lock.json",
+          "beb9ee4483ac25344172eef1002c2312: cancelled mid-scan, the child was stopped"
+        ]
+      }
+    },
+    {
+      "name": "a stopped pool puts the job back instead of failing it",
+      "ok": true,
+      "detail": {
+        "state": "queued",
+        "error": "worker_shutdown",
+        "attempts": 1,
+        "max_attempts": 3,
+        "scans": 0,
+        "log": [
+          "claimed 0d2dcd9857dd5d3852b2dbf5ee373436 attempt 1/3 package-lock.json",
+          "0d2dcd9857dd5d3852b2dbf5ee373436: worker_shutdown -> queued (attempt 1/3)"
+        ]
+      }
+    },
+    {
+      "name": "the worker was killed while a child was fetching evidence",
+      "ok": true,
+      "detail": {
+        "seconds_to_running": 0.83,
+        "objects_while_running": 1
+      }
+    },
+    {
+      "name": "the orphan child notices its parent died and stops fetching",
+      "ok": true,
+      "detail": {
+        "objects_at_kill": 1,
+        "objects_two_seconds_later": 1,
+        "growth": 0,
+        "full_scan_seconds_for_comparison": 30.3
+      }
+    },
+    {
+      "name": "a second worker takes over and lands exactly one scan",
+      "ok": true,
+      "detail": {
+        "state": "succeeded",
+        "attempts": 2,
+        "scans": 1,
+        "cli_output": "[slot 0] claimed 3e8935d0a5f16b44a63d87396eb76c28 attempt 2/3 package-lock.json\n[slot 0] 3e8935d0a5f16b44a63d87396eb76c28: succeeded -> f132760c655a636fef4be258ec767d00d310c2145eb9ab243fe72c1cd2a93554\nsucceeded"
+      }
+    },
+    {
+      "name": "no thread or child was left behind in this process",
+      "ok": true,
+      "detail": {
+        "threads_before": 1,
+        "threads_after": 1
+      }
+    }
+  ],
+  "ok": true
+}

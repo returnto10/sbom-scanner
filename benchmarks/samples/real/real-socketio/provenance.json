@@ -1,0 +1,12 @@
+{
+  "id": "real-socketio",
+  "url": "https://raw.githubusercontent.com/socketio/socket.io/4.7.2/package-lock.json",
+  "ref": "4.7.2",
+  "ref_kind": "tag",
+  "http_status": 200,
+  "fetched_at": "2026-12-13T09:03:03Z",
+  "sha256": "6b2610ecec7de744aeb15a5e2ac0901dc7785d3815f5d067212ca5c4baee4b56",
+  "bytes": 291525,
+  "license": "MIT",
+  "license_status": "declared"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "real-marked",
+  "url": "https://raw.githubusercontent.com/markedjs/marked/v9.1.6/package-lock.json",
+  "ref": "v9.1.6",
+  "ref_kind": "tag",
+  "http_status": 200,
+  "fetched_at": "2026-12-13T09:01:55Z",
+  "sha256": "241d331c3515aeab8208971afa1e5075d046df548c9727158fbdd8c856c6fc2e",
+  "bytes": 375739,
+  "license": "MIT",
+  "license_status": "declared"
+}

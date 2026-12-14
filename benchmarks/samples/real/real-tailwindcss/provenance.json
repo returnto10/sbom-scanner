@@ -1,0 +1,12 @@
+{
+  "id": "real-tailwindcss",
+  "url": "https://raw.githubusercontent.com/tailwindlabs/tailwindcss/v3.3.6/package-lock.json",
+  "ref": "v3.3.6",
+  "ref_kind": "tag",
+  "http_status": 200,
+  "fetched_at": "2026-12-13T09:02:03Z",
+  "sha256": "93ff09c518a833850e55ad46836d5cea3c341184a11b5fd78f005f58ab711d93",
+  "bytes": 1556871,
+  "license": "MIT",
+  "license_status": "declared"
+}

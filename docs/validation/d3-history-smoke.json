@@ -1,0 +1,270 @@
+{
+  "schema": "sbom.d3-evidence/v1",
+  "generated_at": "2026-12-13T00:08:18Z",
+  "database": {
+    "schema": "d3_12a65f0c",
+    "migrations": [
+      "0001",
+      "0002",
+      "0003"
+    ]
+  },
+  "input": {
+    "name": "package-lock.json",
+    "sha256": "d04a43c48bd188e385a2b0467d7e691de319ef4608f9bcb9bd0b84dab3905bf0"
+  },
+  "scans": {
+    "first": "52f2ad5278b28f388420cb449674ddad7a8c5ae94366468f4e01c70a6205890f",
+    "second": "02b36dda5249ebd2f178103d50a8e3fb49087e51068bcb6d65b943502641aef1"
+  },
+  "steps": [
+    {
+      "name": "migrations applied to a fresh schema",
+      "ok": true,
+      "detail": {
+        "applied": [
+          "0001",
+          "0002",
+          "0003"
+        ]
+      }
+    },
+    {
+      "name": "cli scan first is recorded",
+      "ok": true,
+      "detail": {
+        "exit_code": 1,
+        "scan_id": "52f2ad5278b28f388420cb449674ddad7a8c5ae94366468f4e01c70a6205890f",
+        "stdout_tail": [
+          "证据   febada6589a55ff7d5b0121c7114031a8e46ddaa2004b50d232071384a8e64d4  (<TEMP>/store-first)",
+          "入库   scan 52f2ad5278b28f388420cb449674ddad7a8c5ae94366468f4e01c70a6205890f（API: GET /v1/scans/52f2ad5278b28f388420cb449674ddad7a8c5ae94366468f4e01c70a6205890f）",
+          "退出码 1"
+        ],
+        "stderr": ""
+      }
+    },
+    {
+      "name": "cli scan second is recorded",
+      "ok": true,
+      "detail": {
+        "exit_code": 1,
+        "scan_id": "02b36dda5249ebd2f178103d50a8e3fb49087e51068bcb6d65b943502641aef1",
+        "stdout_tail": [
+          "证据   01c94d7ed54bd94189b04a2456852fcaaca75a8f1c0d03c976bbf3708a851e03  (<TEMP>/store-second)",
+          "入库   scan 02b36dda5249ebd2f178103d50a8e3fb49087e51068bcb6d65b943502641aef1（API: GET /v1/scans/02b36dda5249ebd2f178103d50a8e3fb49087e51068bcb6d65b943502641aef1）",
+          "退出码 1"
+        ],
+        "stderr": ""
+      }
+    },
+    {
+      "name": "the two runs share the input but not the id",
+      "ok": true,
+      "detail": {
+        "first": "52f2ad5278b28f388420cb449674ddad7a8c5ae94366468f4e01c70a6205890f",
+        "second": "02b36dda5249ebd2f178103d50a8e3fb49087e51068bcb6d65b943502641aef1",
+        "input_sha256": "d04a43c48bd188e385a2b0467d7e691de319ef4608f9bcb9bd0b84dab3905bf0"
+      }
+    },
+    {
+      "name": "api is listening",
+      "ok": true,
+      "detail": {
+        "port": 63339,
+        "database": "127.0.0.1:5432/sbom?options=-csearch_path%3Dd3_12a65f0c"
+      }
+    },
+    {
+      "name": "history lists both runs, newest first",
+      "ok": true,
+      "detail": {
+        "status": 200,
+        "ids": [
+          "02b36dda5249ebd2f178103d50a8e3fb49087e51068bcb6d65b943502641aef1",
+          "52f2ad5278b28f388420cb449674ddad7a8c5ae94366468f4e01c70a6205890f"
+        ],
+        "limit": 20,
+        "next_cursor": null,
+        "filters": {}
+      }
+    },
+    {
+      "name": "history filters by input",
+      "ok": true,
+      "detail": {
+        "status": 200,
+        "rows": 2,
+        "filters": {
+          "input_sha256": "d04a43c48bd188e385a2b0467d7e691de319ef4608f9bcb9bd0b84dab3905bf0"
+        }
+      }
+    },
+    {
+      "name": "history pages with a cursor and no repeats",
+      "ok": true,
+      "detail": {
+        "first_page": [
+          "02b36dda5249ebd2f178103d50a8e3fb49087e51068bcb6d65b943502641aef1"
+        ],
+        "second_page": [
+          "52f2ad5278b28f388420cb449674ddad7a8c5ae94366468f4e01c70a6205890f"
+        ],
+        "next_cursor_after": null
+      }
+    },
+    {
+      "name": "a diff defaults to the earlier run of the same input",
+      "ok": true,
+      "detail": {
+        "status": 200,
+        "seconds": 0.12,
+        "selection": "previous",
+        "baseline": "52f2ad5278b28f388420cb449674ddad7a8c5ae94366468f4e01c70a6205890f",
+        "comparable": true,
+        "verdict_changed": false,
+        "counts": {
+          "advisory_missing": 0,
+          "component_removed": 0,
+          "component_upgraded": 0,
+          "fixed_confirmed": 0,
+          "fixed_unconfirmed": 0,
+          "lookup_incomplete": 0,
+          "new_finding": 0,
+          "regressed": 0,
+          "resolved_not_affected": 0,
+          "still_affected": 5,
+          "undetermined": 0,
+          "upgrade_still_affected": 0,
+          "withdrawn": 0
+        },
+        "changes": []
+      }
+    },
+    {
+      "name": "the first run has no previous baseline and says so",
+      "ok": true,
+      "detail": {
+        "status": 200,
+        "reason": "no_previous_run",
+        "diff": null,
+        "baseline": null
+      }
+    },
+    {
+      "name": "a diff accepts an explicit baseline",
+      "ok": true,
+      "detail": {
+        "status": 200,
+        "selection": "explicit",
+        "baseline": {
+          "coverage": "complete",
+          "generated_at": "2026-12-13T00:08:02Z",
+          "id": "52f2ad5278b28f388420cb449674ddad7a8c5ae94366468f4e01c70a6205890f",
+          "input_sha256": "d04a43c48bd188e385a2b0467d7e691de319ef4608f9bcb9bd0b84dab3905bf0",
+          "verdict_digest": "aa9f84a5c490baa2540f14ee8551a4d24457099bb0a59b478230b99e145b0371"
+        }
+      }
+    },
+    {
+      "name": "bad diffs are refused with stable codes",
+      "ok": true,
+      "detail": {
+        "?against=02b36dda5249ebd2f178103d50a8e3fb49087e51068bcb6d65b943502641aef1": {
+          "status": 400,
+          "code": "baseline_is_current"
+        },
+        "?against=0000000000000000000000000000000000000000000000000000000000000000": {
+          "status": 404,
+          "code": "baseline_not_found"
+        },
+        "?against=nonsense": {
+          "status": 400,
+          "code": "invalid_against"
+        },
+        "missing scan": {
+          "status": 404,
+          "code": "scan_not_found"
+        }
+      }
+    },
+    {
+      "name": "the cli lists the same rows as the api",
+      "ok": true,
+      "detail": {
+        "exit_code": 0,
+        "rows": [
+          "2026-12-13T00:08:06Z  online   complete  02b36dda5249…  5 受影响  package-lock.json",
+          "2026-12-13T00:08:02Z  online   complete  52f2ad5278b2…  5 受影响  package-lock.json"
+        ],
+        "stderr": ""
+      }
+    },
+    {
+      "name": "the cli exports the same entry shape for stored rows",
+      "ok": true,
+      "detail": {
+        "exit_code": 0,
+        "source": "postgres",
+        "next_cursor": null,
+        "entry_keys": [
+          "counts",
+          "coverage",
+          "generated_at",
+          "input",
+          "manifest",
+          "mode",
+          "public",
+          "scan_id",
+          "scope",
+          "store",
+          "tool"
+        ]
+      }
+    },
+    {
+      "name": "a dropped dependency is explained, not guessed",
+      "ok": true,
+      "detail": {
+        "status": 200,
+        "variant_scan": "93198f8535dd3f5dcbfca79739fd73843f26b245dceff25f115469f06f7fdf6c",
+        "seconds": 4.16,
+        "input_changed": true,
+        "removed": 1,
+        "still_affected": 4,
+        "changes": [
+          [
+            "component_removed",
+            "npm:minimist@1.2.5"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "the cli can take a stored scan as its baseline",
+      "ok": true,
+      "detail": {
+        "exit_code": 1,
+        "seconds": 3.87,
+        "baseline_line": "基线   52f2ad5278b2… · 结论未变 · 可比",
+        "change_lines": [
+          "变化   无新增或消失"
+        ],
+        "stderr": ""
+      }
+    },
+    {
+      "name": "a run without --record stays out of the history",
+      "ok": true,
+      "detail": {
+        "rows": 3,
+        "ids": [
+          "93198f8535dd3f5dcbfca79739fd73843f26b245dceff25f115469f06f7fdf6c",
+          "02b36dda5249ebd2f178103d50a8e3fb49087e51068bcb6d65b943502641aef1",
+          "52f2ad5278b28f388420cb449674ddad7a8c5ae94366468f4e01c70a6205890f"
+        ],
+        "recorded_by_this_script": 3
+      }
+    }
+  ],
+  "ok": true
+}

@@ -1,0 +1,2 @@
+# Only third-party build dependency; runtime and tests use the standard library.
+setuptools==80.9.0

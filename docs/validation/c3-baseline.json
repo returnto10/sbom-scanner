@@ -1,0 +1,350 @@
+{
+  "schema": "sbom.scan/v1",
+  "scan": {
+    "id": "27e586510e2be0582d7b18a01af9a2cc5e58f3fe0deffb4abc882112a15c3cf9",
+    "verdict_digest": "faf20e43cda2f4e785e6fc22ae1b0671dbfd9088eeda19a68b2b78f8975ad966",
+    "generated_at": "2026-12-12T15:28:37Z",
+    "tool": "sbom-scanner/0.1.0",
+    "mode": "online",
+    "config": {
+      "scope": "version",
+      "workers": 8,
+      "batch_size": 100,
+      "public": {
+        "mode": "all",
+        "packages": []
+      }
+    },
+    "reuse": null
+  },
+  "input": {
+    "name": "b5-demo-lock.json",
+    "sha256": "c61b95e8f0cfa13c1fc35bb75c0add2150dd77fc2f9727a53697ed5b6e4ff690",
+    "bytes": 748
+  },
+  "coverage": {
+    "status": "complete",
+    "parse": "complete",
+    "parse_diagnostics": [],
+    "reasons": []
+  },
+  "summary": {
+    "components": 3,
+    "occurrences": 4,
+    "advisories": 8,
+    "affected": 8,
+    "unknown": 0,
+    "not_affected": 0,
+    "unscanned": 0,
+    "incomplete_lookups": 0
+  },
+  "findings": [
+    {
+      "component": "npm:express@4.17.1",
+      "advisory": "GHSA-qw6h-vgh9-j6wx",
+      "verdict": "affected",
+      "reason": "matched_affected_data",
+      "fixed": [
+        "4.20.0",
+        "5.0.0"
+      ],
+      "snapshot": "1099aea427cdf2654ee8872f1c07a059ec0ea3d3503da63b5882acd7da306c9e",
+      "locations": [
+        "node_modules/express"
+      ]
+    },
+    {
+      "component": "npm:express@4.17.1",
+      "advisory": "GHSA-rv95-896h-c2vc",
+      "verdict": "affected",
+      "reason": "matched_affected_data",
+      "fixed": [
+        "4.19.2",
+        "5.0.0-beta.3"
+      ],
+      "snapshot": "571a4e9528b3c50b91d9780bffb75eda694414d75cb73c0e91603ca5e7872c51",
+      "locations": [
+        "node_modules/express"
+      ]
+    },
+    {
+      "component": "npm:lodash@4.17.20",
+      "advisory": "GHSA-29mw-wpgm-hmr9",
+      "verdict": "affected",
+      "reason": "matched_affected_data",
+      "fixed": [
+        "4.17.21"
+      ],
+      "snapshot": "09bec1002d0cffd6e595b809cd8d4905c4f485fc9dffd3555c802a3f26598448",
+      "locations": [
+        "node_modules/express/node_modules/lodash",
+        "node_modules/lodash"
+      ]
+    },
+    {
+      "component": "npm:lodash@4.17.20",
+      "advisory": "GHSA-35jh-r3h4-6jhm",
+      "verdict": "affected",
+      "reason": "matched_affected_data",
+      "fixed": [
+        "4.17.21"
+      ],
+      "snapshot": "b243dec10e63188d514f55ca1292fc9e7f6efb0ee5f958f9348fb5db36a443cf",
+      "locations": [
+        "node_modules/express/node_modules/lodash",
+        "node_modules/lodash"
+      ]
+    },
+    {
+      "component": "npm:lodash@4.17.20",
+      "advisory": "GHSA-r5fr-rjxr-66jc",
+      "verdict": "affected",
+      "reason": "matched_affected_data",
+      "fixed": [
+        "4.18.0"
+      ],
+      "snapshot": "0837042a72f2965e985c51ff40fc0f69ed79c4e7c020382908f6c88bba0ad6fa",
+      "locations": [
+        "node_modules/express/node_modules/lodash",
+        "node_modules/lodash"
+      ]
+    },
+    {
+      "component": "npm:lodash@4.17.20",
+      "advisory": "GHSA-xxjr-mmjv-4gpg",
+      "verdict": "affected",
+      "reason": "matched_affected_data",
+      "fixed": [
+        "4.17.23"
+      ],
+      "snapshot": "b982745b96b9ca5218cdef27552d54d217a54f3bd07dd7cf7d0c438487c1ec5f",
+      "locations": [
+        "node_modules/express/node_modules/lodash",
+        "node_modules/lodash"
+      ]
+    },
+    {
+      "component": "npm:minimist@1.2.0",
+      "advisory": "GHSA-vh95-rmgr-6w4m",
+      "verdict": "affected",
+      "reason": "matched_affected_data",
+      "fixed": [
+        "1.2.3"
+      ],
+      "snapshot": "d8b0b46ff563613043b1b83d7876130c926bd58384a01f108c2b2517ac411a1b",
+      "locations": [
+        "node_modules/minimist"
+      ]
+    },
+    {
+      "component": "npm:minimist@1.2.0",
+      "advisory": "GHSA-xvch-5gv4-984h",
+      "verdict": "affected",
+      "reason": "matched_affected_data",
+      "fixed": [
+        "1.2.6"
+      ],
+      "snapshot": "ebed2c9ee1d64cdf4408292fb84180458e5ef1beee8325172b88d13409873181",
+      "locations": [
+        "node_modules/minimist"
+      ]
+    }
+  ],
+  "components": [
+    {
+      "key": "npm:express@4.17.1",
+      "ecosystem": "npm",
+      "name": "express",
+      "version": "4.17.1",
+      "lookup": {
+        "status": "complete",
+        "scope": "version",
+        "notes": [],
+        "diagnostics": []
+      },
+      "occurrences": [
+        {
+          "id": "node_modules/express",
+          "lockfile": "b5-demo-lock.json",
+          "location": "node_modules/express",
+          "depth": 0,
+          "path": [
+            "node_modules/express"
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "advisory": "GHSA-qw6h-vgh9-j6wx",
+          "verdict": "affected",
+          "reason": "matched_affected_data",
+          "fixed": [
+            "4.20.0",
+            "5.0.0"
+          ],
+          "evidence": [
+            "/affected/0/ranges/0: matched",
+            "/affected/1/ranges/0: not_matched"
+          ],
+          "snapshot": "1099aea427cdf2654ee8872f1c07a059ec0ea3d3503da63b5882acd7da306c9e"
+        },
+        {
+          "advisory": "GHSA-rv95-896h-c2vc",
+          "verdict": "affected",
+          "reason": "matched_affected_data",
+          "fixed": [
+            "4.19.2",
+            "5.0.0-beta.3"
+          ],
+          "evidence": [
+            "/affected/0/ranges/0: matched",
+            "/affected/1/ranges/0: not_matched"
+          ],
+          "snapshot": "571a4e9528b3c50b91d9780bffb75eda694414d75cb73c0e91603ca5e7872c51"
+        }
+      ]
+    },
+    {
+      "key": "npm:lodash@4.17.20",
+      "ecosystem": "npm",
+      "name": "lodash",
+      "version": "4.17.20",
+      "lookup": {
+        "status": "complete",
+        "scope": "version",
+        "notes": [],
+        "diagnostics": []
+      },
+      "occurrences": [
+        {
+          "id": "node_modules/express/node_modules/lodash",
+          "lockfile": "b5-demo-lock.json",
+          "location": "node_modules/express/node_modules/lodash",
+          "depth": 1,
+          "path": [
+            "node_modules/express",
+            "node_modules/express/node_modules/lodash"
+          ]
+        },
+        {
+          "id": "node_modules/lodash",
+          "lockfile": "b5-demo-lock.json",
+          "location": "node_modules/lodash",
+          "depth": 0,
+          "path": [
+            "node_modules/lodash"
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "advisory": "GHSA-29mw-wpgm-hmr9",
+          "verdict": "affected",
+          "reason": "matched_affected_data",
+          "fixed": [
+            "4.17.21"
+          ],
+          "evidence": [
+            "/affected/0/ranges/0: matched"
+          ],
+          "snapshot": "09bec1002d0cffd6e595b809cd8d4905c4f485fc9dffd3555c802a3f26598448"
+        },
+        {
+          "advisory": "GHSA-35jh-r3h4-6jhm",
+          "verdict": "affected",
+          "reason": "matched_affected_data",
+          "fixed": [
+            "4.17.21"
+          ],
+          "evidence": [
+            "/affected/0/ranges/0: matched"
+          ],
+          "snapshot": "b243dec10e63188d514f55ca1292fc9e7f6efb0ee5f958f9348fb5db36a443cf"
+        },
+        {
+          "advisory": "GHSA-r5fr-rjxr-66jc",
+          "verdict": "affected",
+          "reason": "matched_affected_data",
+          "fixed": [
+            "4.18.0"
+          ],
+          "evidence": [
+            "/affected/0/ranges/0: matched"
+          ],
+          "snapshot": "0837042a72f2965e985c51ff40fc0f69ed79c4e7c020382908f6c88bba0ad6fa"
+        },
+        {
+          "advisory": "GHSA-xxjr-mmjv-4gpg",
+          "verdict": "affected",
+          "reason": "matched_affected_data",
+          "fixed": [
+            "4.17.23"
+          ],
+          "evidence": [
+            "/affected/0/ranges/0: matched"
+          ],
+          "snapshot": "b982745b96b9ca5218cdef27552d54d217a54f3bd07dd7cf7d0c438487c1ec5f"
+        }
+      ]
+    },
+    {
+      "key": "npm:minimist@1.2.0",
+      "ecosystem": "npm",
+      "name": "minimist",
+      "version": "1.2.0",
+      "lookup": {
+        "status": "complete",
+        "scope": "version",
+        "notes": [],
+        "diagnostics": []
+      },
+      "occurrences": [
+        {
+          "id": "node_modules/minimist",
+          "lockfile": "b5-demo-lock.json",
+          "location": "node_modules/minimist",
+          "depth": 0,
+          "path": [
+            "node_modules/minimist"
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "advisory": "GHSA-vh95-rmgr-6w4m",
+          "verdict": "affected",
+          "reason": "matched_affected_data",
+          "fixed": [
+            "1.2.3"
+          ],
+          "evidence": [
+            "/affected/0/ranges/0: not_matched",
+            "/affected/1/ranges/0: matched"
+          ],
+          "snapshot": "d8b0b46ff563613043b1b83d7876130c926bd58384a01f108c2b2517ac411a1b"
+        },
+        {
+          "advisory": "GHSA-xvch-5gv4-984h",
+          "verdict": "affected",
+          "reason": "matched_affected_data",
+          "fixed": [
+            "1.2.6"
+          ],
+          "evidence": [
+            "/affected/0/ranges/0: matched",
+            "/affected/1/ranges/0: not_matched"
+          ],
+          "snapshot": "ebed2c9ee1d64cdf4408292fb84180458e5ef1beee8325172b88d13409873181"
+        }
+      ]
+    }
+  ],
+  "evidence": {
+    "manifest": "a05fb98be35f0f63e9ad431dfb6f98624d7b6866ae46f3b0fcf05d700a0673aa",
+    "store": "docs/validation/c3-evidence"
+  },
+  "baseline": null,
+  "notes": [
+    "upstream_version_filter"
+  ]
+}

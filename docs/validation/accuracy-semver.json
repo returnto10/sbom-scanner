@@ -1,0 +1,29 @@
+{
+  "library": "node-semver",
+  "version": "7.8.4",
+  "cases": 124,
+  "labelDifferences": [],
+  "scannerDifferences": [
+    {
+      "advisory": "GHSA-343g-5v7x-x325",
+      "version": "7.5.23",
+      "expected": "not_affected",
+      "observed": "not_affected",
+      "scan": "affected"
+    },
+    {
+      "advisory": "GHSA-343g-5v7x-x325",
+      "version": "7.6.0",
+      "expected": "not_affected",
+      "observed": "not_affected",
+      "scan": "affected"
+    },
+    {
+      "advisory": "GHSA-2g4f-4pwh-qvx6",
+      "version": "8.17.2",
+      "expected": "not_affected",
+      "observed": "not_affected",
+      "scan": "affected"
+    }
+  ]
+}

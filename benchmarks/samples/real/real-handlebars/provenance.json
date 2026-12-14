@@ -1,0 +1,12 @@
+{
+  "id": "real-handlebars",
+  "url": "https://raw.githubusercontent.com/handlebars-lang/handlebars.js/v4.7.8/package-lock.json",
+  "ref": "v4.7.8",
+  "ref_kind": "tag",
+  "http_status": 200,
+  "fetched_at": "2026-12-13T09:02:05Z",
+  "sha256": "12b3b86c9dfb30b52585487098edeb09b34d6268c1f85390237ad2c4edd4ac89",
+  "bytes": 990012,
+  "license": "MIT",
+  "license_status": "declared"
+}

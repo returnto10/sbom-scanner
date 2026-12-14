@@ -1,0 +1,472 @@
+[
+  {
+    "advisory": "PYSEC-2026-1873",
+    "ecosystem": "PyPI",
+    "name": "requests",
+    "source": "docs/validation/c1-evidence/objects/655c3bdffa2a023caaba544fda65691e60ee0f633c53f5fe02cfd63f5cfb6c48.json",
+    "sha256": "1d2b345ed0eb3340c7622525e479da8e422d62f4b8633093ae417e1b16155954",
+    "basis": "<2.32.0",
+    "affected": [
+      "2.19.0",
+      "2.31.0"
+    ],
+    "not_affected": [
+      "2.32.0",
+      "2.32.1"
+    ]
+  },
+  {
+    "advisory": "PYSEC-2026-2275",
+    "ecosystem": "PyPI",
+    "name": "requests",
+    "source": "docs/validation/c1-evidence/objects/728eff9861245573f0cfc3f9bed16c1f702d10295a9b4a8e3a5379377def5859.json",
+    "sha256": "2d188f6a77311e237c8eba71532b8593adc620009529951a3ea2ee6dd7a72c18",
+    "basis": "<2.33.0",
+    "affected": [
+      "2.19.0",
+      "2.32.5"
+    ],
+    "not_affected": [
+      "2.33.0",
+      "2.33.1"
+    ]
+  },
+  {
+    "advisory": "PYSEC-2026-1872",
+    "ecosystem": "PyPI",
+    "name": "requests",
+    "source": "docs/validation/c1-evidence/objects/d2b9072ea201f93bf848d7914e99419f1561b6d084fe58ff85cc3fe0cd8ed5e0.json",
+    "sha256": "aaf80fba462800e5f9ab583bc6b633b2f95423c2e27ef821bf5ebd1fef9ad9c8",
+    "basis": "<2.32.4",
+    "affected": [
+      "2.19.0",
+      "2.32.3"
+    ],
+    "not_affected": [
+      "2.32.4",
+      "2.32.5"
+    ]
+  },
+  {
+    "advisory": "PYSEC-2023-74",
+    "ecosystem": "PyPI",
+    "name": "requests",
+    "source": "docs/validation/c1-evidence/objects/e020f0ab3592792b7a5509e55a736d440127f984e7e4f4da02c9e3c9a00a08e6.json",
+    "sha256": "a8cf62be7bef83ee3f45b601756932152c5f8f050c3ad74a07a8b275a97a5913",
+    "basis": ">=2.3.0 <2.31.0",
+    "affected": [
+      "2.3.0",
+      "2.19.0",
+      "2.30.0"
+    ],
+    "not_affected": [
+      "2.2.1",
+      "2.31.0",
+      "2.32.0"
+    ]
+  },
+  {
+    "advisory": "PYSEC-2018-28",
+    "ecosystem": "PyPI",
+    "name": "requests",
+    "source": "docs/validation/c1-evidence/objects/e580badefacd7db1cd65014a86da48d762a9de669d35d805bf179c7444ea146d.json",
+    "sha256": "e0cb062f86d9424ac76eff541097fa5aca18264031dbd35c9a34114dd4b43403",
+    "basis": "<2.20.0",
+    "affected": [
+      "2.19.0",
+      "2.19.1"
+    ],
+    "not_affected": [
+      "2.20.0",
+      "2.20.1"
+    ]
+  },
+  {
+    "advisory": "GHSA-29mw-wpgm-hmr9",
+    "ecosystem": "npm",
+    "name": "lodash",
+    "source": "docs/validation/c3-evidence/objects/09bec1002d0cffd6e595b809cd8d4905c4f485fc9dffd3555c802a3f26598448.json",
+    "sha256": "5cfd7090437e6d0e52e43e21103f786e176d0ba4cb97c00f22d28d04104016c9",
+    "basis": "<4.17.21",
+    "affected": [
+      "4.17.19",
+      "4.17.20"
+    ],
+    "not_affected": [
+      "4.17.21",
+      "4.17.22"
+    ]
+  },
+  {
+    "advisory": "GHSA-qw6h-vgh9-j6wx",
+    "ecosystem": "npm",
+    "name": "express",
+    "source": "docs/validation/c3-evidence/objects/1099aea427cdf2654ee8872f1c07a059ec0ea3d3503da63b5882acd7da306c9e.json",
+    "sha256": "235f8ff4b77296a86f347589bf6391d67c98a978ae35cd543463ab8e62bffe9a",
+    "basis": "<4.20.0",
+    "affected": [
+      "4.17.1",
+      "4.19.2"
+    ],
+    "not_affected": [
+      "4.20.0",
+      "4.21.0"
+    ]
+  },
+  {
+    "advisory": "GHSA-rv95-896h-c2vc",
+    "ecosystem": "npm",
+    "name": "express",
+    "source": "docs/validation/c3-evidence/objects/571a4e9528b3c50b91d9780bffb75eda694414d75cb73c0e91603ca5e7872c51.json",
+    "sha256": "57352a912f751d98dc80d6eb32ea4ea7bebf697e5fa0287255e67a4bf4e714c7",
+    "basis": "<4.19.2 || >=5.0.0-alpha.1 <5.0.0-beta.3",
+    "affected": [
+      "4.17.1",
+      "4.19.1",
+      "5.0.0-beta.2"
+    ],
+    "not_affected": [
+      "4.19.2",
+      "4.20.0",
+      "5.0.0-beta.3",
+      "5.0.0"
+    ]
+  },
+  {
+    "advisory": "GHSA-35jh-r3h4-6jhm",
+    "ecosystem": "npm",
+    "name": "lodash",
+    "source": "docs/validation/c3-evidence/objects/b243dec10e63188d514f55ca1292fc9e7f6efb0ee5f958f9348fb5db36a443cf.json",
+    "sha256": "1c24eeed2e597e4b1ec2510a44dec3e83b227073d1f5c7832071161d1a3c89d2",
+    "basis": "<4.17.21",
+    "affected": [
+      "4.17.19",
+      "4.17.20"
+    ],
+    "not_affected": [
+      "4.17.21",
+      "4.17.22"
+    ]
+  },
+  {
+    "advisory": "GHSA-xvch-5gv4-984h",
+    "ecosystem": "npm",
+    "name": "minimist",
+    "source": "docs/validation/c3-evidence/objects/ebed2c9ee1d64cdf4408292fb84180458e5ef1beee8325172b88d13409873181.json",
+    "sha256": "3c51514d5d5dac627b21a992097d8c70975b0961e9df3e1f465fba7717008ec4",
+    "basis": "<0.2.4 || >=1.0.0 <1.2.6",
+    "affected": [
+      "0.2.3",
+      "1.2.0",
+      "1.2.5"
+    ],
+    "not_affected": [
+      "0.2.4",
+      "1.2.6",
+      "1.2.8"
+    ]
+  },
+  {
+    "advisory": "GHSA-3xgq-45jj-v275",
+    "ecosystem": "npm",
+    "name": "cross-spawn",
+    "source": "benchmarks/fixtures/real-axios/bodies/ea2f41d81866426b38fc4c88d19af5617373d7ce3df5429b562e0237ca714613.gz",
+    "sha256": "ea2f41d81866426b38fc4c88d19af5617373d7ce3df5429b562e0237ca714613",
+    "basis": "<7.0.5",
+    "affected": [
+      "7.0.3",
+      "7.0.4"
+    ],
+    "not_affected": [
+      "7.0.5",
+      "7.0.6"
+    ]
+  },
+  {
+    "advisory": "GHSA-vpq2-c234-7xj6",
+    "ecosystem": "npm",
+    "name": "@tootallnate/once",
+    "source": "benchmarks/fixtures/real-axios/bodies/10668aae815dd1aba63ad84f41a22e5c5a1031aeec98feb172d985615d33b417.gz",
+    "sha256": "10668aae815dd1aba63ad84f41a22e5c5a1031aeec98feb172d985615d33b417",
+    "basis": "<3.0.1",
+    "affected": [
+      "3.0.0"
+    ],
+    "not_affected": [
+      "3.0.1",
+      "3.0.2"
+    ]
+  },
+  {
+    "advisory": "GHSA-28wg-ghj8-5hjv",
+    "ecosystem": "npm",
+    "name": "nanoid",
+    "source": "benchmarks/fixtures/real-axios/bodies/f1671320feca65a935b437827b71196dc4f8f0a1c14cd71ddceca54391c7d420.gz",
+    "sha256": "f1671320feca65a935b437827b71196dc4f8f0a1c14cd71ddceca54391c7d420",
+    "basis": "<5.1.16",
+    "affected": [
+      "5.1.14",
+      "5.1.15"
+    ],
+    "not_affected": [
+      "5.1.16",
+      "5.1.17"
+    ]
+  },
+  {
+    "advisory": "GHSA-343g-5v7x-x325",
+    "ecosystem": "npm",
+    "name": "tar",
+    "source": "benchmarks/fixtures/real-axios/bodies/d7895033544793947aed4523e8622098df794c0d0b6e1e49cce4724db04f5505.gz",
+    "sha256": "d7895033544793947aed4523e8622098df794c0d0b6e1e49cce4724db04f5505",
+    "basis": "<=7.5.22",
+    "affected": [
+      "7.5.21",
+      "7.5.22"
+    ],
+    "not_affected": [
+      "7.5.23",
+      "7.6.0"
+    ]
+  },
+  {
+    "advisory": "GHSA-whpj-8f3w-67p5",
+    "ecosystem": "npm",
+    "name": "vm2",
+    "source": "benchmarks/fixtures/real-axios/bodies/e06257b50838db3ca16968f9cf529c03be60c75030bafdccb427a970d3292052.gz",
+    "sha256": "e06257b50838db3ca16968f9cf529c03be60c75030bafdccb427a970d3292052",
+    "basis": "<=3.9.17",
+    "affected": [
+      "3.9.16",
+      "3.9.17"
+    ],
+    "not_affected": [
+      "3.9.18",
+      "3.9.19"
+    ]
+  },
+  {
+    "advisory": "GHSA-pq68-rvw4-xp4r",
+    "ecosystem": "npm",
+    "name": "vm2",
+    "source": "benchmarks/fixtures/real-axios/bodies/839a8679d6171d50db546899783d09107bb5c89fd42b889b1e3af9597790eb25.gz",
+    "sha256": "839a8679d6171d50db546899783d09107bb5c89fd42b889b1e3af9597790eb25",
+    "basis": "<3.12.1",
+    "affected": [
+      "3.11.6",
+      "3.12.0"
+    ],
+    "not_affected": [
+      "3.12.1",
+      "3.12.2"
+    ]
+  },
+  {
+    "advisory": "GHSA-677m-j7p3-52f9",
+    "ecosystem": "npm",
+    "name": "socket.io-parser",
+    "source": "benchmarks/fixtures/real-axios/bodies/f0c3d0d0d67ef4dfd5c3abc7626be29f9d5102c5fa74c0e250b425d6d820c47a.gz",
+    "sha256": "f0c3d0d0d67ef4dfd5c3abc7626be29f9d5102c5fa74c0e250b425d6d820c47a",
+    "basis": "<3.3.5 || >=3.4.0 <3.4.4 || >=4.0.0 <4.2.6",
+    "affected": [
+      "3.3.4",
+      "3.4.0",
+      "3.4.3",
+      "4.0.0",
+      "4.2.5"
+    ],
+    "not_affected": [
+      "3.3.5",
+      "3.4.4",
+      "3.4.5",
+      "4.2.6",
+      "4.2.7"
+    ]
+  },
+  {
+    "advisory": "GHSA-5c6j-r48x-rmvq",
+    "ecosystem": "npm",
+    "name": "serialize-javascript",
+    "source": "benchmarks/fixtures/real-axios/bodies/9df259a0874312c76328a26f44bde11898bc8295a0ed21ed32c18137f9e37865.gz",
+    "sha256": "9df259a0874312c76328a26f44bde11898bc8295a0ed21ed32c18137f9e37865",
+    "basis": "<=7.0.2",
+    "affected": [
+      "7.0.1",
+      "7.0.2"
+    ],
+    "not_affected": [
+      "7.0.3",
+      "7.0.4"
+    ]
+  },
+  {
+    "advisory": "GHSA-v52c-386h-88mc",
+    "ecosystem": "npm",
+    "name": "multer",
+    "source": "benchmarks/fixtures/real-axios/bodies/2bc0e0ad4e7b1faac7fa332df996b1bc271c283815a7acf3ebe061c1288daca2.gz",
+    "sha256": "2bc0e0ad4e7b1faac7fa332df996b1bc271c283815a7acf3ebe061c1288daca2",
+    "basis": "<2.1.0",
+    "affected": [
+      "2.0.1",
+      "2.0.2"
+    ],
+    "not_affected": [
+      "2.1.0",
+      "2.1.1"
+    ]
+  },
+  {
+    "advisory": "GHSA-8qq5-rm4j-mr97",
+    "ecosystem": "npm",
+    "name": "tar",
+    "source": "benchmarks/fixtures/real-axios/bodies/05da0e82460c3d84c280f391dca930f16c6788d2a607a21201f427684f404647.gz",
+    "sha256": "05da0e82460c3d84c280f391dca930f16c6788d2a607a21201f427684f404647",
+    "basis": "<=7.5.2",
+    "affected": [
+      "7.5.1",
+      "7.5.2"
+    ],
+    "not_affected": [
+      "7.5.3",
+      "7.5.4"
+    ]
+  },
+  {
+    "advisory": "GHSA-2v37-7h3g-55p8",
+    "ecosystem": "npm",
+    "name": "nanoid",
+    "source": "benchmarks/fixtures/real-axios/bodies/431eb3d31aa7d4c3e46730cc851afba17192845ea62b93af7689cebf5d5c6fec.gz",
+    "sha256": "431eb3d31aa7d4c3e46730cc851afba17192845ea62b93af7689cebf5d5c6fec",
+    "basis": "<5.1.6",
+    "affected": [
+      "5.1.4",
+      "5.1.5"
+    ],
+    "not_affected": [
+      "5.1.6",
+      "5.1.7"
+    ]
+  },
+  {
+    "advisory": "GHSA-rc47-6667-2j5j",
+    "ecosystem": "npm",
+    "name": "http-cache-semantics",
+    "source": "benchmarks/fixtures/real-axios/bodies/7e5a5e41a94576f0e1d14614a3e92a19735a30d45a42feddc0ab7f73e2aa5ecd.gz",
+    "sha256": "7e5a5e41a94576f0e1d14614a3e92a19735a30d45a42feddc0ab7f73e2aa5ecd",
+    "basis": "<4.1.1",
+    "affected": [
+      "4.0.0",
+      "4.1.0"
+    ],
+    "not_affected": [
+      "4.1.1",
+      "4.1.2"
+    ]
+  },
+  {
+    "advisory": "GHSA-2m8v-j782-fhvr",
+    "ecosystem": "npm",
+    "name": "socket.io-parser",
+    "source": "benchmarks/fixtures/real-axios/bodies/9e485ca37e5a02b0638992a0248b6411b9ddeb6486cb4572c685fe78e83c5a26.gz",
+    "sha256": "9e485ca37e5a02b0638992a0248b6411b9ddeb6486cb4572c685fe78e83c5a26",
+    "basis": "<3.3.6 || >=3.4.0 <3.4.5 || >=4.0.0 <4.2.7",
+    "affected": [
+      "3.3.5",
+      "3.4.0",
+      "3.4.4",
+      "4.0.0",
+      "4.2.6"
+    ],
+    "not_affected": [
+      "3.3.6",
+      "3.4.5",
+      "4.2.7",
+      "4.2.8"
+    ]
+  },
+  {
+    "advisory": "GHSA-pq67-2wwv-3xjx",
+    "ecosystem": "npm",
+    "name": "tar-fs",
+    "source": "benchmarks/fixtures/real-axios/bodies/7950c57f1ef02d98e17363e08d5ba5c7452409c0f2353269c2f94dd8224bb3fe.gz",
+    "sha256": "7950c57f1ef02d98e17363e08d5ba5c7452409c0f2353269c2f94dd8224bb3fe",
+    "basis": ">=0.0.0 <1.16.4 || >=2.0.0 <2.1.2 || >=3.0.0 <3.0.7",
+    "affected": [
+      "1.16.3",
+      "2.0.0",
+      "2.1.1",
+      "3.0.0",
+      "3.0.6"
+    ],
+    "not_affected": [
+      "1.16.4",
+      "2.1.2",
+      "3.0.7",
+      "3.0.8"
+    ]
+  },
+  {
+    "advisory": "GHSA-2g4f-4pwh-qvx6",
+    "ecosystem": "npm",
+    "name": "ajv",
+    "source": "benchmarks/fixtures/real-axios/bodies/6496143bb715c64d919c23ec39dcc0ef4cc2fa708063e6adff5db9b361ac72d2.gz",
+    "sha256": "6496143bb715c64d919c23ec39dcc0ef4cc2fa708063e6adff5db9b361ac72d2",
+    "basis": "<=8.17.1",
+    "affected": [
+      "8.17.0",
+      "8.17.1"
+    ],
+    "not_affected": [
+      "8.17.2",
+      "8.18.0"
+    ]
+  },
+  {
+    "advisory": "GHSA-6pq8-jhm2-2vcw",
+    "ecosystem": "npm",
+    "name": "qs",
+    "source": "benchmarks/fixtures/real-axios/bodies/73128cce7087d10c9e8995c6f5508d25315bd78c3abd16b714d6f1736db2c3bf.gz",
+    "sha256": "73128cce7087d10c9e8995c6f5508d25315bd78c3abd16b714d6f1736db2c3bf",
+    "basis": ">=6.7.0 <=6.16.0",
+    "affected": [
+      "6.7.0",
+      "6.15.0",
+      "6.16.0"
+    ],
+    "not_affected": [
+      "6.6.1",
+      "6.16.1",
+      "6.17.0"
+    ]
+  },
+  {
+    "advisory": "GHSA-hrpp-h998-j3pp",
+    "ecosystem": "npm",
+    "name": "qs",
+    "source": "benchmarks/fixtures/real-axios/bodies/1c15055694d01d8d5da19012b6a97e16d1eb651677a1b183dadf25f74992c037.gz",
+    "sha256": "1c15055694d01d8d5da19012b6a97e16d1eb651677a1b183dadf25f74992c037",
+    "basis": ">=6.2.0 <6.2.4 || >=6.3.0 <6.3.3 || >=6.4.0 <6.4.1 || >=6.5.0 <6.5.3 || >=6.6.0 <6.6.1 || >=6.7.0 <6.7.3 || >=6.8.0 <6.8.3 || >=6.9.0 <6.9.7 || >=6.10.0 <6.10.3",
+    "affected": [
+      "6.2.3",
+      "6.3.2",
+      "6.4.0",
+      "6.5.2",
+      "6.6.0",
+      "6.7.2",
+      "6.8.2",
+      "6.9.6",
+      "6.10.2"
+    ],
+    "not_affected": [
+      "6.2.4",
+      "6.3.3",
+      "6.4.1",
+      "6.5.3",
+      "6.6.1",
+      "6.7.3",
+      "6.8.3",
+      "6.9.7",
+      "6.10.3"
+    ]
+  }
+]

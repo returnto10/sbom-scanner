@@ -1,0 +1,233 @@
+{
+  "format": 1,
+  "meta": {
+    "sample": "syn-100-c",
+    "kind": "synthetic",
+    "recorded_at": "2026-12-13T09:29:44Z",
+    "osv_base_url": "https://api.osv.dev",
+    "scan_config": {
+      "scope": "version",
+      "workers": 8,
+      "batch_size": 100,
+      "public": {
+        "mode": "all",
+        "packages": []
+      }
+    },
+    "input": {
+      "target_components": 100,
+      "picked": 100,
+      "pool_available": 5053,
+      "shortfall": 0,
+      "kind": "synthetic",
+      "bytes": 7357
+    },
+    "components": 100,
+    "advisories": 13,
+    "affected": 13,
+    "coverage": "complete",
+    "verdict_digest": "38de84c2889c74699ef56b82b56adfb7b41c68cdabae71f3eacc0783528848ab",
+    "counts": {
+      "components": 100,
+      "occurrences": 100,
+      "advisories": 13,
+      "affected": 13,
+      "unknown": 0,
+      "not_affected": 0,
+      "unscanned": 0,
+      "incomplete_lookups": 0
+    },
+    "requests": {
+      "querybatch": 1,
+      "detail": 13
+    },
+    "live_requests": 14,
+    "frozen_requests": 14,
+    "failures": [],
+    "record_seconds": 4.178
+  },
+  "entries": [
+    {
+      "key": "0cfcc99c4aeae64397c0f8124e64cca422d7e19c11367c2d9bb4f71593bd43a6",
+      "method": "GET",
+      "path": "/v1/vulns/GHSA-m28w-2pqf-7qgj",
+      "status": 200,
+      "payload_sha256": null,
+      "body": "9ecc1b5b94656ab30735b7592863997b4c48870262bef84d317984741ea1040b",
+      "bytes": 2207,
+      "encoding": "gzip",
+      "headers": {
+        "content-type": "application/json"
+      }
+    },
+    {
+      "key": "23b90bedb5fc33aac9b4eab5daadcc008fd2456ab059f04a6d74c8e753e879f0",
+      "method": "GET",
+      "path": "/v1/vulns/GHSA-cf66-xwfp-gvc4",
+      "status": 200,
+      "payload_sha256": null,
+      "body": "473a606864a83477f264f203d320f8748647e1a650c16dd841907850a0a46b59",
+      "bytes": 1821,
+      "encoding": "gzip",
+      "headers": {
+        "content-type": "application/json"
+      }
+    },
+    {
+      "key": "35ec201287b05d1664096a75a7d6dbaede8c4ca68c63789decf67c1855a73e0f",
+      "method": "GET",
+      "path": "/v1/vulns/GHSA-52v5-jr5w-gjxr",
+      "status": 200,
+      "payload_sha256": null,
+      "body": "90d392185947fc0b83083f69c5debe0bb0f01f484213b55e4d615dbf17dd0cfb",
+      "bytes": 2879,
+      "encoding": "gzip",
+      "headers": {
+        "content-type": "application/json"
+      }
+    },
+    {
+      "key": "4754c5a40a1cf041a82affaf731cd32dd967ae2bd22a24c960de850d28993918",
+      "method": "GET",
+      "path": "/v1/vulns/GHSA-79cf-xcqc-c78w",
+      "status": 200,
+      "payload_sha256": null,
+      "body": "6b0d56db7e8be8b68a1c752166d1ed790506d5d09f370dac6f840c9d4341ff3e",
+      "bytes": 2981,
+      "encoding": "gzip",
+      "headers": {
+        "content-type": "application/json"
+      }
+    },
+    {
+      "key": "5a325c451ae5d792b972b5a931d5a666a9906e0b5c62420996e8997aab1d53c5",
+      "method": "GET",
+      "path": "/v1/vulns/GHSA-f5vj-f2hx-8m93",
+      "status": 200,
+      "payload_sha256": null,
+      "body": "794d8b1d762f17475396dc971191b616c178a82ee47076c256651e70669c3ac3",
+      "bytes": 2546,
+      "encoding": "gzip",
+      "headers": {
+        "content-type": "application/json"
+      }
+    },
+    {
+      "key": "63a6d284fc79442d12ffea6e11b9998ef1991a3a6548b73154195fc61d84de2b",
+      "method": "GET",
+      "path": "/v1/vulns/GHSA-mx8g-39q3-5c79",
+      "status": 200,
+      "payload_sha256": null,
+      "body": "c69d37627500d7b57e978d5dd0c571a1213dab1bfe5a62b7e6ada1339ecd69a9",
+      "bytes": 2143,
+      "encoding": "gzip",
+      "headers": {
+        "content-type": "application/json"
+      }
+    },
+    {
+      "key": "70d3e5df582baa5d7e860802f8c76376d8a4c375bb231e10e1e106242e13fb30",
+      "method": "POST",
+      "path": "/v1/querybatch",
+      "status": 200,
+      "payload_sha256": "960080f9d1a48f47ebff2603a0dab4b08341d5ba217d7f5db3cb3463c01ca895",
+      "body": "22a8cf38ab3297846acd2007616beeb2c4e646286ae75ffbd4fcc7388b6e3651",
+      "bytes": 1277,
+      "encoding": "gzip",
+      "headers": {
+        "content-type": "application/json"
+      }
+    },
+    {
+      "key": "7205b717ddfca3d46a65f428f631f6d81208fcacf50f54bc007c7535562d5c4a",
+      "method": "GET",
+      "path": "/v1/vulns/GHSA-6rw7-vpxm-498p",
+      "status": 200,
+      "payload_sha256": null,
+      "body": "1ae87f01adb980c21c276761b38bf4c59e62fc6095237d1b5f6a9da77bee893e",
+      "bytes": 3374,
+      "encoding": "gzip",
+      "headers": {
+        "content-type": "application/json"
+      }
+    },
+    {
+      "key": "82282bbb3a2663c813ba5c29289403d2746c0cab598cd8004f9e4fe67b57d7ab",
+      "method": "GET",
+      "path": "/v1/vulns/GHSA-869p-cjfg-cm3x",
+      "status": 200,
+      "payload_sha256": null,
+      "body": "ff7a161ab47809652d079d33b6f1796da454ef382810e92c60e6f1e777600d81",
+      "bytes": 2968,
+      "encoding": "gzip",
+      "headers": {
+        "content-type": "application/json"
+      }
+    },
+    {
+      "key": "98391d34c01ef41ace650b23af9c4aa164bf39414fed5a7e3c1cfe25ef1021dd",
+      "method": "GET",
+      "path": "/v1/vulns/GHSA-4x5r-pxfx-6jf8",
+      "status": 200,
+      "payload_sha256": null,
+      "body": "22184a8504a5f1b3585c519f6428aeb824fc1a6d047e405678592e3f86d954a5",
+      "bytes": 2657,
+      "encoding": "gzip",
+      "headers": {
+        "content-type": "application/json"
+      }
+    },
+    {
+      "key": "af2c02028e9347900a7f2b6bb8036137b70fb74c454b00719c9ee77e3a883041",
+      "method": "GET",
+      "path": "/v1/vulns/GHSA-4v9v-hfq4-rm2v",
+      "status": 200,
+      "payload_sha256": null,
+      "body": "1fe6f4dfd93ec41e792fd82b7e1551cc822eb2867280dc41ffc0a190b78649d7",
+      "bytes": 7289,
+      "encoding": "gzip",
+      "headers": {
+        "content-type": "application/json"
+      }
+    },
+    {
+      "key": "b56ffb5d0a87c09c8d33ee2a33c260ec8d00bb5b3596d5c049900a7700372d33",
+      "method": "GET",
+      "path": "/v1/vulns/GHSA-4mjr-xmp4-gh2g",
+      "status": 200,
+      "payload_sha256": null,
+      "body": "16a233125a8a6fd5659748b0610e6228665dfcd889a8bf520ce102e16e651a7d",
+      "bytes": 7708,
+      "encoding": "gzip",
+      "headers": {
+        "content-type": "application/json"
+      }
+    },
+    {
+      "key": "b5876989cd4f5fdf3a981fd977fbc56b2aac88d63d2f1e77ae470a88c67d0ce0",
+      "method": "GET",
+      "path": "/v1/vulns/GHSA-9jgg-88mc-972h",
+      "status": 200,
+      "payload_sha256": null,
+      "body": "a3666a599fee0ddfb3b43ef540208ba692ace3cd16faf07d50ade021d1aaa053",
+      "bytes": 4693,
+      "encoding": "gzip",
+      "headers": {
+        "content-type": "application/json"
+      }
+    },
+    {
+      "key": "da06d529eda8f068319f5e141195af10c799820765bfbe7da1dd33d7c1d66d43",
+      "method": "GET",
+      "path": "/v1/vulns/GHSA-m6fv-jmcg-4jfg",
+      "status": 200,
+      "payload_sha256": null,
+      "body": "91bb63e0f60fd00c7fd5ad4c7bb9c3faaed222a47850d44a39452f1c841dc227",
+      "bytes": 2083,
+      "encoding": "gzip",
+      "headers": {
+        "content-type": "application/json"
+      }
+    }
+  ]
+}

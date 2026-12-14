@@ -1,0 +1,2723 @@
+{
+  "format": 2,
+  "generated_at": "2026-12-14T06:28:47Z",
+  "repeats": 30,
+  "states": [
+    "cold",
+    "warm"
+  ],
+  "live": false,
+  "manifest_sha256": "f553843badb7125c3124002ae779c3bbb998c5d3c23020c219b7ca5377f1d50a",
+  "scan_config": {
+    "scope": "version",
+    "batch_size": 100,
+    "workers": 8,
+    "public": true,
+    "note": [
+      "public=true is required: the default policy blocks every package it was not",
+      "told is public, which would measure the blocked path instead of the scan.",
+      "scope=version lets OSV pre-match, matching what the CLI does by default."
+    ]
+  },
+  "environment": {
+    "python": "3.13.0",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "",
+    "cpu_count": 22,
+    "tool_version": "sbom-scanner/0.1.0"
+  },
+  "host_probe": {
+    "before": {
+      "cpu_iterations_per_second": 17479095,
+      "create_median_us": 329.0,
+      "create_p95_us": 1044.0,
+      "read_median_us": 141.8,
+      "files": 60,
+      "payload_bytes": 480,
+      "iterations": 1000000,
+      "samples": [
+        {
+          "cpu_iterations_per_second": 22367512,
+          "create_median_us": 321.0,
+          "create_p95_us": 587.8,
+          "read_median_us": 138.7,
+          "files": 60,
+          "payload_bytes": 480,
+          "iterations": 1000000
+        },
+        {
+          "cpu_iterations_per_second": 17479095,
+          "create_median_us": 324.4,
+          "create_p95_us": 1044.0,
+          "read_median_us": 141.8,
+          "files": 60,
+          "payload_bytes": 480,
+          "iterations": 1000000
+        },
+        {
+          "cpu_iterations_per_second": 23268855,
+          "create_median_us": 329.0,
+          "create_p95_us": 559.1,
+          "read_median_us": 131.8,
+          "files": 60,
+          "payload_bytes": 480,
+          "iterations": 1000000
+        }
+      ],
+      "create_min_us": 321.0,
+      "create_max_us": 329.0
+    },
+    "after": {
+      "cpu_iterations_per_second": 19759683,
+      "create_median_us": 300.4,
+      "create_p95_us": 607.3,
+      "read_median_us": 139.8,
+      "files": 60,
+      "payload_bytes": 480,
+      "iterations": 1000000,
+      "samples": [
+        {
+          "cpu_iterations_per_second": 21791003,
+          "create_median_us": 294.6,
+          "create_p95_us": 447.0,
+          "read_median_us": 139.8,
+          "files": 60,
+          "payload_bytes": 480,
+          "iterations": 1000000
+        },
+        {
+          "cpu_iterations_per_second": 19759683,
+          "create_median_us": 300.4,
+          "create_p95_us": 607.3,
+          "read_median_us": 131.6,
+          "files": 60,
+          "payload_bytes": 480,
+          "iterations": 1000000
+        },
+        {
+          "cpu_iterations_per_second": 22443112,
+          "create_median_us": 268.5,
+          "create_p95_us": 543.1,
+          "read_median_us": 131.5,
+          "files": 60,
+          "payload_bytes": 480,
+          "iterations": 1000000
+        }
+      ],
+      "create_min_us": 268.5,
+      "create_max_us": 300.4
+    },
+    "accepted": true,
+    "during": [
+      {
+        "cpu_iterations_per_second": 20840932,
+        "create_median_us": 298.9,
+        "create_p95_us": 583.7,
+        "read_median_us": 146.2,
+        "files": 60,
+        "payload_bytes": 480,
+        "iterations": 1000000,
+        "samples": [
+          {
+            "cpu_iterations_per_second": 20840932,
+            "create_median_us": 298.9,
+            "create_p95_us": 583.7,
+            "read_median_us": 146.2,
+            "files": 60,
+            "payload_bytes": 480,
+            "iterations": 1000000
+          }
+        ],
+        "create_min_us": 298.9,
+        "create_max_us": 298.9,
+        "sample": "real-axios",
+        "repeat": 1,
+        "at": "2026-12-14T06:27:18Z"
+      },
+      {
+        "cpu_iterations_per_second": 23358155,
+        "create_median_us": 325.0,
+        "create_p95_us": 572.7,
+        "read_median_us": 135.9,
+        "files": 60,
+        "payload_bytes": 480,
+        "iterations": 1000000,
+        "samples": [
+          {
+            "cpu_iterations_per_second": 23358155,
+            "create_median_us": 325.0,
+            "create_p95_us": 572.7,
+            "read_median_us": 135.9,
+            "files": 60,
+            "payload_bytes": 480,
+            "iterations": 1000000
+          }
+        ],
+        "create_min_us": 325.0,
+        "create_max_us": 325.0,
+        "sample": "real-axios",
+        "repeat": 2,
+        "at": "2026-12-14T06:27:21Z"
+      },
+      {
+        "cpu_iterations_per_second": 19315535,
+        "create_median_us": 593.9,
+        "create_p95_us": 1072.7,
+        "read_median_us": 204.3,
+        "files": 60,
+        "payload_bytes": 480,
+        "iterations": 1000000,
+        "samples": [
+          {
+            "cpu_iterations_per_second": 19315535,
+            "create_median_us": 593.9,
+            "create_p95_us": 1072.7,
+            "read_median_us": 204.3,
+            "files": 60,
+            "payload_bytes": 480,
+            "iterations": 1000000
+          }
+        ],
+        "create_min_us": 593.9,
+        "create_max_us": 593.9,
+        "sample": "real-axios",
+        "repeat": 3,
+        "at": "2026-12-14T06:27:23Z"
+      },
+      {
+        "cpu_iterations_per_second": 21287239,
+        "create_median_us": 331.8,
+        "create_p95_us": 595.3,
+        "read_median_us": 164.6,
+        "files": 60,
+        "payload_bytes": 480,
+        "iterations": 1000000,
+        "samples": [
+          {
+            "cpu_iterations_per_second": 21287239,
+            "create_median_us": 331.8,
+            "create_p95_us": 595.3,
+            "read_median_us": 164.6,
+            "files": 60,
+            "payload_bytes": 480,
+            "iterations": 1000000
+          }
+        ],
+        "create_min_us": 331.8,
+        "create_max_us": 331.8,
+        "sample": "real-axios",
+        "repeat": 4,
+        "at": "2026-12-14T06:27:26Z"
+      },
+      {
+        "cpu_iterations_per_second": 23813833,
+        "create_median_us": 390.3,
+        "create_p95_us": 1642.1,
+        "read_median_us": 151.0,
+        "files": 60,
+        "payload_bytes": 480,
+        "iterations": 1000000,
+        "samples": [
+          {
+            "cpu_iterations_per_second": 23813833,
+            "create_median_us": 390.3,
+            "create_p95_us": 1642.1,
+            "read_median_us": 151.0,
+            "files": 60,
+            "payload_bytes": 480,
+            "iterations": 1000000
+          }
+        ],
+        "create_min_us": 390.3,
+        "create_max_us": 390.3,
+        "sample": "real-axios",
+        "repeat": 5,
+        "at": "2026-12-14T06:27:28Z"
+      },
+      {
+        "cpu_iterations_per_second": 22710240,
+        "create_median_us": 297.3,
+        "create_p95_us": 618.7,
+        "read_median_us": 110.2,
+        "files": 60,
+        "payload_bytes": 480,
+        "iterations": 1000000,
+        "samples": [
+          {
+            "cpu_iterations_per_second": 22710240,
+            "create_median_us": 297.3,
+            "create_p95_us": 618.7,
+            "read_median_us": 110.2,
+            "files": 60,
+            "payload_bytes": 480,
+            "iterations": 1000000
+          }
+        ],
+        "create_min_us": 297.3,
+        "create_max_us": 297.3,
+        "sample": "real-axios",
+        "repeat": 6,
+        "at": "2026-12-14T06:27:31Z"
+      },
+      {
+        "cpu_iterations_per_second": 13068291,
+        "create_median_us": 514.6,
+        "create_p95_us": 1644.1,
+        "read_median_us": 251.3,
+        "files": 60,
+        "payload_bytes": 480,
+        "iterations": 1000000,
+        "samples": [
+          {
+            "cpu_iterations_per_second": 13068291,
+            "create_median_us": 514.6,
+            "create_p95_us": 1644.1,
+            "read_median_us": 251.3,
+            "files": 60,
+            "payload_bytes": 480,
+            "iterations": 1000000
+          }
+        ],
+        "create_min_us": 514.6,
+        "create_max_us": 514.6,
+        "sample": "real-axios",
+        "repeat": 7,
+        "at": "2026-12-14T06:27:34Z"
+      },
+      {
+        "cpu_iterations_per_second": 22619777,
+        "create_median_us": 309.5,
+        "create_p95_us": 472.2,
+        "read_median_us": 136.7,
+        "files": 60,
+        "payload_bytes": 480,
+        "iterations": 1000000,
+        "samples": [
+          {
+            "cpu_iterations_per_second": 22619777,
+            "create_median_us": 309.5,
+            "create_p95_us": 472.2,
+            "read_median_us": 136.7,
+            "files": 60,
+            "payload_bytes": 480,
+            "iterations": 1000000
+          }
+        ],
+        "create_min_us": 309.5,
+        "create_max_us": 309.5,
+        "sample": "real-axios",
+        "repeat": 8,
+        "at": "2026-12-14T06:27:37Z"
+      },
+      {
+        "cpu_iterations_per_second": 22641441,
+        "create_median_us": 276.3,
+        "create_p95_us": 440.8,
+        "read_median_us": 129.7,
+        "files": 60,
+        "payload_bytes": 480,
+        "iterations": 1000000,
+        "samples": [
+          {
+            "cpu_iterations_per_second": 22641441,
+            "create_median_us": 276.3,
+            "create_p95_us": 440.8,
+            "read_median_us": 129.7,
+            "files": 60,
+            "payload_bytes": 480,
+            "iterations": 1000000
+          }
+        ],
+        "create_min_us": 276.3,
+        "create_max_us": 276.3,
+        "sample": "real-axios",
+        "repeat": 9,
+        "at": "2026-12-14T06:27:39Z"
+      },
+      {
+        "cpu_iterations_per_second": 21474942,
+        "create_median_us": 294.6,
+        "create_p95_us": 463.0,
+        "read_median_us": 117.5,
+        "files": 60,
+        "payload_bytes": 480,
+        "iterations": 1000000,
+        "samples": [
+          {
+            "cpu_iterations_per_second": 21474942,
+            "create_median_us": 294.6,
+            "create_p95_us": 463.0,
+            "read_median_us": 117.5,
+            "files": 60,
+            "payload_bytes": 480,
+            "iterations": 1000000
+          }
+        ],
+        "create_min_us": 294.6,
+        "create_max_us": 294.6,
+        "sample": "real-axios",
+        "repeat": 10,
+        "at": "2026-12-14T06:27:42Z"
+      },
+      {
+        "cpu_iterations_per_second": 16879062,
+        "create_median_us": 573.5,
+        "create_p95_us": 1150.4,
+        "read_median_us": 166.9,
+        "files": 60,
+        "payload_bytes": 480,
+        "iterations": 1000000,
+        "samples": [
+          {
+            "cpu_iterations_per_second": 16879062,
+            "create_median_us": 573.5,
+            "create_p95_us": 1150.4,
+            "read_median_us": 166.9,
+            "files": 60,
+            "payload_bytes": 480,
+            "iterations": 1000000
+          }
+        ],
+        "create_min_us": 573.5,
+        "create_max_us": 573.5,
+        "sample": "real-axios",
+        "repeat": 11,
+        "at": "2026-12-14T06:27:44Z"
+      },
+      {
+        "cpu_iterations_per_second": 24029681,
+        "create_median_us": 294.6,
+        "create_p95_us": 462.8,
+        "read_median_us": 145.6,
+        "files": 60,
+        "payload_bytes": 480,
+        "iterations": 1000000,
+        "samples": [
+          {
+            "cpu_iterations_per_second": 24029681,
+            "create_median_us": 294.6,
+            "create_p95_us": 462.8,
+            "read_median_us": 145.6,
+            "files": 60,
+            "payload_bytes": 480,
+            "iterations": 1000000
+          }
+        ],
+        "create_min_us": 294.6,
+        "create_max_us": 294.6,
+        "sample": "real-axios",
+        "repeat": 12,
+        "at": "2026-12-14T06:27:47Z"
+      },
+      {
+        "cpu_iterations_per_second": 20016854,
+        "create_median_us": 384.2,
+        "create_p95_us": 1230.8,
+        "read_median_us": 169.8,
+        "files": 60,
+        "payload_bytes": 480,
+        "iterations": 1000000,
+        "samples": [
+          {
+            "cpu_iterations_per_second": 20016854,
+            "create_median_us": 384.2,
+            "create_p95_us": 1230.8,
+            "read_median_us": 169.8,
+            "files": 60,
+            "payload_bytes": 480,
+            "iterations": 1000000
+          }
+        ],
+        "create_min_us": 384.2,
+        "create_max_us": 384.2,
+        "sample": "real-axios",
+        "repeat": 13,
+        "at": "2026-12-14T06:27:50Z"
+      },
+      {
+        "cpu_iterations_per_second": 23355591,
+        "create_median_us": 313.9,
+        "create_p95_us": 514.1,
+        "read_median_us": 142.1,
+        "files": 60,
+        "payload_bytes": 480,
+        "iterations": 1000000,
+        "samples": [
+          {
+            "cpu_iterations_per_second": 23355591,
+            "create_median_us": 313.9,
+            "create_p95_us": 514.1,
+            "read_median_us": 142.1,
+            "files": 60,
+            "payload_bytes": 480,
+            "iterations": 1000000
+          }
+        ],
+        "create_min_us": 313.9,
+        "create_max_us": 313.9,
+        "sample": "real-axios",
+        "repeat": 14,
+        "at": "2026-12-14T06:27:52Z"
+      },
+      {
+        "cpu_iterations_per_second": 15462618,
+        "create_median_us": 524.4,
+        "create_p95_us": 1045.0,
+        "read_median_us": 226.8,
+        "files": 60,
+        "payload_bytes": 480,
+        "iterations": 1000000,
+        "samples": [
+          {
+            "cpu_iterations_per_second": 15462618,
+            "create_median_us": 524.4,
+            "create_p95_us": 1045.0,
+            "read_median_us": 226.8,
+            "files": 60,
+            "payload_bytes": 480,
+            "iterations": 1000000
+          }
+        ],
+        "create_min_us": 524.4,
+        "create_max_us": 524.4,
+        "sample": "real-axios",
+        "repeat": 15,
+        "at": "2026-12-14T06:27:55Z"
+      },
+      {
+        "cpu_iterations_per_second": 22721386,
+        "create_median_us": 293.9,
+        "create_p95_us": 483.7,
+        "read_median_us": 122.4,
+        "files": 60,
+        "payload_bytes": 480,
+        "iterations": 1000000,
+        "samples": [
+          {
+            "cpu_iterations_per_second": 22721386,
+            "create_median_us": 293.9,
+            "create_p95_us": 483.7,
+            "read_median_us": 122.4,
+            "files": 60,
+            "payload_bytes": 480,
+            "iterations": 1000000
+          }
+        ],
+        "create_min_us": 293.9,
+        "create_max_us": 293.9,
+        "sample": "real-axios",
+        "repeat": 16,
+        "at": "2026-12-14T06:27:58Z"
+      },
+      {
+        "cpu_iterations_per_second": 16726688,
+        "create_median_us": 526.0,
+        "create_p95_us": 1123.6,
+        "read_median_us": 245.8,
+        "files": 60,
+        "payload_bytes": 480,
+        "iterations": 1000000,
+        "samples": [
+          {
+            "cpu_iterations_per_second": 16726688,
+            "create_median_us": 526.0,
+            "create_p95_us": 1123.6,
+            "read_median_us": 245.8,
+            "files": 60,
+            "payload_bytes": 480,
+            "iterations": 1000000
+          }
+        ],
+        "create_min_us": 526.0,
+        "create_max_us": 526.0,
+        "sample": "real-axios",
+        "repeat": 17,
+        "at": "2026-12-14T06:28:00Z"
+      },
+      {
+        "cpu_iterations_per_second": 17799485,
+        "create_median_us": 269.6,
+        "create_p95_us": 583.4,
+        "read_median_us": 112.3,
+        "files": 60,
+        "payload_bytes": 480,
+        "iterations": 1000000,
+        "samples": [
+          {
+            "cpu_iterations_per_second": 17799485,
+            "create_median_us": 269.6,
+            "create_p95_us": 583.4,
+            "read_median_us": 112.3,
+            "files": 60,
+            "payload_bytes": 480,
+            "iterations": 1000000
+          }
+        ],
+        "create_min_us": 269.6,
+        "create_max_us": 269.6,
+        "sample": "real-axios",
+        "repeat": 18,
+        "at": "2026-12-14T06:28:03Z"
+      },
+      {
+        "cpu_iterations_per_second": 12326337,
+        "create_median_us": 419.2,
+        "create_p95_us": 884.8,
+        "read_median_us": 162.8,
+        "files": 60,
+        "payload_bytes": 480,
+        "iterations": 1000000,
+        "samples": [
+          {
+            "cpu_iterations_per_second": 12326337,
+            "create_median_us": 419.2,
+            "create_p95_us": 884.8,
+            "read_median_us": 162.8,
+            "files": 60,
+            "payload_bytes": 480,
+            "iterations": 1000000
+          }
+        ],
+        "create_min_us": 419.2,
+        "create_max_us": 419.2,
+        "sample": "real-axios",
+        "repeat": 19,
+        "at": "2026-12-14T06:28:07Z"
+      },
+      {
+        "cpu_iterations_per_second": 23404788,
+        "create_median_us": 337.3,
+        "create_p95_us": 1022.7,
+        "read_median_us": 146.3,
+        "files": 60,
+        "payload_bytes": 480,
+        "iterations": 1000000,
+        "samples": [
+          {
+            "cpu_iterations_per_second": 23404788,
+            "create_median_us": 337.3,
+            "create_p95_us": 1022.7,
+            "read_median_us": 146.3,
+            "files": 60,
+            "payload_bytes": 480,
+            "iterations": 1000000
+          }
+        ],
+        "create_min_us": 337.3,
+        "create_max_us": 337.3,
+        "sample": "real-axios",
+        "repeat": 20,
+        "at": "2026-12-14T06:28:09Z"
+      },
+      {
+        "cpu_iterations_per_second": 22782417,
+        "create_median_us": 329.5,
+        "create_p95_us": 879.5,
+        "read_median_us": 138.1,
+        "files": 60,
+        "payload_bytes": 480,
+        "iterations": 1000000,
+        "samples": [
+          {
+            "cpu_iterations_per_second": 22782417,
+            "create_median_us": 329.5,
+            "create_p95_us": 879.5,
+            "read_median_us": 138.1,
+            "files": 60,
+            "payload_bytes": 480,
+            "iterations": 1000000
+          }
+        ],
+        "create_min_us": 329.5,
+        "create_max_us": 329.5,
+        "sample": "real-axios",
+        "repeat": 21,
+        "at": "2026-12-14T06:28:12Z"
+      },
+      {
+        "cpu_iterations_per_second": 22207713,
+        "create_median_us": 345.2,
+        "create_p95_us": 523.5,
+        "read_median_us": 163.3,
+        "files": 60,
+        "payload_bytes": 480,
+        "iterations": 1000000,
+        "samples": [
+          {
+            "cpu_iterations_per_second": 22207713,
+            "create_median_us": 345.2,
+            "create_p95_us": 523.5,
+            "read_median_us": 163.3,
+            "files": 60,
+            "payload_bytes": 480,
+            "iterations": 1000000
+          }
+        ],
+        "create_min_us": 345.2,
+        "create_max_us": 345.2,
+        "sample": "real-axios",
+        "repeat": 22,
+        "at": "2026-12-14T06:28:15Z"
+      },
+      {
+        "cpu_iterations_per_second": 19813554,
+        "create_median_us": 503.2,
+        "create_p95_us": 6243.1,
+        "read_median_us": 169.0,
+        "files": 60,
+        "payload_bytes": 480,
+        "iterations": 1000000,
+        "samples": [
+          {
+            "cpu_iterations_per_second": 19813554,
+            "create_median_us": 503.2,
+            "create_p95_us": 6243.1,
+            "read_median_us": 169.0,
+            "files": 60,
+            "payload_bytes": 480,
+            "iterations": 1000000
+          }
+        ],
+        "create_min_us": 503.2,
+        "create_max_us": 503.2,
+        "sample": "real-axios",
+        "repeat": 23,
+        "at": "2026-12-14T06:28:17Z"
+      },
+      {
+        "cpu_iterations_per_second": 14563884,
+        "create_median_us": 730.4,
+        "create_p95_us": 1215.4,
+        "read_median_us": 188.0,
+        "files": 60,
+        "payload_bytes": 480,
+        "iterations": 1000000,
+        "samples": [
+          {
+            "cpu_iterations_per_second": 14563884,
+            "create_median_us": 730.4,
+            "create_p95_us": 1215.4,
+            "read_median_us": 188.0,
+            "files": 60,
+            "payload_bytes": 480,
+            "iterations": 1000000
+          }
+        ],
+        "create_min_us": 730.4,
+        "create_max_us": 730.4,
+        "sample": "real-axios",
+        "repeat": 24,
+        "at": "2026-12-14T06:28:20Z"
+      },
+      {
+        "cpu_iterations_per_second": 11485883,
+        "create_median_us": 486.3,
+        "create_p95_us": 1148.1,
+        "read_median_us": 194.9,
+        "files": 60,
+        "payload_bytes": 480,
+        "iterations": 1000000,
+        "samples": [
+          {
+            "cpu_iterations_per_second": 11485883,
+            "create_median_us": 486.3,
+            "create_p95_us": 1148.1,
+            "read_median_us": 194.9,
+            "files": 60,
+            "payload_bytes": 480,
+            "iterations": 1000000
+          }
+        ],
+        "create_min_us": 486.3,
+        "create_max_us": 486.3,
+        "sample": "real-axios",
+        "repeat": 25,
+        "at": "2026-12-14T06:28:23Z"
+      },
+      {
+        "cpu_iterations_per_second": 22839602,
+        "create_median_us": 293.8,
+        "create_p95_us": 547.2,
+        "read_median_us": 139.1,
+        "files": 60,
+        "payload_bytes": 480,
+        "iterations": 1000000,
+        "samples": [
+          {
+            "cpu_iterations_per_second": 22839602,
+            "create_median_us": 293.8,
+            "create_p95_us": 547.2,
+            "read_median_us": 139.1,
+            "files": 60,
+            "payload_bytes": 480,
+            "iterations": 1000000
+          }
+        ],
+        "create_min_us": 293.8,
+        "create_max_us": 293.8,
+        "sample": "real-axios",
+        "repeat": 26,
+        "at": "2026-12-14T06:28:25Z"
+      },
+      {
+        "cpu_iterations_per_second": 19715661,
+        "create_median_us": 546.0,
+        "create_p95_us": 2170.7,
+        "read_median_us": 310.2,
+        "files": 60,
+        "payload_bytes": 480,
+        "iterations": 1000000,
+        "samples": [
+          {
+            "cpu_iterations_per_second": 19715661,
+            "create_median_us": 546.0,
+            "create_p95_us": 2170.7,
+            "read_median_us": 310.2,
+            "files": 60,
+            "payload_bytes": 480,
+            "iterations": 1000000
+          }
+        ],
+        "create_min_us": 546.0,
+        "create_max_us": 546.0,
+        "sample": "real-axios",
+        "repeat": 27,
+        "at": "2026-12-14T06:28:28Z"
+      },
+      {
+        "cpu_iterations_per_second": 22273600,
+        "create_median_us": 336.1,
+        "create_p95_us": 616.9,
+        "read_median_us": 157.9,
+        "files": 60,
+        "payload_bytes": 480,
+        "iterations": 1000000,
+        "samples": [
+          {
+            "cpu_iterations_per_second": 22273600,
+            "create_median_us": 336.1,
+            "create_p95_us": 616.9,
+            "read_median_us": 157.9,
+            "files": 60,
+            "payload_bytes": 480,
+            "iterations": 1000000
+          }
+        ],
+        "create_min_us": 336.1,
+        "create_max_us": 336.1,
+        "sample": "real-axios",
+        "repeat": 28,
+        "at": "2026-12-14T06:28:30Z"
+      },
+      {
+        "cpu_iterations_per_second": 22349765,
+        "create_median_us": 288.6,
+        "create_p95_us": 494.3,
+        "read_median_us": 131.0,
+        "files": 60,
+        "payload_bytes": 480,
+        "iterations": 1000000,
+        "samples": [
+          {
+            "cpu_iterations_per_second": 22349765,
+            "create_median_us": 288.6,
+            "create_p95_us": 494.3,
+            "read_median_us": 131.0,
+            "files": 60,
+            "payload_bytes": 480,
+            "iterations": 1000000
+          }
+        ],
+        "create_min_us": 288.6,
+        "create_max_us": 288.6,
+        "sample": "real-axios",
+        "repeat": 29,
+        "at": "2026-12-14T06:28:33Z"
+      },
+      {
+        "cpu_iterations_per_second": 23975698,
+        "create_median_us": 311.2,
+        "create_p95_us": 559.5,
+        "read_median_us": 141.9,
+        "files": 60,
+        "payload_bytes": 480,
+        "iterations": 1000000,
+        "samples": [
+          {
+            "cpu_iterations_per_second": 23975698,
+            "create_median_us": 311.2,
+            "create_p95_us": 559.5,
+            "read_median_us": 141.9,
+            "files": 60,
+            "payload_bytes": 480,
+            "iterations": 1000000
+          }
+        ],
+        "create_min_us": 311.2,
+        "create_max_us": 311.2,
+        "sample": "real-axios",
+        "repeat": 30,
+        "at": "2026-12-14T06:28:36Z"
+      }
+    ],
+    "expected": [
+      "real-axios"
+    ],
+    "source_sha256": "51b61ced1a93ca7e47b18b6361144a3004e69de179ef47d44bb78a0ecf665b41",
+    "manifest_sha256": "f553843badb7125c3124002ae779c3bbb998c5d3c23020c219b7ca5377f1d50a",
+    "protocol": "paired-v3",
+    "unchanged": true
+  },
+  "samples": [
+    {
+      "sample": "real-axios",
+      "kind": "real",
+      "input": {
+        "kind": "real",
+        "bytes": 1625098,
+        "sha256": "cf36031a287963f632e56605703a798124964751c3646602fed49c7c7c8dbb5c",
+        "fixture_sha256": "a9b9b36c63651f38e2f0b66a5e2a337570bbf3800dcaaaabcfd6be2cdd6e4efb"
+      },
+      "states": {
+        "cold": {
+          "sample": "real-axios",
+          "state": "cold",
+          "repeats": 30,
+          "live": false,
+          "warmup": null,
+          "runs": [
+            {
+              "seconds": 1.0431,
+              "cpu_seconds": 1.4219,
+              "pid": 44380,
+              "process_id": "c00fea4fb3f34989b407b4cc72a54347",
+              "requests": {
+                "querybatch": 17,
+                "detail": 236
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37371904,
+              "peak_rss": 47599616,
+              "repeat": 1,
+              "order": 0
+            },
+            {
+              "seconds": 1.068,
+              "cpu_seconds": 1.3594,
+              "pid": 35720,
+              "process_id": "d04f9f4525284a7aaf5961138c2780c9",
+              "requests": {
+                "querybatch": 17,
+                "detail": 236
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37429248,
+              "peak_rss": 48066560,
+              "repeat": 2,
+              "order": 1
+            },
+            {
+              "seconds": 1.0921,
+              "cpu_seconds": 1.2812,
+              "pid": 8124,
+              "process_id": "b97263c941064b18bc91f59164e50dd9",
+              "requests": {
+                "querybatch": 17,
+                "detail": 236
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37289984,
+              "peak_rss": 47955968,
+              "repeat": 3,
+              "order": 0
+            },
+            {
+              "seconds": 1.0719,
+              "cpu_seconds": 1.3906,
+              "pid": 47760,
+              "process_id": "3acbc70dfa4f415d93c1742a53b45af6",
+              "requests": {
+                "querybatch": 17,
+                "detail": 236
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37425152,
+              "peak_rss": 48148480,
+              "repeat": 4,
+              "order": 1
+            },
+            {
+              "seconds": 1.2801,
+              "cpu_seconds": 2.4844,
+              "pid": 4776,
+              "process_id": "f167ca6e6e584058bae7886209756188",
+              "requests": {
+                "querybatch": 17,
+                "detail": 236
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37351424,
+              "peak_rss": 48189440,
+              "repeat": 5,
+              "order": 0
+            },
+            {
+              "seconds": 1.2546,
+              "cpu_seconds": 2.0156,
+              "pid": 10564,
+              "process_id": "3223dad4b38b4db99c4f22f3ad224d1c",
+              "requests": {
+                "querybatch": 17,
+                "detail": 236
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37343232,
+              "peak_rss": 47669248,
+              "repeat": 6,
+              "order": 1
+            },
+            {
+              "seconds": 1.0655,
+              "cpu_seconds": 1.4219,
+              "pid": 49908,
+              "process_id": "024c163788a64f20add69816f42a0c88",
+              "requests": {
+                "querybatch": 17,
+                "detail": 236
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37400576,
+              "peak_rss": 47935488,
+              "repeat": 7,
+              "order": 0
+            },
+            {
+              "seconds": 1.0828,
+              "cpu_seconds": 1.4062,
+              "pid": 47052,
+              "process_id": "6e7b26704d984607a595d95482e16f50",
+              "requests": {
+                "querybatch": 17,
+                "detail": 236
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37191680,
+              "peak_rss": 48361472,
+              "repeat": 8,
+              "order": 1
+            },
+            {
+              "seconds": 1.2547,
+              "cpu_seconds": 2.1719,
+              "pid": 42880,
+              "process_id": "cc26258731cf42138d0306eae03715c5",
+              "requests": {
+                "querybatch": 17,
+                "detail": 236
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37326848,
+              "peak_rss": 48328704,
+              "repeat": 9,
+              "order": 0
+            },
+            {
+              "seconds": 1.3189,
+              "cpu_seconds": 2.0781,
+              "pid": 44372,
+              "process_id": "968e8495557b4af8becd5ffae6c3dddc",
+              "requests": {
+                "querybatch": 17,
+                "detail": 236
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37367808,
+              "peak_rss": 48185344,
+              "repeat": 10,
+              "order": 1
+            },
+            {
+              "seconds": 1.1543,
+              "cpu_seconds": 1.4062,
+              "pid": 50852,
+              "process_id": "0d70be4462ae4c0f86ff59c11c262feb",
+              "requests": {
+                "querybatch": 17,
+                "detail": 236
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37273600,
+              "peak_rss": 47722496,
+              "repeat": 11,
+              "order": 0
+            },
+            {
+              "seconds": 1.2596,
+              "cpu_seconds": 1.7188,
+              "pid": 49324,
+              "process_id": "d29406e162194c6ea5661a10f1bceb21",
+              "requests": {
+                "querybatch": 17,
+                "detail": 236
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37203968,
+              "peak_rss": 48070656,
+              "repeat": 12,
+              "order": 1
+            },
+            {
+              "seconds": 1.2312,
+              "cpu_seconds": 1.625,
+              "pid": 35812,
+              "process_id": "828a278ed3c143b88ccf146a2b293554",
+              "requests": {
+                "querybatch": 17,
+                "detail": 236
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37249024,
+              "peak_rss": 47898624,
+              "repeat": 13,
+              "order": 0
+            },
+            {
+              "seconds": 1.2684,
+              "cpu_seconds": 2.2188,
+              "pid": 23292,
+              "process_id": "472d17599996461cbd990fb45fb6ffe0",
+              "requests": {
+                "querybatch": 17,
+                "detail": 236
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37203968,
+              "peak_rss": 48058368,
+              "repeat": 14,
+              "order": 1
+            },
+            {
+              "seconds": 1.2004,
+              "cpu_seconds": 1.4062,
+              "pid": 30552,
+              "process_id": "2345e01279594582a231122b0d5378c6",
+              "requests": {
+                "querybatch": 17,
+                "detail": 236
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37416960,
+              "peak_rss": 47173632,
+              "repeat": 15,
+              "order": 0
+            },
+            {
+              "seconds": 1.3273,
+              "cpu_seconds": 1.9688,
+              "pid": 24292,
+              "process_id": "06dc748286a34f418035d3f2e725118a",
+              "requests": {
+                "querybatch": 17,
+                "detail": 236
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37359616,
+              "peak_rss": 48226304,
+              "repeat": 16,
+              "order": 1
+            },
+            {
+              "seconds": 1.1471,
+              "cpu_seconds": 1.6719,
+              "pid": 34896,
+              "process_id": "59e91256e5f84eee80a4a93f63f70c05",
+              "requests": {
+                "querybatch": 17,
+                "detail": 236
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37335040,
+              "peak_rss": 47943680,
+              "repeat": 17,
+              "order": 0
+            },
+            {
+              "seconds": 1.3063,
+              "cpu_seconds": 1.8594,
+              "pid": 14860,
+              "process_id": "35bf7d06d7614fee9127b7fa568aa806",
+              "requests": {
+                "querybatch": 17,
+                "detail": 236
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37351424,
+              "peak_rss": 48058368,
+              "repeat": 18,
+              "order": 1
+            },
+            {
+              "seconds": 1.6218,
+              "cpu_seconds": 1.5625,
+              "pid": 4640,
+              "process_id": "b9cc7a456dff4fe9beb3f57ba40557df",
+              "requests": {
+                "querybatch": 17,
+                "detail": 236
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37404672,
+              "peak_rss": 48295936,
+              "repeat": 19,
+              "order": 0
+            },
+            {
+              "seconds": 1.1911,
+              "cpu_seconds": 1.4531,
+              "pid": 23944,
+              "process_id": "3059434b6afd4549a03aa241dcd58eb8",
+              "requests": {
+                "querybatch": 17,
+                "detail": 236
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37355520,
+              "peak_rss": 48295936,
+              "repeat": 20,
+              "order": 1
+            },
+            {
+              "seconds": 1.2608,
+              "cpu_seconds": 1.9844,
+              "pid": 36368,
+              "process_id": "5f3734735bfc41388fb3644c57b10f02",
+              "requests": {
+                "querybatch": 17,
+                "detail": 236
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37347328,
+              "peak_rss": 47558656,
+              "repeat": 21,
+              "order": 0
+            },
+            {
+              "seconds": 1.196,
+              "cpu_seconds": 1.6875,
+              "pid": 46392,
+              "process_id": "02351fdc83ad4e52ab06722d7d749b7f",
+              "requests": {
+                "querybatch": 17,
+                "detail": 236
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37367808,
+              "peak_rss": 47452160,
+              "repeat": 22,
+              "order": 1
+            },
+            {
+              "seconds": 1.1757,
+              "cpu_seconds": 1.8438,
+              "pid": 50300,
+              "process_id": "2b94c0d38bf34cf7b04ba98a02fe282d",
+              "requests": {
+                "querybatch": 17,
+                "detail": 236
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37134336,
+              "peak_rss": 48107520,
+              "repeat": 23,
+              "order": 0
+            },
+            {
+              "seconds": 1.2349,
+              "cpu_seconds": 1.6562,
+              "pid": 27344,
+              "process_id": "d94f2ce275b74be1b320c55335ef15c4",
+              "requests": {
+                "querybatch": 17,
+                "detail": 236
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37376000,
+              "peak_rss": 48115712,
+              "repeat": 24,
+              "order": 1
+            },
+            {
+              "seconds": 1.1842,
+              "cpu_seconds": 1.4688,
+              "pid": 50596,
+              "process_id": "b24973c4d8a84fc9883f1a13c0ec2e9a",
+              "requests": {
+                "querybatch": 17,
+                "detail": 236
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37289984,
+              "peak_rss": 48033792,
+              "repeat": 25,
+              "order": 0
+            },
+            {
+              "seconds": 1.2949,
+              "cpu_seconds": 1.8594,
+              "pid": 3640,
+              "process_id": "3bbbf39f48f7448391150179549efa94",
+              "requests": {
+                "querybatch": 17,
+                "detail": 236
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37453824,
+              "peak_rss": 46936064,
+              "repeat": 26,
+              "order": 1
+            },
+            {
+              "seconds": 1.1866,
+              "cpu_seconds": 1.2969,
+              "pid": 31572,
+              "process_id": "be4da4f042b34127b4949c1641c04c25",
+              "requests": {
+                "querybatch": 17,
+                "detail": 236
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37261312,
+              "peak_rss": 46784512,
+              "repeat": 27,
+              "order": 0
+            },
+            {
+              "seconds": 1.1607,
+              "cpu_seconds": 1.4219,
+              "pid": 18724,
+              "process_id": "27b215358baf4ae5b2ad664333576815",
+              "requests": {
+                "querybatch": 17,
+                "detail": 236
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37322752,
+              "peak_rss": 47808512,
+              "repeat": 28,
+              "order": 1
+            },
+            {
+              "seconds": 1.3128,
+              "cpu_seconds": 1.8594,
+              "pid": 22532,
+              "process_id": "0da6b84aabbc49a3a274dc82156d32b7",
+              "requests": {
+                "querybatch": 17,
+                "detail": 236
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37445632,
+              "peak_rss": 48037888,
+              "repeat": 29,
+              "order": 0
+            },
+            {
+              "seconds": 1.38,
+              "cpu_seconds": 2.1562,
+              "pid": 12708,
+              "process_id": "ccc4682b131f4b258cf19c6230a7511c",
+              "requests": {
+                "querybatch": 17,
+                "detail": 236
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37253120,
+              "peak_rss": 47034368,
+              "repeat": 30,
+              "order": 1
+            }
+          ],
+          "fixture_meta": {
+            "sample": "real-axios",
+            "kind": "real",
+            "recorded_at": "2026-12-13T09:06:53Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "kind": "real",
+              "bytes": 1625098
+            },
+            "components": 1622,
+            "advisories": 326,
+            "affected": 326,
+            "coverage": "partial",
+            "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+            "counts": {
+              "components": 1622,
+              "occurrences": 2056,
+              "advisories": 326,
+              "affected": 326,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 17,
+              "detail": 236
+            },
+            "live_requests": 253,
+            "frozen_requests": 253,
+            "failures": [],
+            "record_seconds": 71.996
+          }
+        },
+        "warm": {
+          "sample": "real-axios",
+          "state": "warm",
+          "repeats": 30,
+          "live": false,
+          "warmup": {
+            "seconds": 1.0199,
+            "cpu_seconds": 1.5312,
+            "pid": 50376,
+            "process_id": "28ef1b11c0a94f35b937455ea235b484",
+            "requests": {
+              "querybatch": 17,
+              "detail": 236
+            },
+            "misses": [],
+            "components": 1622,
+            "affected": 326,
+            "coverage": "partial",
+            "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+            "counts": {
+              "components": 1622,
+              "occurrences": 2056,
+              "advisories": 326,
+              "affected": 326,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "rss_before": 37007360,
+            "peak_rss": 47616000
+          },
+          "runs": [
+            {
+              "seconds": 0.5648,
+              "cpu_seconds": 0.5781,
+              "pid": 50800,
+              "process_id": "b559f12498264c6e85c699e4499c296a",
+              "requests": {
+                "querybatch": 17
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37277696,
+              "peak_rss": 47136768,
+              "repeat": 1,
+              "order": 1
+            },
+            {
+              "seconds": 0.464,
+              "cpu_seconds": 0.4688,
+              "pid": 23196,
+              "process_id": "6c2929a323b941ab892511af5aa74046",
+              "requests": {
+                "querybatch": 17
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37052416,
+              "peak_rss": 47886336,
+              "repeat": 2,
+              "order": 0
+            },
+            {
+              "seconds": 0.5159,
+              "cpu_seconds": 0.5625,
+              "pid": 51076,
+              "process_id": "045d5c886d114236831e467a777bbcac",
+              "requests": {
+                "querybatch": 17
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37335040,
+              "peak_rss": 47923200,
+              "repeat": 3,
+              "order": 1
+            },
+            {
+              "seconds": 0.5221,
+              "cpu_seconds": 0.625,
+              "pid": 45168,
+              "process_id": "dae242752274459a9dbd369e9e0fd3ce",
+              "requests": {
+                "querybatch": 17
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37265408,
+              "peak_rss": 46862336,
+              "repeat": 4,
+              "order": 0
+            },
+            {
+              "seconds": 0.4597,
+              "cpu_seconds": 0.4688,
+              "pid": 24212,
+              "process_id": "3dd6a06f81df4d4791440651c66d7726",
+              "requests": {
+                "querybatch": 17
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37199872,
+              "peak_rss": 47325184,
+              "repeat": 5,
+              "order": 1
+            },
+            {
+              "seconds": 0.4839,
+              "cpu_seconds": 0.5938,
+              "pid": 49168,
+              "process_id": "7a58d32af1364c6582ed517e9dde688d",
+              "requests": {
+                "querybatch": 17
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37371904,
+              "peak_rss": 47890432,
+              "repeat": 6,
+              "order": 0
+            },
+            {
+              "seconds": 0.9316,
+              "cpu_seconds": 1.0469,
+              "pid": 38688,
+              "process_id": "675437f4fbdf43a4ba3f52b0e0e7a51c",
+              "requests": {
+                "querybatch": 17
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37179392,
+              "peak_rss": 47722496,
+              "repeat": 7,
+              "order": 1
+            },
+            {
+              "seconds": 0.5708,
+              "cpu_seconds": 0.6719,
+              "pid": 43080,
+              "process_id": "9b367e91bd6944b88b306951d1bbc720",
+              "requests": {
+                "querybatch": 17
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37208064,
+              "peak_rss": 48422912,
+              "repeat": 8,
+              "order": 0
+            },
+            {
+              "seconds": 0.4531,
+              "cpu_seconds": 0.6094,
+              "pid": 37532,
+              "process_id": "458e2fcdedf74497b81a37587f1184ed",
+              "requests": {
+                "querybatch": 17
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37302272,
+              "peak_rss": 47673344,
+              "repeat": 9,
+              "order": 1
+            },
+            {
+              "seconds": 0.5587,
+              "cpu_seconds": 0.6719,
+              "pid": 39424,
+              "process_id": "0fc58e67fdd6449196a8e5854bef44d4",
+              "requests": {
+                "querybatch": 17
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37224448,
+              "peak_rss": 46604288,
+              "repeat": 10,
+              "order": 0
+            },
+            {
+              "seconds": 0.574,
+              "cpu_seconds": 0.7188,
+              "pid": 11528,
+              "process_id": "2de65143251546478e107fc3a774a1ad",
+              "requests": {
+                "querybatch": 17
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37261312,
+              "peak_rss": 47505408,
+              "repeat": 11,
+              "order": 1
+            },
+            {
+              "seconds": 0.4734,
+              "cpu_seconds": 0.5938,
+              "pid": 8848,
+              "process_id": "9bae9a2558134fed88d3215b5eebce40",
+              "requests": {
+                "querybatch": 17
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37253120,
+              "peak_rss": 46907392,
+              "repeat": 12,
+              "order": 0
+            },
+            {
+              "seconds": 0.6005,
+              "cpu_seconds": 0.6406,
+              "pid": 45832,
+              "process_id": "f478835dcc0641c8a7d2e447db1d3381",
+              "requests": {
+                "querybatch": 17
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37298176,
+              "peak_rss": 48226304,
+              "repeat": 13,
+              "order": 1
+            },
+            {
+              "seconds": 0.5171,
+              "cpu_seconds": 0.6406,
+              "pid": 23796,
+              "process_id": "2e0debedbb2144be8a524411d7cbaeed",
+              "requests": {
+                "querybatch": 17
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37347328,
+              "peak_rss": 48291840,
+              "repeat": 14,
+              "order": 0
+            },
+            {
+              "seconds": 0.6342,
+              "cpu_seconds": 0.5312,
+              "pid": 42756,
+              "process_id": "54ea1526fbaa470f9a0ab43d4f82e4fd",
+              "requests": {
+                "querybatch": 17
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37224448,
+              "peak_rss": 48242688,
+              "repeat": 15,
+              "order": 1
+            },
+            {
+              "seconds": 0.4712,
+              "cpu_seconds": 0.5156,
+              "pid": 44668,
+              "process_id": "0b34c9f7f7cf44c493cf4588d45f1795",
+              "requests": {
+                "querybatch": 17
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37359616,
+              "peak_rss": 47710208,
+              "repeat": 16,
+              "order": 0
+            },
+            {
+              "seconds": 0.5679,
+              "cpu_seconds": 0.5156,
+              "pid": 24464,
+              "process_id": "5d7c9aaff14e4a59a10a6afd4991e88d",
+              "requests": {
+                "querybatch": 17
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37343232,
+              "peak_rss": 47300608,
+              "repeat": 17,
+              "order": 1
+            },
+            {
+              "seconds": 0.5087,
+              "cpu_seconds": 0.5312,
+              "pid": 41060,
+              "process_id": "ee0c2413832d4e89851cfa312b99cf97",
+              "requests": {
+                "querybatch": 17
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37249024,
+              "peak_rss": 48123904,
+              "repeat": 18,
+              "order": 0
+            },
+            {
+              "seconds": 0.9668,
+              "cpu_seconds": 0.9219,
+              "pid": 35232,
+              "process_id": "13669f899ad24646851559146af70b5a",
+              "requests": {
+                "querybatch": 17
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37351424,
+              "peak_rss": 48291840,
+              "repeat": 19,
+              "order": 1
+            },
+            {
+              "seconds": 0.4991,
+              "cpu_seconds": 0.4531,
+              "pid": 4776,
+              "process_id": "68aa27aaceb848f588d9706dc4794286",
+              "requests": {
+                "querybatch": 17
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37285888,
+              "peak_rss": 48402432,
+              "repeat": 20,
+              "order": 0
+            },
+            {
+              "seconds": 0.4725,
+              "cpu_seconds": 0.5469,
+              "pid": 33480,
+              "process_id": "5e5e830a2aa14a8997c33ba18da002c2",
+              "requests": {
+                "querybatch": 17
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37269504,
+              "peak_rss": 48070656,
+              "repeat": 21,
+              "order": 1
+            },
+            {
+              "seconds": 0.5071,
+              "cpu_seconds": 0.5625,
+              "pid": 13252,
+              "process_id": "cc21f1c188944146bfd81468b7121b0a",
+              "requests": {
+                "querybatch": 17
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37154816,
+              "peak_rss": 47554560,
+              "repeat": 22,
+              "order": 0
+            },
+            {
+              "seconds": 0.5479,
+              "cpu_seconds": 0.625,
+              "pid": 45792,
+              "process_id": "5a33dddfbc68481dab25d30c0abee6fb",
+              "requests": {
+                "querybatch": 17
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37433344,
+              "peak_rss": 47833088,
+              "repeat": 23,
+              "order": 1
+            },
+            {
+              "seconds": 0.4744,
+              "cpu_seconds": 0.5156,
+              "pid": 6804,
+              "process_id": "f3ab30f2936440929c797720b7f12bb8",
+              "requests": {
+                "querybatch": 17
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37277696,
+              "peak_rss": 47022080,
+              "repeat": 24,
+              "order": 0
+            },
+            {
+              "seconds": 0.6597,
+              "cpu_seconds": 0.75,
+              "pid": 42644,
+              "process_id": "b30d18af462c4bfdbecf99d4df7dd0dc",
+              "requests": {
+                "querybatch": 17
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37277696,
+              "peak_rss": 47325184,
+              "repeat": 25,
+              "order": 1
+            },
+            {
+              "seconds": 0.5525,
+              "cpu_seconds": 0.5469,
+              "pid": 48212,
+              "process_id": "ce44ec478af5459d80d2666e2ffb7270",
+              "requests": {
+                "querybatch": 17
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37146624,
+              "peak_rss": 46587904,
+              "repeat": 26,
+              "order": 0
+            },
+            {
+              "seconds": 0.5103,
+              "cpu_seconds": 0.6562,
+              "pid": 50536,
+              "process_id": "2ec0a590ca9f4fe5b94ef34435236e40",
+              "requests": {
+                "querybatch": 17
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37240832,
+              "peak_rss": 47616000,
+              "repeat": 27,
+              "order": 1
+            },
+            {
+              "seconds": 0.491,
+              "cpu_seconds": 0.6719,
+              "pid": 42472,
+              "process_id": "c3dd060eb5464a699890c7a0416cd162",
+              "requests": {
+                "querybatch": 17
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37384192,
+              "peak_rss": 48001024,
+              "repeat": 28,
+              "order": 0
+            },
+            {
+              "seconds": 0.4653,
+              "cpu_seconds": 0.5,
+              "pid": 17760,
+              "process_id": "ce286f5e21eb4c75ba6dad569ab49989",
+              "requests": {
+                "querybatch": 17
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37257216,
+              "peak_rss": 48295936,
+              "repeat": 29,
+              "order": 1
+            },
+            {
+              "seconds": 0.492,
+              "cpu_seconds": 0.4688,
+              "pid": 9560,
+              "process_id": "a400c046da174aafa0396b48ea4ecd14",
+              "requests": {
+                "querybatch": 17
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37494784,
+              "peak_rss": 47497216,
+              "repeat": 30,
+              "order": 0
+            }
+          ],
+          "fixture_meta": {
+            "sample": "real-axios",
+            "kind": "real",
+            "recorded_at": "2026-12-13T09:06:53Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "kind": "real",
+              "bytes": 1625098
+            },
+            "components": 1622,
+            "advisories": 326,
+            "affected": 326,
+            "coverage": "partial",
+            "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+            "counts": {
+              "components": 1622,
+              "occurrences": 2056,
+              "advisories": 326,
+              "affected": 326,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 17,
+              "detail": 236
+            },
+            "live_requests": 253,
+            "frozen_requests": 253,
+            "failures": [],
+            "record_seconds": 71.996
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,5471 @@
+{
+  "format": 1,
+  "generated_at": "2026-12-13T13:33:16Z",
+  "repeats": 3,
+  "states": [
+    "cold",
+    "warm"
+  ],
+  "live": false,
+  "manifest_sha256": "f553843badb7125c3124002ae779c3bbb998c5d3c23020c219b7ca5377f1d50a",
+  "scan_config": {
+    "scope": "version",
+    "batch_size": 100,
+    "workers": 8,
+    "public": true,
+    "note": [
+      "public=true is required: the default policy blocks every package it was not",
+      "told is public, which would measure the blocked path instead of the scan.",
+      "scope=version lets OSV pre-match, matching what the CLI does by default."
+    ]
+  },
+  "environment": {
+    "python": "3.13.0",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "cpu_count": 22,
+    "tool_version": "sbom-scanner/0.1.0"
+  },
+  "samples": [
+    {
+      "sample": "real-axios",
+      "kind": "real",
+      "input": {
+        "kind": "real",
+        "bytes": 1625098
+      },
+      "states": {
+        "cold": {
+          "sample": "real-axios",
+          "state": "cold",
+          "repeats": 3,
+          "live": false,
+          "warmup": null,
+          "runs": [
+            {
+              "seconds": 8.7182,
+              "requests": {
+                "querybatch": 17,
+                "detail": 236
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 36990976,
+              "peak_rss": 47833088
+            },
+            {
+              "seconds": 8.3004,
+              "requests": {
+                "querybatch": 17,
+                "detail": 236
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 44630016,
+              "peak_rss": 48943104
+            },
+            {
+              "seconds": 8.5976,
+              "requests": {
+                "querybatch": 17,
+                "detail": 236
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 46043136,
+              "peak_rss": 49750016
+            }
+          ],
+          "fixture_meta": {
+            "sample": "real-axios",
+            "kind": "real",
+            "recorded_at": "2026-12-13T09:06:53Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "kind": "real",
+              "bytes": 1625098
+            },
+            "components": 1622,
+            "advisories": 326,
+            "affected": 326,
+            "coverage": "partial",
+            "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+            "counts": {
+              "components": 1622,
+              "occurrences": 2056,
+              "advisories": 326,
+              "affected": 326,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 17,
+              "detail": 236
+            },
+            "live_requests": 253,
+            "frozen_requests": 253,
+            "failures": [],
+            "record_seconds": 71.996
+          }
+        },
+        "warm": {
+          "sample": "real-axios",
+          "state": "warm",
+          "repeats": 3,
+          "live": false,
+          "warmup": {
+            "seconds": 8.3226,
+            "requests": {
+              "querybatch": 17,
+              "detail": 236
+            },
+            "misses": [],
+            "components": 1622,
+            "affected": 326,
+            "coverage": "partial",
+            "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+            "rss_before": 38412288,
+            "peak_rss": 48992256
+          },
+          "runs": [
+            {
+              "seconds": 7.5125,
+              "requests": {
+                "querybatch": 17
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37195776,
+              "peak_rss": 47644672
+            },
+            {
+              "seconds": 8.6954,
+              "requests": {
+                "querybatch": 17
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 44834816,
+              "peak_rss": 48168960
+            },
+            {
+              "seconds": 7.5296,
+              "requests": {
+                "querybatch": 17
+              },
+              "misses": [],
+              "components": 1622,
+              "affected": 326,
+              "coverage": "partial",
+              "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+              "counts": {
+                "components": 1622,
+                "occurrences": 2056,
+                "advisories": 326,
+                "affected": 326,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 45621248,
+              "peak_rss": 49876992
+            }
+          ],
+          "fixture_meta": {
+            "sample": "real-axios",
+            "kind": "real",
+            "recorded_at": "2026-12-13T09:06:53Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "kind": "real",
+              "bytes": 1625098
+            },
+            "components": 1622,
+            "advisories": 326,
+            "affected": 326,
+            "coverage": "partial",
+            "verdict_digest": "4b2e24326c7bbb76e77b4e511b9a0b50fd96cf0407335c85150b0c694648c8a8",
+            "counts": {
+              "components": 1622,
+              "occurrences": 2056,
+              "advisories": 326,
+              "affected": 326,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 17,
+              "detail": 236
+            },
+            "live_requests": 253,
+            "frozen_requests": 253,
+            "failures": [],
+            "record_seconds": 71.996
+          }
+        }
+      }
+    },
+    {
+      "sample": "real-tailwindcss",
+      "kind": "real",
+      "input": {
+        "kind": "real",
+        "bytes": 1556871
+      },
+      "states": {
+        "cold": {
+          "sample": "real-tailwindcss",
+          "state": "cold",
+          "repeats": 3,
+          "live": false,
+          "warmup": null,
+          "runs": [
+            {
+              "seconds": 5.6535,
+              "requests": {
+                "querybatch": 12,
+                "detail": 118
+              },
+              "misses": [],
+              "components": 1121,
+              "affected": 152,
+              "coverage": "partial",
+              "verdict_digest": "5d478296b0d052dfde5525bea9b1ff1a3fa47fff1e9fed11c6c234fac3241af5",
+              "counts": {
+                "components": 1121,
+                "occurrences": 1286,
+                "advisories": 152,
+                "affected": 152,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 36601856,
+              "peak_rss": 44965888
+            },
+            {
+              "seconds": 7.0828,
+              "requests": {
+                "querybatch": 12,
+                "detail": 118
+              },
+              "misses": [],
+              "components": 1121,
+              "affected": 152,
+              "coverage": "partial",
+              "verdict_digest": "5d478296b0d052dfde5525bea9b1ff1a3fa47fff1e9fed11c6c234fac3241af5",
+              "counts": {
+                "components": 1121,
+                "occurrences": 1286,
+                "advisories": 152,
+                "affected": 152,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 43130880,
+              "peak_rss": 45527040
+            },
+            {
+              "seconds": 5.6378,
+              "requests": {
+                "querybatch": 12,
+                "detail": 118
+              },
+              "misses": [],
+              "components": 1121,
+              "affected": 152,
+              "coverage": "partial",
+              "verdict_digest": "5d478296b0d052dfde5525bea9b1ff1a3fa47fff1e9fed11c6c234fac3241af5",
+              "counts": {
+                "components": 1121,
+                "occurrences": 1286,
+                "advisories": 152,
+                "affected": 152,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 43626496,
+              "peak_rss": 47235072
+            }
+          ],
+          "fixture_meta": {
+            "sample": "real-tailwindcss",
+            "kind": "real",
+            "recorded_at": "2026-12-13T09:07:35Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "kind": "real",
+              "bytes": 1556871
+            },
+            "components": 1121,
+            "advisories": 152,
+            "affected": 152,
+            "coverage": "partial",
+            "verdict_digest": "5d478296b0d052dfde5525bea9b1ff1a3fa47fff1e9fed11c6c234fac3241af5",
+            "counts": {
+              "components": 1121,
+              "occurrences": 1286,
+              "advisories": 152,
+              "affected": 152,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 12,
+              "detail": 118
+            },
+            "live_requests": 130,
+            "frozen_requests": 130,
+            "failures": [],
+            "record_seconds": 41.797
+          }
+        },
+        "warm": {
+          "sample": "real-tailwindcss",
+          "state": "warm",
+          "repeats": 3,
+          "live": false,
+          "warmup": {
+            "seconds": 5.5753,
+            "requests": {
+              "querybatch": 12,
+              "detail": 118
+            },
+            "misses": [],
+            "components": 1121,
+            "affected": 152,
+            "coverage": "partial",
+            "verdict_digest": "5d478296b0d052dfde5525bea9b1ff1a3fa47fff1e9fed11c6c234fac3241af5",
+            "rss_before": 46219264,
+            "peak_rss": 50794496
+          },
+          "runs": [
+            {
+              "seconds": 5.7724,
+              "requests": {
+                "querybatch": 12
+              },
+              "misses": [],
+              "components": 1121,
+              "affected": 152,
+              "coverage": "partial",
+              "verdict_digest": "5d478296b0d052dfde5525bea9b1ff1a3fa47fff1e9fed11c6c234fac3241af5",
+              "counts": {
+                "components": 1121,
+                "occurrences": 1286,
+                "advisories": 152,
+                "affected": 152,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 36728832,
+              "peak_rss": 44687360
+            },
+            {
+              "seconds": 5.668,
+              "requests": {
+                "querybatch": 12
+              },
+              "misses": [],
+              "components": 1121,
+              "affected": 152,
+              "coverage": "partial",
+              "verdict_digest": "5d478296b0d052dfde5525bea9b1ff1a3fa47fff1e9fed11c6c234fac3241af5",
+              "counts": {
+                "components": 1121,
+                "occurrences": 1286,
+                "advisories": 152,
+                "affected": 152,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 43024384,
+              "peak_rss": 45961216
+            },
+            {
+              "seconds": 5.8193,
+              "requests": {
+                "querybatch": 12
+              },
+              "misses": [],
+              "components": 1121,
+              "affected": 152,
+              "coverage": "partial",
+              "verdict_digest": "5d478296b0d052dfde5525bea9b1ff1a3fa47fff1e9fed11c6c234fac3241af5",
+              "counts": {
+                "components": 1121,
+                "occurrences": 1286,
+                "advisories": 152,
+                "affected": 152,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 43806720,
+              "peak_rss": 46379008
+            }
+          ],
+          "fixture_meta": {
+            "sample": "real-tailwindcss",
+            "kind": "real",
+            "recorded_at": "2026-12-13T09:07:35Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "kind": "real",
+              "bytes": 1556871
+            },
+            "components": 1121,
+            "advisories": 152,
+            "affected": 152,
+            "coverage": "partial",
+            "verdict_digest": "5d478296b0d052dfde5525bea9b1ff1a3fa47fff1e9fed11c6c234fac3241af5",
+            "counts": {
+              "components": 1121,
+              "occurrences": 1286,
+              "advisories": 152,
+              "affected": 152,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 12,
+              "detail": 118
+            },
+            "live_requests": 130,
+            "frozen_requests": 130,
+            "failures": [],
+            "record_seconds": 41.797
+          }
+        }
+      }
+    },
+    {
+      "sample": "real-handlebars",
+      "kind": "real",
+      "input": {
+        "kind": "real",
+        "bytes": 990012
+      },
+      "states": {
+        "cold": {
+          "sample": "real-handlebars",
+          "state": "cold",
+          "repeats": 3,
+          "live": false,
+          "warmup": null,
+          "runs": [
+            {
+              "seconds": 5.8664,
+              "requests": {
+                "querybatch": 11,
+                "detail": 154
+              },
+              "misses": [],
+              "components": 1080,
+              "affected": 202,
+              "coverage": "partial",
+              "verdict_digest": "b01e1e005b93a97e12fcebc6abf08dceb363457acbc33822f1e1ca687b40549c",
+              "counts": {
+                "components": 1080,
+                "occurrences": 1382,
+                "advisories": 202,
+                "affected": 202,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 36044800,
+              "peak_rss": 43810816
+            },
+            {
+              "seconds": 5.4566,
+              "requests": {
+                "querybatch": 11,
+                "detail": 154
+              },
+              "misses": [],
+              "components": 1080,
+              "affected": 202,
+              "coverage": "partial",
+              "verdict_digest": "b01e1e005b93a97e12fcebc6abf08dceb363457acbc33822f1e1ca687b40549c",
+              "counts": {
+                "components": 1080,
+                "occurrences": 1382,
+                "advisories": 202,
+                "affected": 202,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 41664512,
+              "peak_rss": 45158400
+            },
+            {
+              "seconds": 5.2724,
+              "requests": {
+                "querybatch": 11,
+                "detail": 154
+              },
+              "misses": [],
+              "components": 1080,
+              "affected": 202,
+              "coverage": "partial",
+              "verdict_digest": "b01e1e005b93a97e12fcebc6abf08dceb363457acbc33822f1e1ca687b40549c",
+              "counts": {
+                "components": 1080,
+                "occurrences": 1382,
+                "advisories": 202,
+                "affected": 202,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 42713088,
+              "peak_rss": 45219840
+            }
+          ],
+          "fixture_meta": {
+            "sample": "real-handlebars",
+            "kind": "real",
+            "recorded_at": "2026-12-13T09:08:24Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "kind": "real",
+              "bytes": 990012
+            },
+            "components": 1080,
+            "advisories": 202,
+            "affected": 202,
+            "coverage": "partial",
+            "verdict_digest": "b01e1e005b93a97e12fcebc6abf08dceb363457acbc33822f1e1ca687b40549c",
+            "counts": {
+              "components": 1080,
+              "occurrences": 1382,
+              "advisories": 202,
+              "affected": 202,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 11,
+              "detail": 154
+            },
+            "live_requests": 165,
+            "frozen_requests": 165,
+            "failures": [],
+            "record_seconds": 48.729
+          }
+        },
+        "warm": {
+          "sample": "real-handlebars",
+          "state": "warm",
+          "repeats": 3,
+          "live": false,
+          "warmup": {
+            "seconds": 6.2167,
+            "requests": {
+              "querybatch": 11,
+              "detail": 154
+            },
+            "misses": [],
+            "components": 1080,
+            "affected": 202,
+            "coverage": "partial",
+            "verdict_digest": "b01e1e005b93a97e12fcebc6abf08dceb363457acbc33822f1e1ca687b40549c",
+            "rss_before": 45600768,
+            "peak_rss": 50794496
+          },
+          "runs": [
+            {
+              "seconds": 5.0875,
+              "requests": {
+                "querybatch": 11
+              },
+              "misses": [],
+              "components": 1080,
+              "affected": 202,
+              "coverage": "partial",
+              "verdict_digest": "b01e1e005b93a97e12fcebc6abf08dceb363457acbc33822f1e1ca687b40549c",
+              "counts": {
+                "components": 1080,
+                "occurrences": 1382,
+                "advisories": 202,
+                "affected": 202,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 36065280,
+              "peak_rss": 43491328
+            },
+            {
+              "seconds": 4.9966,
+              "requests": {
+                "querybatch": 11
+              },
+              "misses": [],
+              "components": 1080,
+              "affected": 202,
+              "coverage": "partial",
+              "verdict_digest": "b01e1e005b93a97e12fcebc6abf08dceb363457acbc33822f1e1ca687b40549c",
+              "counts": {
+                "components": 1080,
+                "occurrences": 1382,
+                "advisories": 202,
+                "affected": 202,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 41426944,
+              "peak_rss": 44564480
+            },
+            {
+              "seconds": 5.0447,
+              "requests": {
+                "querybatch": 11
+              },
+              "misses": [],
+              "components": 1080,
+              "affected": 202,
+              "coverage": "partial",
+              "verdict_digest": "b01e1e005b93a97e12fcebc6abf08dceb363457acbc33822f1e1ca687b40549c",
+              "counts": {
+                "components": 1080,
+                "occurrences": 1382,
+                "advisories": 202,
+                "affected": 202,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 42156032,
+              "peak_rss": 45019136
+            }
+          ],
+          "fixture_meta": {
+            "sample": "real-handlebars",
+            "kind": "real",
+            "recorded_at": "2026-12-13T09:08:24Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "kind": "real",
+              "bytes": 990012
+            },
+            "components": 1080,
+            "advisories": 202,
+            "affected": 202,
+            "coverage": "partial",
+            "verdict_digest": "b01e1e005b93a97e12fcebc6abf08dceb363457acbc33822f1e1ca687b40549c",
+            "counts": {
+              "components": 1080,
+              "occurrences": 1382,
+              "advisories": 202,
+              "affected": 202,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 11,
+              "detail": 154
+            },
+            "live_requests": 165,
+            "frozen_requests": 165,
+            "failures": [],
+            "record_seconds": 48.729
+          }
+        }
+      }
+    },
+    {
+      "sample": "real-luxon",
+      "kind": "real",
+      "input": {
+        "kind": "real",
+        "bytes": 930047
+      },
+      "states": {
+        "cold": {
+          "sample": "real-luxon",
+          "state": "cold",
+          "repeats": 3,
+          "live": false,
+          "warmup": null,
+          "runs": [
+            {
+              "seconds": 4.0823,
+              "requests": {
+                "querybatch": 8,
+                "detail": 59
+              },
+              "misses": [],
+              "components": 723,
+              "affected": 77,
+              "coverage": "partial",
+              "verdict_digest": "bde9d874e3c6bc08f8e24fdd93fb068159e2ce3774754cb49ca8975c508f1109",
+              "counts": {
+                "components": 723,
+                "occurrences": 1051,
+                "advisories": 77,
+                "affected": 77,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 35864576,
+              "peak_rss": 41721856
+            },
+            {
+              "seconds": 3.5579,
+              "requests": {
+                "querybatch": 8,
+                "detail": 59
+              },
+              "misses": [],
+              "components": 723,
+              "affected": 77,
+              "coverage": "partial",
+              "verdict_digest": "bde9d874e3c6bc08f8e24fdd93fb068159e2ce3774754cb49ca8975c508f1109",
+              "counts": {
+                "components": 723,
+                "occurrences": 1051,
+                "advisories": 77,
+                "affected": 77,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 40689664,
+              "peak_rss": 43667456
+            },
+            {
+              "seconds": 4.2715,
+              "requests": {
+                "querybatch": 8,
+                "detail": 59
+              },
+              "misses": [],
+              "components": 723,
+              "affected": 77,
+              "coverage": "partial",
+              "verdict_digest": "bde9d874e3c6bc08f8e24fdd93fb068159e2ce3774754cb49ca8975c508f1109",
+              "counts": {
+                "components": 723,
+                "occurrences": 1051,
+                "advisories": 77,
+                "affected": 77,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 42373120,
+              "peak_rss": 43667456
+            }
+          ],
+          "fixture_meta": {
+            "sample": "real-luxon",
+            "kind": "real",
+            "recorded_at": "2026-12-13T09:08:53Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "kind": "real",
+              "bytes": 930047
+            },
+            "components": 723,
+            "advisories": 77,
+            "affected": 77,
+            "coverage": "partial",
+            "verdict_digest": "bde9d874e3c6bc08f8e24fdd93fb068159e2ce3774754cb49ca8975c508f1109",
+            "counts": {
+              "components": 723,
+              "occurrences": 1051,
+              "advisories": 77,
+              "affected": 77,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 8,
+              "detail": 59
+            },
+            "live_requests": 67,
+            "frozen_requests": 67,
+            "failures": [],
+            "record_seconds": 29.112
+          }
+        },
+        "warm": {
+          "sample": "real-luxon",
+          "state": "warm",
+          "repeats": 3,
+          "live": false,
+          "warmup": {
+            "seconds": 3.4236,
+            "requests": {
+              "querybatch": 8,
+              "detail": 59
+            },
+            "misses": [],
+            "components": 723,
+            "affected": 77,
+            "coverage": "partial",
+            "verdict_digest": "bde9d874e3c6bc08f8e24fdd93fb068159e2ce3774754cb49ca8975c508f1109",
+            "rss_before": 45780992,
+            "peak_rss": 50794496
+          },
+          "runs": [
+            {
+              "seconds": 3.2651,
+              "requests": {
+                "querybatch": 8
+              },
+              "misses": [],
+              "components": 723,
+              "affected": 77,
+              "coverage": "partial",
+              "verdict_digest": "bde9d874e3c6bc08f8e24fdd93fb068159e2ce3774754cb49ca8975c508f1109",
+              "counts": {
+                "components": 723,
+                "occurrences": 1051,
+                "advisories": 77,
+                "affected": 77,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 35766272,
+              "peak_rss": 42020864
+            },
+            {
+              "seconds": 3.2737,
+              "requests": {
+                "querybatch": 8
+              },
+              "misses": [],
+              "components": 723,
+              "affected": 77,
+              "coverage": "partial",
+              "verdict_digest": "bde9d874e3c6bc08f8e24fdd93fb068159e2ce3774754cb49ca8975c508f1109",
+              "counts": {
+                "components": 723,
+                "occurrences": 1051,
+                "advisories": 77,
+                "affected": 77,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 40624128,
+              "peak_rss": 42840064
+            },
+            {
+              "seconds": 3.3404,
+              "requests": {
+                "querybatch": 8
+              },
+              "misses": [],
+              "components": 723,
+              "affected": 77,
+              "coverage": "partial",
+              "verdict_digest": "bde9d874e3c6bc08f8e24fdd93fb068159e2ce3774754cb49ca8975c508f1109",
+              "counts": {
+                "components": 723,
+                "occurrences": 1051,
+                "advisories": 77,
+                "affected": 77,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 41807872,
+              "peak_rss": 43827200
+            }
+          ],
+          "fixture_meta": {
+            "sample": "real-luxon",
+            "kind": "real",
+            "recorded_at": "2026-12-13T09:08:53Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "kind": "real",
+              "bytes": 930047
+            },
+            "components": 723,
+            "advisories": 77,
+            "affected": 77,
+            "coverage": "partial",
+            "verdict_digest": "bde9d874e3c6bc08f8e24fdd93fb068159e2ce3774754cb49ca8975c508f1109",
+            "counts": {
+              "components": 723,
+              "occurrences": 1051,
+              "advisories": 77,
+              "affected": 77,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 8,
+              "detail": 59
+            },
+            "live_requests": 67,
+            "frozen_requests": 67,
+            "failures": [],
+            "record_seconds": 29.112
+          }
+        }
+      }
+    },
+    {
+      "sample": "real-koa",
+      "kind": "real",
+      "input": {
+        "kind": "real",
+        "bytes": 417003
+      },
+      "states": {
+        "cold": {
+          "sample": "real-koa",
+          "state": "cold",
+          "repeats": 3,
+          "live": false,
+          "warmup": null,
+          "runs": [
+            {
+              "seconds": 2.8174,
+              "requests": {
+                "querybatch": 6,
+                "detail": 54
+              },
+              "misses": [],
+              "components": 507,
+              "affected": 59,
+              "coverage": "partial",
+              "verdict_digest": "184cecba208b9f703b9b0247fc5dc338ccb6e214d31df9f63d30055b4a2982a1",
+              "counts": {
+                "components": 507,
+                "occurrences": 532,
+                "advisories": 59,
+                "affected": 59,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 35258368,
+              "peak_rss": 38694912
+            },
+            {
+              "seconds": 2.5589,
+              "requests": {
+                "querybatch": 6,
+                "detail": 54
+              },
+              "misses": [],
+              "components": 507,
+              "affected": 59,
+              "coverage": "partial",
+              "verdict_digest": "184cecba208b9f703b9b0247fc5dc338ccb6e214d31df9f63d30055b4a2982a1",
+              "counts": {
+                "components": 507,
+                "occurrences": 532,
+                "advisories": 59,
+                "affected": 59,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 38699008,
+              "peak_rss": 40230912
+            },
+            {
+              "seconds": 2.7191,
+              "requests": {
+                "querybatch": 6,
+                "detail": 54
+              },
+              "misses": [],
+              "components": 507,
+              "affected": 59,
+              "coverage": "partial",
+              "verdict_digest": "184cecba208b9f703b9b0247fc5dc338ccb6e214d31df9f63d30055b4a2982a1",
+              "counts": {
+                "components": 507,
+                "occurrences": 532,
+                "advisories": 59,
+                "affected": 59,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 40230912,
+              "peak_rss": 40570880
+            }
+          ],
+          "fixture_meta": {
+            "sample": "real-koa",
+            "kind": "real",
+            "recorded_at": "2026-12-13T09:09:14Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "kind": "real",
+              "bytes": 417003
+            },
+            "components": 507,
+            "advisories": 59,
+            "affected": 59,
+            "coverage": "partial",
+            "verdict_digest": "184cecba208b9f703b9b0247fc5dc338ccb6e214d31df9f63d30055b4a2982a1",
+            "counts": {
+              "components": 507,
+              "occurrences": 532,
+              "advisories": 59,
+              "affected": 59,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 6,
+              "detail": 54
+            },
+            "live_requests": 60,
+            "frozen_requests": 60,
+            "failures": [],
+            "record_seconds": 20.753
+          }
+        },
+        "warm": {
+          "sample": "real-koa",
+          "state": "warm",
+          "repeats": 3,
+          "live": false,
+          "warmup": {
+            "seconds": 3.0204,
+            "requests": {
+              "querybatch": 6,
+              "detail": 54
+            },
+            "misses": [],
+            "components": 507,
+            "affected": 59,
+            "coverage": "partial",
+            "verdict_digest": "184cecba208b9f703b9b0247fc5dc338ccb6e214d31df9f63d30055b4a2982a1",
+            "rss_before": 45563904,
+            "peak_rss": 50794496
+          },
+          "runs": [
+            {
+              "seconds": 2.335,
+              "requests": {
+                "querybatch": 6
+              },
+              "misses": [],
+              "components": 507,
+              "affected": 59,
+              "coverage": "partial",
+              "verdict_digest": "184cecba208b9f703b9b0247fc5dc338ccb6e214d31df9f63d30055b4a2982a1",
+              "counts": {
+                "components": 507,
+                "occurrences": 532,
+                "advisories": 59,
+                "affected": 59,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 36331520,
+              "peak_rss": 38842368
+            },
+            {
+              "seconds": 2.3238,
+              "requests": {
+                "querybatch": 6
+              },
+              "misses": [],
+              "components": 507,
+              "affected": 59,
+              "coverage": "partial",
+              "verdict_digest": "184cecba208b9f703b9b0247fc5dc338ccb6e214d31df9f63d30055b4a2982a1",
+              "counts": {
+                "components": 507,
+                "occurrences": 532,
+                "advisories": 59,
+                "affected": 59,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 38842368,
+              "peak_rss": 39677952
+            },
+            {
+              "seconds": 2.1831,
+              "requests": {
+                "querybatch": 6
+              },
+              "misses": [],
+              "components": 507,
+              "affected": 59,
+              "coverage": "partial",
+              "verdict_digest": "184cecba208b9f703b9b0247fc5dc338ccb6e214d31df9f63d30055b4a2982a1",
+              "counts": {
+                "components": 507,
+                "occurrences": 532,
+                "advisories": 59,
+                "affected": 59,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 39677952,
+              "peak_rss": 40042496
+            }
+          ],
+          "fixture_meta": {
+            "sample": "real-koa",
+            "kind": "real",
+            "recorded_at": "2026-12-13T09:09:14Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "kind": "real",
+              "bytes": 417003
+            },
+            "components": 507,
+            "advisories": 59,
+            "affected": 59,
+            "coverage": "partial",
+            "verdict_digest": "184cecba208b9f703b9b0247fc5dc338ccb6e214d31df9f63d30055b4a2982a1",
+            "counts": {
+              "components": 507,
+              "occurrences": 532,
+              "advisories": 59,
+              "affected": 59,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 6,
+              "detail": 54
+            },
+            "live_requests": 60,
+            "frozen_requests": 60,
+            "failures": [],
+            "record_seconds": 20.753
+          }
+        }
+      }
+    },
+    {
+      "sample": "real-date-fns",
+      "kind": "real",
+      "input": {
+        "kind": "real",
+        "bytes": 384282
+      },
+      "states": {
+        "cold": {
+          "sample": "real-date-fns",
+          "state": "cold",
+          "repeats": 3,
+          "live": false,
+          "warmup": null,
+          "runs": [
+            {
+              "seconds": 4.2347,
+              "requests": {
+                "querybatch": 8,
+                "detail": 188
+              },
+              "misses": [],
+              "components": 757,
+              "affected": 233,
+              "coverage": "partial",
+              "verdict_digest": "e8b1152886f4061ab563c0f2efff3ff8cfe1300994de314c7bbc52c74586749b",
+              "counts": {
+                "components": 757,
+                "occurrences": 818,
+                "advisories": 233,
+                "affected": 233,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 35508224,
+              "peak_rss": 41775104
+            },
+            {
+              "seconds": 4.2977,
+              "requests": {
+                "querybatch": 8,
+                "detail": 188
+              },
+              "misses": [],
+              "components": 757,
+              "affected": 233,
+              "coverage": "partial",
+              "verdict_digest": "e8b1152886f4061ab563c0f2efff3ff8cfe1300994de314c7bbc52c74586749b",
+              "counts": {
+                "components": 757,
+                "occurrences": 818,
+                "advisories": 233,
+                "affected": 233,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 39747584,
+              "peak_rss": 42885120
+            },
+            {
+              "seconds": 4.2101,
+              "requests": {
+                "querybatch": 8,
+                "detail": 188
+              },
+              "misses": [],
+              "components": 757,
+              "affected": 233,
+              "coverage": "partial",
+              "verdict_digest": "e8b1152886f4061ab563c0f2efff3ff8cfe1300994de314c7bbc52c74586749b",
+              "counts": {
+                "components": 757,
+                "occurrences": 818,
+                "advisories": 233,
+                "affected": 233,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 40722432,
+              "peak_rss": 43311104
+            }
+          ],
+          "fixture_meta": {
+            "sample": "real-date-fns",
+            "kind": "real",
+            "recorded_at": "2026-12-13T09:09:58Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "kind": "real",
+              "bytes": 384282
+            },
+            "components": 757,
+            "advisories": 233,
+            "affected": 233,
+            "coverage": "partial",
+            "verdict_digest": "e8b1152886f4061ab563c0f2efff3ff8cfe1300994de314c7bbc52c74586749b",
+            "counts": {
+              "components": 757,
+              "occurrences": 818,
+              "advisories": 233,
+              "affected": 233,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 8,
+              "detail": 188
+            },
+            "live_requests": 196,
+            "frozen_requests": 196,
+            "failures": [],
+            "record_seconds": 44.413
+          }
+        },
+        "warm": {
+          "sample": "real-date-fns",
+          "state": "warm",
+          "repeats": 3,
+          "live": false,
+          "warmup": {
+            "seconds": 4.5039,
+            "requests": {
+              "querybatch": 8,
+              "detail": 188
+            },
+            "misses": [],
+            "components": 757,
+            "affected": 233,
+            "coverage": "partial",
+            "verdict_digest": "e8b1152886f4061ab563c0f2efff3ff8cfe1300994de314c7bbc52c74586749b",
+            "rss_before": 46379008,
+            "peak_rss": 50794496
+          },
+          "runs": [
+            {
+              "seconds": 4.16,
+              "requests": {
+                "querybatch": 8
+              },
+              "misses": [],
+              "components": 757,
+              "affected": 233,
+              "coverage": "partial",
+              "verdict_digest": "e8b1152886f4061ab563c0f2efff3ff8cfe1300994de314c7bbc52c74586749b",
+              "counts": {
+                "components": 757,
+                "occurrences": 818,
+                "advisories": 233,
+                "affected": 233,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 35581952,
+              "peak_rss": 40886272
+            },
+            {
+              "seconds": 3.9099,
+              "requests": {
+                "querybatch": 8
+              },
+              "misses": [],
+              "components": 757,
+              "affected": 233,
+              "coverage": "partial",
+              "verdict_digest": "e8b1152886f4061ab563c0f2efff3ff8cfe1300994de314c7bbc52c74586749b",
+              "counts": {
+                "components": 757,
+                "occurrences": 818,
+                "advisories": 233,
+                "affected": 233,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 39817216,
+              "peak_rss": 42196992
+            },
+            {
+              "seconds": 3.6086,
+              "requests": {
+                "querybatch": 8
+              },
+              "misses": [],
+              "components": 757,
+              "affected": 233,
+              "coverage": "partial",
+              "verdict_digest": "e8b1152886f4061ab563c0f2efff3ff8cfe1300994de314c7bbc52c74586749b",
+              "counts": {
+                "components": 757,
+                "occurrences": 818,
+                "advisories": 233,
+                "affected": 233,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 40513536,
+              "peak_rss": 42651648
+            }
+          ],
+          "fixture_meta": {
+            "sample": "real-date-fns",
+            "kind": "real",
+            "recorded_at": "2026-12-13T09:09:58Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "kind": "real",
+              "bytes": 384282
+            },
+            "components": 757,
+            "advisories": 233,
+            "affected": 233,
+            "coverage": "partial",
+            "verdict_digest": "e8b1152886f4061ab563c0f2efff3ff8cfe1300994de314c7bbc52c74586749b",
+            "counts": {
+              "components": 757,
+              "occurrences": 818,
+              "advisories": 233,
+              "affected": 233,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 8,
+              "detail": 188
+            },
+            "live_requests": 196,
+            "frozen_requests": 196,
+            "failures": [],
+            "record_seconds": 44.413
+          }
+        }
+      }
+    },
+    {
+      "sample": "real-marked",
+      "kind": "real",
+      "input": {
+        "kind": "real",
+        "bytes": 375739
+      },
+      "states": {
+        "cold": {
+          "sample": "real-marked",
+          "state": "cold",
+          "repeats": 3,
+          "live": false,
+          "warmup": null,
+          "runs": [
+            {
+              "seconds": 4.6209,
+              "requests": {
+                "querybatch": 8,
+                "detail": 98
+              },
+              "misses": [],
+              "components": 747,
+              "affected": 128,
+              "coverage": "partial",
+              "verdict_digest": "df6cc58436c6281e21ab9630a93f30f53b5fce6da5d55bbee4f6452f3f3211f2",
+              "counts": {
+                "components": 747,
+                "occurrences": 905,
+                "advisories": 128,
+                "affected": 128,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 36237312,
+              "peak_rss": 41226240
+            },
+            {
+              "seconds": 3.8084,
+              "requests": {
+                "querybatch": 8,
+                "detail": 98
+              },
+              "misses": [],
+              "components": 747,
+              "affected": 128,
+              "coverage": "partial",
+              "verdict_digest": "df6cc58436c6281e21ab9630a93f30f53b5fce6da5d55bbee4f6452f3f3211f2",
+              "counts": {
+                "components": 747,
+                "occurrences": 905,
+                "advisories": 128,
+                "affected": 128,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 39882752,
+              "peak_rss": 42070016
+            },
+            {
+              "seconds": 3.8631,
+              "requests": {
+                "querybatch": 8,
+                "detail": 98
+              },
+              "misses": [],
+              "components": 747,
+              "affected": 128,
+              "coverage": "partial",
+              "verdict_digest": "df6cc58436c6281e21ab9630a93f30f53b5fce6da5d55bbee4f6452f3f3211f2",
+              "counts": {
+                "components": 747,
+                "occurrences": 905,
+                "advisories": 128,
+                "affected": 128,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 40722432,
+              "peak_rss": 42680320
+            }
+          ],
+          "fixture_meta": {
+            "sample": "real-marked",
+            "kind": "real",
+            "recorded_at": "2026-12-13T09:10:31Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "kind": "real",
+              "bytes": 375739
+            },
+            "components": 747,
+            "advisories": 128,
+            "affected": 128,
+            "coverage": "partial",
+            "verdict_digest": "df6cc58436c6281e21ab9630a93f30f53b5fce6da5d55bbee4f6452f3f3211f2",
+            "counts": {
+              "components": 747,
+              "occurrences": 905,
+              "advisories": 128,
+              "affected": 128,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 8,
+              "detail": 98
+            },
+            "live_requests": 106,
+            "frozen_requests": 106,
+            "failures": [],
+            "record_seconds": 33.002
+          }
+        },
+        "warm": {
+          "sample": "real-marked",
+          "state": "warm",
+          "repeats": 3,
+          "live": false,
+          "warmup": {
+            "seconds": 4.6295,
+            "requests": {
+              "querybatch": 8,
+              "detail": 98
+            },
+            "misses": [],
+            "components": 747,
+            "affected": 128,
+            "coverage": "partial",
+            "verdict_digest": "df6cc58436c6281e21ab9630a93f30f53b5fce6da5d55bbee4f6452f3f3211f2",
+            "rss_before": 46231552,
+            "peak_rss": 50794496
+          },
+          "runs": [
+            {
+              "seconds": 3.558,
+              "requests": {
+                "querybatch": 8
+              },
+              "misses": [],
+              "components": 747,
+              "affected": 128,
+              "coverage": "partial",
+              "verdict_digest": "df6cc58436c6281e21ab9630a93f30f53b5fce6da5d55bbee4f6452f3f3211f2",
+              "counts": {
+                "components": 747,
+                "occurrences": 905,
+                "advisories": 128,
+                "affected": 128,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 36245504,
+              "peak_rss": 41099264
+            },
+            {
+              "seconds": 3.3925,
+              "requests": {
+                "querybatch": 8
+              },
+              "misses": [],
+              "components": 747,
+              "affected": 128,
+              "coverage": "partial",
+              "verdict_digest": "df6cc58436c6281e21ab9630a93f30f53b5fce6da5d55bbee4f6452f3f3211f2",
+              "counts": {
+                "components": 747,
+                "occurrences": 905,
+                "advisories": 128,
+                "affected": 128,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 39776256,
+              "peak_rss": 42467328
+            },
+            {
+              "seconds": 3.4268,
+              "requests": {
+                "querybatch": 8
+              },
+              "misses": [],
+              "components": 747,
+              "affected": 128,
+              "coverage": "partial",
+              "verdict_digest": "df6cc58436c6281e21ab9630a93f30f53b5fce6da5d55bbee4f6452f3f3211f2",
+              "counts": {
+                "components": 747,
+                "occurrences": 905,
+                "advisories": 128,
+                "affected": 128,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 41504768,
+              "peak_rss": 42467328
+            }
+          ],
+          "fixture_meta": {
+            "sample": "real-marked",
+            "kind": "real",
+            "recorded_at": "2026-12-13T09:10:31Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "kind": "real",
+              "bytes": 375739
+            },
+            "components": 747,
+            "advisories": 128,
+            "affected": 128,
+            "coverage": "partial",
+            "verdict_digest": "df6cc58436c6281e21ab9630a93f30f53b5fce6da5d55bbee4f6452f3f3211f2",
+            "counts": {
+              "components": 747,
+              "occurrences": 905,
+              "advisories": 128,
+              "affected": 128,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 8,
+              "detail": 98
+            },
+            "live_requests": 106,
+            "frozen_requests": 106,
+            "failures": [],
+            "record_seconds": 33.002
+          }
+        }
+      }
+    },
+    {
+      "sample": "real-socketio",
+      "kind": "real",
+      "input": {
+        "kind": "real",
+        "bytes": 291525
+      },
+      "states": {
+        "cold": {
+          "sample": "real-socketio",
+          "state": "cold",
+          "repeats": 3,
+          "live": false,
+          "warmup": null,
+          "runs": [
+            {
+              "seconds": 1.7918,
+              "requests": {
+                "querybatch": 4,
+                "detail": 60
+              },
+              "misses": [],
+              "components": 363,
+              "affected": 84,
+              "coverage": "partial",
+              "verdict_digest": "67ec073d77dc9389104dbbbf75175967650c9aa76187fbbaec64cc34119e16d6",
+              "counts": {
+                "components": 363,
+                "occurrences": 381,
+                "advisories": 84,
+                "affected": 84,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 35819520,
+              "peak_rss": 38305792
+            },
+            {
+              "seconds": 1.7568,
+              "requests": {
+                "querybatch": 4,
+                "detail": 60
+              },
+              "misses": [],
+              "components": 363,
+              "affected": 84,
+              "coverage": "partial",
+              "verdict_digest": "67ec073d77dc9389104dbbbf75175967650c9aa76187fbbaec64cc34119e16d6",
+              "counts": {
+                "components": 363,
+                "occurrences": 381,
+                "advisories": 84,
+                "affected": 84,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 38309888,
+              "peak_rss": 39247872
+            },
+            {
+              "seconds": 1.8852,
+              "requests": {
+                "querybatch": 4,
+                "detail": 60
+              },
+              "misses": [],
+              "components": 363,
+              "affected": 84,
+              "coverage": "partial",
+              "verdict_digest": "67ec073d77dc9389104dbbbf75175967650c9aa76187fbbaec64cc34119e16d6",
+              "counts": {
+                "components": 363,
+                "occurrences": 381,
+                "advisories": 84,
+                "affected": 84,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 39247872,
+              "peak_rss": 39583744
+            }
+          ],
+          "fixture_meta": {
+            "sample": "real-socketio",
+            "kind": "real",
+            "recorded_at": "2026-12-13T09:10:49Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "kind": "real",
+              "bytes": 291525
+            },
+            "components": 363,
+            "advisories": 84,
+            "affected": 84,
+            "coverage": "partial",
+            "verdict_digest": "67ec073d77dc9389104dbbbf75175967650c9aa76187fbbaec64cc34119e16d6",
+            "counts": {
+              "components": 363,
+              "occurrences": 381,
+              "advisories": 84,
+              "affected": 84,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 4,
+              "detail": 60
+            },
+            "live_requests": 64,
+            "frozen_requests": 64,
+            "failures": [],
+            "record_seconds": 18.342
+          }
+        },
+        "warm": {
+          "sample": "real-socketio",
+          "state": "warm",
+          "repeats": 3,
+          "live": false,
+          "warmup": {
+            "seconds": 1.991,
+            "requests": {
+              "querybatch": 4,
+              "detail": 60
+            },
+            "misses": [],
+            "components": 363,
+            "affected": 84,
+            "coverage": "partial",
+            "verdict_digest": "67ec073d77dc9389104dbbbf75175967650c9aa76187fbbaec64cc34119e16d6",
+            "rss_before": 47251456,
+            "peak_rss": 50794496
+          },
+          "runs": [
+            {
+              "seconds": 1.6198,
+              "requests": {
+                "querybatch": 4
+              },
+              "misses": [],
+              "components": 363,
+              "affected": 84,
+              "coverage": "partial",
+              "verdict_digest": "67ec073d77dc9389104dbbbf75175967650c9aa76187fbbaec64cc34119e16d6",
+              "counts": {
+                "components": 363,
+                "occurrences": 381,
+                "advisories": 84,
+                "affected": 84,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 35987456,
+              "peak_rss": 38400000
+            },
+            {
+              "seconds": 1.6613,
+              "requests": {
+                "querybatch": 4
+              },
+              "misses": [],
+              "components": 363,
+              "affected": 84,
+              "coverage": "partial",
+              "verdict_digest": "67ec073d77dc9389104dbbbf75175967650c9aa76187fbbaec64cc34119e16d6",
+              "counts": {
+                "components": 363,
+                "occurrences": 381,
+                "advisories": 84,
+                "affected": 84,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 38400000,
+              "peak_rss": 39104512
+            },
+            {
+              "seconds": 1.6531,
+              "requests": {
+                "querybatch": 4
+              },
+              "misses": [],
+              "components": 363,
+              "affected": 84,
+              "coverage": "partial",
+              "verdict_digest": "67ec073d77dc9389104dbbbf75175967650c9aa76187fbbaec64cc34119e16d6",
+              "counts": {
+                "components": 363,
+                "occurrences": 381,
+                "advisories": 84,
+                "affected": 84,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 39104512,
+              "peak_rss": 39383040
+            }
+          ],
+          "fixture_meta": {
+            "sample": "real-socketio",
+            "kind": "real",
+            "recorded_at": "2026-12-13T09:10:49Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "kind": "real",
+              "bytes": 291525
+            },
+            "components": 363,
+            "advisories": 84,
+            "affected": 84,
+            "coverage": "partial",
+            "verdict_digest": "67ec073d77dc9389104dbbbf75175967650c9aa76187fbbaec64cc34119e16d6",
+            "counts": {
+              "components": 363,
+              "occurrences": 381,
+              "advisories": 84,
+              "affected": 84,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 4,
+              "detail": 60
+            },
+            "live_requests": 64,
+            "frozen_requests": 64,
+            "failures": [],
+            "record_seconds": 18.342
+          }
+        }
+      }
+    },
+    {
+      "sample": "real-highlightjs",
+      "kind": "real",
+      "input": {
+        "kind": "real",
+        "bytes": 330268
+      },
+      "states": {
+        "cold": {
+          "sample": "real-highlightjs",
+          "state": "cold",
+          "repeats": 3,
+          "live": false,
+          "warmup": null,
+          "runs": [
+            {
+              "seconds": 2.2929,
+              "requests": {
+                "querybatch": 4,
+                "detail": 71
+              },
+              "misses": [],
+              "components": 400,
+              "affected": 88,
+              "coverage": "partial",
+              "verdict_digest": "dfdb26ca2a5273888c2c3c587bb4d4244c3d4d8e067efdffb3371a178c0cdcba",
+              "counts": {
+                "components": 400,
+                "occurrences": 413,
+                "advisories": 88,
+                "affected": 88,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 35262464,
+              "peak_rss": 38719488
+            },
+            {
+              "seconds": 2.0335,
+              "requests": {
+                "querybatch": 4,
+                "detail": 71
+              },
+              "misses": [],
+              "components": 400,
+              "affected": 88,
+              "coverage": "partial",
+              "verdict_digest": "dfdb26ca2a5273888c2c3c587bb4d4244c3d4d8e067efdffb3371a178c0cdcba",
+              "counts": {
+                "components": 400,
+                "occurrences": 413,
+                "advisories": 88,
+                "affected": 88,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 38723584,
+              "peak_rss": 39690240
+            },
+            {
+              "seconds": 2.0665,
+              "requests": {
+                "querybatch": 4,
+                "detail": 71
+              },
+              "misses": [],
+              "components": 400,
+              "affected": 88,
+              "coverage": "partial",
+              "verdict_digest": "dfdb26ca2a5273888c2c3c587bb4d4244c3d4d8e067efdffb3371a178c0cdcba",
+              "counts": {
+                "components": 400,
+                "occurrences": 413,
+                "advisories": 88,
+                "affected": 88,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 39690240,
+              "peak_rss": 39739392
+            }
+          ],
+          "fixture_meta": {
+            "sample": "real-highlightjs",
+            "kind": "real",
+            "recorded_at": "2026-12-13T09:11:10Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "kind": "real",
+              "bytes": 330268
+            },
+            "components": 400,
+            "advisories": 88,
+            "affected": 88,
+            "coverage": "partial",
+            "verdict_digest": "dfdb26ca2a5273888c2c3c587bb4d4244c3d4d8e067efdffb3371a178c0cdcba",
+            "counts": {
+              "components": 400,
+              "occurrences": 413,
+              "advisories": 88,
+              "affected": 88,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 4,
+              "detail": 71
+            },
+            "live_requests": 75,
+            "frozen_requests": 75,
+            "failures": [],
+            "record_seconds": 20.423
+          }
+        },
+        "warm": {
+          "sample": "real-highlightjs",
+          "state": "warm",
+          "repeats": 3,
+          "live": false,
+          "warmup": {
+            "seconds": 2.1254,
+            "requests": {
+              "querybatch": 4,
+              "detail": 71
+            },
+            "misses": [],
+            "components": 400,
+            "affected": 88,
+            "coverage": "partial",
+            "verdict_digest": "dfdb26ca2a5273888c2c3c587bb4d4244c3d4d8e067efdffb3371a178c0cdcba",
+            "rss_before": 45645824,
+            "peak_rss": 50794496
+          },
+          "runs": [
+            {
+              "seconds": 1.9323,
+              "requests": {
+                "querybatch": 4
+              },
+              "misses": [],
+              "components": 400,
+              "affected": 88,
+              "coverage": "partial",
+              "verdict_digest": "dfdb26ca2a5273888c2c3c587bb4d4244c3d4d8e067efdffb3371a178c0cdcba",
+              "counts": {
+                "components": 400,
+                "occurrences": 413,
+                "advisories": 88,
+                "affected": 88,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 35594240,
+              "peak_rss": 38731776
+            },
+            {
+              "seconds": 1.8333,
+              "requests": {
+                "querybatch": 4
+              },
+              "misses": [],
+              "components": 400,
+              "affected": 88,
+              "coverage": "partial",
+              "verdict_digest": "dfdb26ca2a5273888c2c3c587bb4d4244c3d4d8e067efdffb3371a178c0cdcba",
+              "counts": {
+                "components": 400,
+                "occurrences": 413,
+                "advisories": 88,
+                "affected": 88,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 38731776,
+              "peak_rss": 39100416
+            },
+            {
+              "seconds": 1.996,
+              "requests": {
+                "querybatch": 4
+              },
+              "misses": [],
+              "components": 400,
+              "affected": 88,
+              "coverage": "partial",
+              "verdict_digest": "dfdb26ca2a5273888c2c3c587bb4d4244c3d4d8e067efdffb3371a178c0cdcba",
+              "counts": {
+                "components": 400,
+                "occurrences": 413,
+                "advisories": 88,
+                "affected": 88,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 38989824,
+              "peak_rss": 39313408
+            }
+          ],
+          "fixture_meta": {
+            "sample": "real-highlightjs",
+            "kind": "real",
+            "recorded_at": "2026-12-13T09:11:10Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "kind": "real",
+              "bytes": 330268
+            },
+            "components": 400,
+            "advisories": 88,
+            "affected": 88,
+            "coverage": "partial",
+            "verdict_digest": "dfdb26ca2a5273888c2c3c587bb4d4244c3d4d8e067efdffb3371a178c0cdcba",
+            "counts": {
+              "components": 400,
+              "occurrences": 413,
+              "advisories": 88,
+              "affected": 88,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 4,
+              "detail": 71
+            },
+            "live_requests": 75,
+            "frozen_requests": 75,
+            "failures": [],
+            "record_seconds": 20.423
+          }
+        }
+      }
+    },
+    {
+      "sample": "real-mocha",
+      "kind": "real",
+      "input": {
+        "kind": "real",
+        "bytes": 1585606
+      },
+      "states": {
+        "cold": {
+          "sample": "real-mocha",
+          "state": "cold",
+          "repeats": 3,
+          "live": false,
+          "warmup": null,
+          "runs": [
+            {
+              "seconds": 8.9002,
+              "requests": {
+                "querybatch": 18,
+                "detail": 256
+              },
+              "misses": [],
+              "components": 1708,
+              "affected": 341,
+              "coverage": "partial",
+              "verdict_digest": "1c05984de1ef0fc7bab5fa3817a4775022286864841aac977f081cb8c6471a9d",
+              "counts": {
+                "components": 1708,
+                "occurrences": 2091,
+                "advisories": 341,
+                "affected": 341,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37109760,
+              "peak_rss": 48312320
+            },
+            {
+              "seconds": 9.0553,
+              "requests": {
+                "querybatch": 18,
+                "detail": 256
+              },
+              "misses": [],
+              "components": 1708,
+              "affected": 341,
+              "coverage": "partial",
+              "verdict_digest": "1c05984de1ef0fc7bab5fa3817a4775022286864841aac977f081cb8c6471a9d",
+              "counts": {
+                "components": 1708,
+                "occurrences": 2091,
+                "advisories": 341,
+                "affected": 341,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 44879872,
+              "peak_rss": 49446912
+            },
+            {
+              "seconds": 8.5588,
+              "requests": {
+                "querybatch": 18,
+                "detail": 256
+              },
+              "misses": [],
+              "components": 1708,
+              "affected": 341,
+              "coverage": "partial",
+              "verdict_digest": "1c05984de1ef0fc7bab5fa3817a4775022286864841aac977f081cb8c6471a9d",
+              "counts": {
+                "components": 1708,
+                "occurrences": 2091,
+                "advisories": 341,
+                "affected": 341,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 46358528,
+              "peak_rss": 50053120
+            }
+          ],
+          "fixture_meta": {
+            "sample": "real-mocha",
+            "kind": "real",
+            "recorded_at": "2026-12-13T09:12:24Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "kind": "real",
+              "bytes": 1585606
+            },
+            "components": 1708,
+            "advisories": 341,
+            "affected": 341,
+            "coverage": "partial",
+            "verdict_digest": "1c05984de1ef0fc7bab5fa3817a4775022286864841aac977f081cb8c6471a9d",
+            "counts": {
+              "components": 1708,
+              "occurrences": 2091,
+              "advisories": 341,
+              "affected": 341,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 18,
+              "detail": 256
+            },
+            "live_requests": 274,
+            "frozen_requests": 274,
+            "failures": [],
+            "record_seconds": 73.763
+          }
+        },
+        "warm": {
+          "sample": "real-mocha",
+          "state": "warm",
+          "repeats": 3,
+          "live": false,
+          "warmup": {
+            "seconds": 8.3402,
+            "requests": {
+              "querybatch": 18,
+              "detail": 256
+            },
+            "misses": [],
+            "components": 1708,
+            "affected": 341,
+            "coverage": "partial",
+            "verdict_digest": "1c05984de1ef0fc7bab5fa3817a4775022286864841aac977f081cb8c6471a9d",
+            "rss_before": 46391296,
+            "peak_rss": 52469760
+          },
+          "runs": [
+            {
+              "seconds": 8.4451,
+              "requests": {
+                "querybatch": 18
+              },
+              "misses": [],
+              "components": 1708,
+              "affected": 341,
+              "coverage": "partial",
+              "verdict_digest": "1c05984de1ef0fc7bab5fa3817a4775022286864841aac977f081cb8c6471a9d",
+              "counts": {
+                "components": 1708,
+                "occurrences": 2091,
+                "advisories": 341,
+                "affected": 341,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 37146624,
+              "peak_rss": 48381952
+            },
+            {
+              "seconds": 7.9561,
+              "requests": {
+                "querybatch": 18
+              },
+              "misses": [],
+              "components": 1708,
+              "affected": 341,
+              "coverage": "partial",
+              "verdict_digest": "1c05984de1ef0fc7bab5fa3817a4775022286864841aac977f081cb8c6471a9d",
+              "counts": {
+                "components": 1708,
+                "occurrences": 2091,
+                "advisories": 341,
+                "affected": 341,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 44982272,
+              "peak_rss": 48742400
+            },
+            {
+              "seconds": 7.6805,
+              "requests": {
+                "querybatch": 18
+              },
+              "misses": [],
+              "components": 1708,
+              "affected": 341,
+              "coverage": "partial",
+              "verdict_digest": "1c05984de1ef0fc7bab5fa3817a4775022286864841aac977f081cb8c6471a9d",
+              "counts": {
+                "components": 1708,
+                "occurrences": 2091,
+                "advisories": 341,
+                "affected": 341,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 46514176,
+              "peak_rss": 49508352
+            }
+          ],
+          "fixture_meta": {
+            "sample": "real-mocha",
+            "kind": "real",
+            "recorded_at": "2026-12-13T09:12:24Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "kind": "real",
+              "bytes": 1585606
+            },
+            "components": 1708,
+            "advisories": 341,
+            "affected": 341,
+            "coverage": "partial",
+            "verdict_digest": "1c05984de1ef0fc7bab5fa3817a4775022286864841aac977f081cb8c6471a9d",
+            "counts": {
+              "components": 1708,
+              "occurrences": 2091,
+              "advisories": 341,
+              "affected": 341,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 18,
+              "detail": 256
+            },
+            "live_requests": 274,
+            "frozen_requests": 274,
+            "failures": [],
+            "record_seconds": 73.763
+          }
+        }
+      }
+    },
+    {
+      "sample": "syn-100-a",
+      "kind": "synthetic",
+      "input": {
+        "target_components": 100,
+        "picked": 100,
+        "pool_available": 5053,
+        "shortfall": 0,
+        "kind": "synthetic",
+        "bytes": 7158
+      },
+      "states": {
+        "cold": {
+          "sample": "syn-100-a",
+          "state": "cold",
+          "repeats": 3,
+          "live": false,
+          "warmup": null,
+          "runs": [
+            {
+              "seconds": 0.5591,
+              "requests": {
+                "querybatch": 1,
+                "detail": 21
+              },
+              "misses": [],
+              "components": 100,
+              "affected": 23,
+              "coverage": "complete",
+              "verdict_digest": "ecd3039f74b3f916a2567156ecc66047a607eb606613440be0d4beeb4ecd721f",
+              "counts": {
+                "components": 100,
+                "occurrences": 100,
+                "advisories": 23,
+                "affected": 23,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 35115008,
+              "peak_rss": 36147200
+            },
+            {
+              "seconds": 0.8516,
+              "requests": {
+                "querybatch": 1,
+                "detail": 21
+              },
+              "misses": [],
+              "components": 100,
+              "affected": 23,
+              "coverage": "complete",
+              "verdict_digest": "ecd3039f74b3f916a2567156ecc66047a607eb606613440be0d4beeb4ecd721f",
+              "counts": {
+                "components": 100,
+                "occurrences": 100,
+                "advisories": 23,
+                "affected": 23,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 35905536,
+              "peak_rss": 36630528
+            },
+            {
+              "seconds": 0.6966,
+              "requests": {
+                "querybatch": 1,
+                "detail": 21
+              },
+              "misses": [],
+              "components": 100,
+              "affected": 23,
+              "coverage": "complete",
+              "verdict_digest": "ecd3039f74b3f916a2567156ecc66047a607eb606613440be0d4beeb4ecd721f",
+              "counts": {
+                "components": 100,
+                "occurrences": 100,
+                "advisories": 23,
+                "affected": 23,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 36630528,
+              "peak_rss": 37097472
+            }
+          ],
+          "fixture_meta": {
+            "sample": "syn-100-a",
+            "kind": "synthetic",
+            "recorded_at": "2026-12-13T09:04:11Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "target_components": 100,
+              "picked": 100,
+              "pool_available": 5053,
+              "shortfall": 0,
+              "kind": "synthetic",
+              "bytes": 7158
+            },
+            "components": 100,
+            "advisories": 23,
+            "affected": 23,
+            "coverage": "complete",
+            "verdict_digest": "ecd3039f74b3f916a2567156ecc66047a607eb606613440be0d4beeb4ecd721f",
+            "counts": {
+              "components": 100,
+              "occurrences": 100,
+              "advisories": 23,
+              "affected": 23,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 1,
+              "detail": 21
+            },
+            "live_requests": 22,
+            "frozen_requests": 22,
+            "failures": [],
+            "record_seconds": 5.956
+          }
+        },
+        "warm": {
+          "sample": "syn-100-a",
+          "state": "warm",
+          "repeats": 3,
+          "live": false,
+          "warmup": {
+            "seconds": 0.7275,
+            "requests": {
+              "querybatch": 1,
+              "detail": 21
+            },
+            "misses": [],
+            "components": 100,
+            "affected": 23,
+            "coverage": "complete",
+            "verdict_digest": "ecd3039f74b3f916a2567156ecc66047a607eb606613440be0d4beeb4ecd721f",
+            "rss_before": 48287744,
+            "peak_rss": 52543488
+          },
+          "runs": [
+            {
+              "seconds": 0.5138,
+              "requests": {
+                "querybatch": 1
+              },
+              "misses": [],
+              "components": 100,
+              "affected": 23,
+              "coverage": "complete",
+              "verdict_digest": "ecd3039f74b3f916a2567156ecc66047a607eb606613440be0d4beeb4ecd721f",
+              "counts": {
+                "components": 100,
+                "occurrences": 100,
+                "advisories": 23,
+                "affected": 23,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 35024896,
+              "peak_rss": 35856384
+            },
+            {
+              "seconds": 0.5914,
+              "requests": {
+                "querybatch": 1
+              },
+              "misses": [],
+              "components": 100,
+              "affected": 23,
+              "coverage": "complete",
+              "verdict_digest": "ecd3039f74b3f916a2567156ecc66047a607eb606613440be0d4beeb4ecd721f",
+              "counts": {
+                "components": 100,
+                "occurrences": 100,
+                "advisories": 23,
+                "affected": 23,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 35856384,
+              "peak_rss": 36311040
+            },
+            {
+              "seconds": 0.4783,
+              "requests": {
+                "querybatch": 1
+              },
+              "misses": [],
+              "components": 100,
+              "affected": 23,
+              "coverage": "complete",
+              "verdict_digest": "ecd3039f74b3f916a2567156ecc66047a607eb606613440be0d4beeb4ecd721f",
+              "counts": {
+                "components": 100,
+                "occurrences": 100,
+                "advisories": 23,
+                "affected": 23,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 36274176,
+              "peak_rss": 36749312
+            }
+          ],
+          "fixture_meta": {
+            "sample": "syn-100-a",
+            "kind": "synthetic",
+            "recorded_at": "2026-12-13T09:04:11Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "target_components": 100,
+              "picked": 100,
+              "pool_available": 5053,
+              "shortfall": 0,
+              "kind": "synthetic",
+              "bytes": 7158
+            },
+            "components": 100,
+            "advisories": 23,
+            "affected": 23,
+            "coverage": "complete",
+            "verdict_digest": "ecd3039f74b3f916a2567156ecc66047a607eb606613440be0d4beeb4ecd721f",
+            "counts": {
+              "components": 100,
+              "occurrences": 100,
+              "advisories": 23,
+              "affected": 23,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 1,
+              "detail": 21
+            },
+            "live_requests": 22,
+            "frozen_requests": 22,
+            "failures": [],
+            "record_seconds": 5.956
+          }
+        }
+      }
+    },
+    {
+      "sample": "syn-100-b",
+      "kind": "synthetic",
+      "input": {
+        "target_components": 100,
+        "picked": 100,
+        "pool_available": 5053,
+        "shortfall": 0,
+        "kind": "synthetic",
+        "bytes": 7327
+      },
+      "states": {
+        "cold": {
+          "sample": "syn-100-b",
+          "state": "cold",
+          "repeats": 3,
+          "live": false,
+          "warmup": null,
+          "runs": [
+            {
+              "seconds": 0.5577,
+              "requests": {
+                "querybatch": 1,
+                "detail": 31
+              },
+              "misses": [],
+              "components": 100,
+              "affected": 31,
+              "coverage": "complete",
+              "verdict_digest": "04322fdbfb8f068d121da13c071af2d75d18e5dbfd8ff871b40b815055336a98",
+              "counts": {
+                "components": 100,
+                "occurrences": 100,
+                "advisories": 31,
+                "affected": 31,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 34938880,
+              "peak_rss": 36155392
+            },
+            {
+              "seconds": 0.4975,
+              "requests": {
+                "querybatch": 1,
+                "detail": 31
+              },
+              "misses": [],
+              "components": 100,
+              "affected": 31,
+              "coverage": "complete",
+              "verdict_digest": "04322fdbfb8f068d121da13c071af2d75d18e5dbfd8ff871b40b815055336a98",
+              "counts": {
+                "components": 100,
+                "occurrences": 100,
+                "advisories": 31,
+                "affected": 31,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 36159488,
+              "peak_rss": 36794368
+            },
+            {
+              "seconds": 0.5624,
+              "requests": {
+                "querybatch": 1,
+                "detail": 31
+              },
+              "misses": [],
+              "components": 100,
+              "affected": 31,
+              "coverage": "complete",
+              "verdict_digest": "04322fdbfb8f068d121da13c071af2d75d18e5dbfd8ff871b40b815055336a98",
+              "counts": {
+                "components": 100,
+                "occurrences": 100,
+                "advisories": 31,
+                "affected": 31,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 36630528,
+              "peak_rss": 37007360
+            }
+          ],
+          "fixture_meta": {
+            "sample": "syn-100-b",
+            "kind": "synthetic",
+            "recorded_at": "2026-12-13T09:29:40Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "target_components": 100,
+              "picked": 100,
+              "pool_available": 5053,
+              "shortfall": 0,
+              "kind": "synthetic",
+              "bytes": 7327
+            },
+            "components": 100,
+            "advisories": 31,
+            "affected": 31,
+            "coverage": "complete",
+            "verdict_digest": "04322fdbfb8f068d121da13c071af2d75d18e5dbfd8ff871b40b815055336a98",
+            "counts": {
+              "components": 100,
+              "occurrences": 100,
+              "advisories": 31,
+              "affected": 31,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 1,
+              "detail": 31
+            },
+            "live_requests": 32,
+            "frozen_requests": 32,
+            "failures": [],
+            "record_seconds": 7.602
+          }
+        },
+        "warm": {
+          "sample": "syn-100-b",
+          "state": "warm",
+          "repeats": 3,
+          "live": false,
+          "warmup": {
+            "seconds": 0.5507,
+            "requests": {
+              "querybatch": 1,
+              "detail": 31
+            },
+            "misses": [],
+            "components": 100,
+            "affected": 31,
+            "coverage": "complete",
+            "verdict_digest": "04322fdbfb8f068d121da13c071af2d75d18e5dbfd8ff871b40b815055336a98",
+            "rss_before": 47390720,
+            "peak_rss": 52543488
+          },
+          "runs": [
+            {
+              "seconds": 0.4691,
+              "requests": {
+                "querybatch": 1
+              },
+              "misses": [],
+              "components": 100,
+              "affected": 31,
+              "coverage": "complete",
+              "verdict_digest": "04322fdbfb8f068d121da13c071af2d75d18e5dbfd8ff871b40b815055336a98",
+              "counts": {
+                "components": 100,
+                "occurrences": 100,
+                "advisories": 31,
+                "affected": 31,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 35127296,
+              "peak_rss": 36106240
+            },
+            {
+              "seconds": 0.4821,
+              "requests": {
+                "querybatch": 1
+              },
+              "misses": [],
+              "components": 100,
+              "affected": 31,
+              "coverage": "complete",
+              "verdict_digest": "04322fdbfb8f068d121da13c071af2d75d18e5dbfd8ff871b40b815055336a98",
+              "counts": {
+                "components": 100,
+                "occurrences": 100,
+                "advisories": 31,
+                "affected": 31,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 36106240,
+              "peak_rss": 36478976
+            },
+            {
+              "seconds": 0.5742,
+              "requests": {
+                "querybatch": 1
+              },
+              "misses": [],
+              "components": 100,
+              "affected": 31,
+              "coverage": "complete",
+              "verdict_digest": "04322fdbfb8f068d121da13c071af2d75d18e5dbfd8ff871b40b815055336a98",
+              "counts": {
+                "components": 100,
+                "occurrences": 100,
+                "advisories": 31,
+                "affected": 31,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 36384768,
+              "peak_rss": 36777984
+            }
+          ],
+          "fixture_meta": {
+            "sample": "syn-100-b",
+            "kind": "synthetic",
+            "recorded_at": "2026-12-13T09:29:40Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "target_components": 100,
+              "picked": 100,
+              "pool_available": 5053,
+              "shortfall": 0,
+              "kind": "synthetic",
+              "bytes": 7327
+            },
+            "components": 100,
+            "advisories": 31,
+            "affected": 31,
+            "coverage": "complete",
+            "verdict_digest": "04322fdbfb8f068d121da13c071af2d75d18e5dbfd8ff871b40b815055336a98",
+            "counts": {
+              "components": 100,
+              "occurrences": 100,
+              "advisories": 31,
+              "affected": 31,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 1,
+              "detail": 31
+            },
+            "live_requests": 32,
+            "frozen_requests": 32,
+            "failures": [],
+            "record_seconds": 7.602
+          }
+        }
+      }
+    },
+    {
+      "sample": "syn-100-c",
+      "kind": "synthetic",
+      "input": {
+        "target_components": 100,
+        "picked": 100,
+        "pool_available": 5053,
+        "shortfall": 0,
+        "kind": "synthetic",
+        "bytes": 7357
+      },
+      "states": {
+        "cold": {
+          "sample": "syn-100-c",
+          "state": "cold",
+          "repeats": 3,
+          "live": false,
+          "warmup": null,
+          "runs": [
+            {
+              "seconds": 0.4859,
+              "requests": {
+                "querybatch": 1,
+                "detail": 13
+              },
+              "misses": [],
+              "components": 100,
+              "affected": 13,
+              "coverage": "complete",
+              "verdict_digest": "38de84c2889c74699ef56b82b56adfb7b41c68cdabae71f3eacc0783528848ab",
+              "counts": {
+                "components": 100,
+                "occurrences": 100,
+                "advisories": 13,
+                "affected": 13,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 35000320,
+              "peak_rss": 35979264
+            },
+            {
+              "seconds": 0.4653,
+              "requests": {
+                "querybatch": 1,
+                "detail": 13
+              },
+              "misses": [],
+              "components": 100,
+              "affected": 13,
+              "coverage": "complete",
+              "verdict_digest": "38de84c2889c74699ef56b82b56adfb7b41c68cdabae71f3eacc0783528848ab",
+              "counts": {
+                "components": 100,
+                "occurrences": 100,
+                "advisories": 13,
+                "affected": 13,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 35745792,
+              "peak_rss": 36364288
+            },
+            {
+              "seconds": 0.4477,
+              "requests": {
+                "querybatch": 1,
+                "detail": 13
+              },
+              "misses": [],
+              "components": 100,
+              "affected": 13,
+              "coverage": "complete",
+              "verdict_digest": "38de84c2889c74699ef56b82b56adfb7b41c68cdabae71f3eacc0783528848ab",
+              "counts": {
+                "components": 100,
+                "occurrences": 100,
+                "advisories": 13,
+                "affected": 13,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 36200448,
+              "peak_rss": 36773888
+            }
+          ],
+          "fixture_meta": {
+            "sample": "syn-100-c",
+            "kind": "synthetic",
+            "recorded_at": "2026-12-13T09:29:44Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "target_components": 100,
+              "picked": 100,
+              "pool_available": 5053,
+              "shortfall": 0,
+              "kind": "synthetic",
+              "bytes": 7357
+            },
+            "components": 100,
+            "advisories": 13,
+            "affected": 13,
+            "coverage": "complete",
+            "verdict_digest": "38de84c2889c74699ef56b82b56adfb7b41c68cdabae71f3eacc0783528848ab",
+            "counts": {
+              "components": 100,
+              "occurrences": 100,
+              "advisories": 13,
+              "affected": 13,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 1,
+              "detail": 13
+            },
+            "live_requests": 14,
+            "frozen_requests": 14,
+            "failures": [],
+            "record_seconds": 4.178
+          }
+        },
+        "warm": {
+          "sample": "syn-100-c",
+          "state": "warm",
+          "repeats": 3,
+          "live": false,
+          "warmup": {
+            "seconds": 0.5814,
+            "requests": {
+              "querybatch": 1,
+              "detail": 13
+            },
+            "misses": [],
+            "components": 100,
+            "affected": 13,
+            "coverage": "complete",
+            "verdict_digest": "38de84c2889c74699ef56b82b56adfb7b41c68cdabae71f3eacc0783528848ab",
+            "rss_before": 46960640,
+            "peak_rss": 52543488
+          },
+          "runs": [
+            {
+              "seconds": 0.4151,
+              "requests": {
+                "querybatch": 1
+              },
+              "misses": [],
+              "components": 100,
+              "affected": 13,
+              "coverage": "complete",
+              "verdict_digest": "38de84c2889c74699ef56b82b56adfb7b41c68cdabae71f3eacc0783528848ab",
+              "counts": {
+                "components": 100,
+                "occurrences": 100,
+                "advisories": 13,
+                "affected": 13,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 35098624,
+              "peak_rss": 35852288
+            },
+            {
+              "seconds": 0.4552,
+              "requests": {
+                "querybatch": 1
+              },
+              "misses": [],
+              "components": 100,
+              "affected": 13,
+              "coverage": "complete",
+              "verdict_digest": "38de84c2889c74699ef56b82b56adfb7b41c68cdabae71f3eacc0783528848ab",
+              "counts": {
+                "components": 100,
+                "occurrences": 100,
+                "advisories": 13,
+                "affected": 13,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 35852288,
+              "peak_rss": 36274176
+            },
+            {
+              "seconds": 1.0268,
+              "requests": {
+                "querybatch": 1
+              },
+              "misses": [],
+              "components": 100,
+              "affected": 13,
+              "coverage": "complete",
+              "verdict_digest": "38de84c2889c74699ef56b82b56adfb7b41c68cdabae71f3eacc0783528848ab",
+              "counts": {
+                "components": 100,
+                "occurrences": 100,
+                "advisories": 13,
+                "affected": 13,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 36114432,
+              "peak_rss": 36278272
+            }
+          ],
+          "fixture_meta": {
+            "sample": "syn-100-c",
+            "kind": "synthetic",
+            "recorded_at": "2026-12-13T09:29:44Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "target_components": 100,
+              "picked": 100,
+              "pool_available": 5053,
+              "shortfall": 0,
+              "kind": "synthetic",
+              "bytes": 7357
+            },
+            "components": 100,
+            "advisories": 13,
+            "affected": 13,
+            "coverage": "complete",
+            "verdict_digest": "38de84c2889c74699ef56b82b56adfb7b41c68cdabae71f3eacc0783528848ab",
+            "counts": {
+              "components": 100,
+              "occurrences": 100,
+              "advisories": 13,
+              "affected": 13,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 1,
+              "detail": 13
+            },
+            "live_requests": 14,
+            "frozen_requests": 14,
+            "failures": [],
+            "record_seconds": 4.178
+          }
+        }
+      }
+    },
+    {
+      "sample": "syn-100-d",
+      "kind": "synthetic",
+      "input": {
+        "target_components": 100,
+        "picked": 100,
+        "pool_available": 5053,
+        "shortfall": 0,
+        "kind": "synthetic",
+        "bytes": 7365
+      },
+      "states": {
+        "cold": {
+          "sample": "syn-100-d",
+          "state": "cold",
+          "repeats": 3,
+          "live": false,
+          "warmup": null,
+          "runs": [
+            {
+              "seconds": 0.5809,
+              "requests": {
+                "querybatch": 1,
+                "detail": 14
+              },
+              "misses": [],
+              "components": 100,
+              "affected": 14,
+              "coverage": "complete",
+              "verdict_digest": "33a3e0eb8a8bf0303da4b17102cc1c4adce0c057fb0ace4e54e364f5c83e70a1",
+              "counts": {
+                "components": 100,
+                "occurrences": 100,
+                "advisories": 14,
+                "affected": 14,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 35094528,
+              "peak_rss": 36044800
+            },
+            {
+              "seconds": 0.5101,
+              "requests": {
+                "querybatch": 1,
+                "detail": 14
+              },
+              "misses": [],
+              "components": 100,
+              "affected": 14,
+              "coverage": "complete",
+              "verdict_digest": "33a3e0eb8a8bf0303da4b17102cc1c4adce0c057fb0ace4e54e364f5c83e70a1",
+              "counts": {
+                "components": 100,
+                "occurrences": 100,
+                "advisories": 14,
+                "affected": 14,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 35827712,
+              "peak_rss": 36524032
+            },
+            {
+              "seconds": 0.444,
+              "requests": {
+                "querybatch": 1,
+                "detail": 14
+              },
+              "misses": [],
+              "components": 100,
+              "affected": 14,
+              "coverage": "complete",
+              "verdict_digest": "33a3e0eb8a8bf0303da4b17102cc1c4adce0c057fb0ace4e54e364f5c83e70a1",
+              "counts": {
+                "components": 100,
+                "occurrences": 100,
+                "advisories": 14,
+                "affected": 14,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 36319232,
+              "peak_rss": 36687872
+            }
+          ],
+          "fixture_meta": {
+            "sample": "syn-100-d",
+            "kind": "synthetic",
+            "recorded_at": "2026-12-13T09:29:49Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "target_components": 100,
+              "picked": 100,
+              "pool_available": 5053,
+              "shortfall": 0,
+              "kind": "synthetic",
+              "bytes": 7365
+            },
+            "components": 100,
+            "advisories": 14,
+            "affected": 14,
+            "coverage": "complete",
+            "verdict_digest": "33a3e0eb8a8bf0303da4b17102cc1c4adce0c057fb0ace4e54e364f5c83e70a1",
+            "counts": {
+              "components": 100,
+              "occurrences": 100,
+              "advisories": 14,
+              "affected": 14,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 1,
+              "detail": 14
+            },
+            "live_requests": 15,
+            "frozen_requests": 15,
+            "failures": [],
+            "record_seconds": 4.748
+          }
+        },
+        "warm": {
+          "sample": "syn-100-d",
+          "state": "warm",
+          "repeats": 3,
+          "live": false,
+          "warmup": {
+            "seconds": 0.5421,
+            "requests": {
+              "querybatch": 1,
+              "detail": 14
+            },
+            "misses": [],
+            "components": 100,
+            "affected": 14,
+            "coverage": "complete",
+            "verdict_digest": "33a3e0eb8a8bf0303da4b17102cc1c4adce0c057fb0ace4e54e364f5c83e70a1",
+            "rss_before": 46313472,
+            "peak_rss": 52543488
+          },
+          "runs": [
+            {
+              "seconds": 0.4569,
+              "requests": {
+                "querybatch": 1
+              },
+              "misses": [],
+              "components": 100,
+              "affected": 14,
+              "coverage": "complete",
+              "verdict_digest": "33a3e0eb8a8bf0303da4b17102cc1c4adce0c057fb0ace4e54e364f5c83e70a1",
+              "counts": {
+                "components": 100,
+                "occurrences": 100,
+                "advisories": 14,
+                "affected": 14,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 35184640,
+              "peak_rss": 35880960
+            },
+            {
+              "seconds": 0.5864,
+              "requests": {
+                "querybatch": 1
+              },
+              "misses": [],
+              "components": 100,
+              "affected": 14,
+              "coverage": "complete",
+              "verdict_digest": "33a3e0eb8a8bf0303da4b17102cc1c4adce0c057fb0ace4e54e364f5c83e70a1",
+              "counts": {
+                "components": 100,
+                "occurrences": 100,
+                "advisories": 14,
+                "affected": 14,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 35770368,
+              "peak_rss": 36122624
+            },
+            {
+              "seconds": 0.4428,
+              "requests": {
+                "querybatch": 1
+              },
+              "misses": [],
+              "components": 100,
+              "affected": 14,
+              "coverage": "complete",
+              "verdict_digest": "33a3e0eb8a8bf0303da4b17102cc1c4adce0c057fb0ace4e54e364f5c83e70a1",
+              "counts": {
+                "components": 100,
+                "occurrences": 100,
+                "advisories": 14,
+                "affected": 14,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 36122624,
+              "peak_rss": 36417536
+            }
+          ],
+          "fixture_meta": {
+            "sample": "syn-100-d",
+            "kind": "synthetic",
+            "recorded_at": "2026-12-13T09:29:49Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "target_components": 100,
+              "picked": 100,
+              "pool_available": 5053,
+              "shortfall": 0,
+              "kind": "synthetic",
+              "bytes": 7365
+            },
+            "components": 100,
+            "advisories": 14,
+            "affected": 14,
+            "coverage": "complete",
+            "verdict_digest": "33a3e0eb8a8bf0303da4b17102cc1c4adce0c057fb0ace4e54e364f5c83e70a1",
+            "counts": {
+              "components": 100,
+              "occurrences": 100,
+              "advisories": 14,
+              "affected": 14,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 1,
+              "detail": 14
+            },
+            "live_requests": 15,
+            "frozen_requests": 15,
+            "failures": [],
+            "record_seconds": 4.748
+          }
+        }
+      }
+    },
+    {
+      "sample": "syn-1000-a",
+      "kind": "synthetic",
+      "input": {
+        "target_components": 1000,
+        "picked": 1000,
+        "pool_available": 5053,
+        "shortfall": 0,
+        "kind": "synthetic",
+        "bytes": 75549
+      },
+      "states": {
+        "cold": {
+          "sample": "syn-1000-a",
+          "state": "cold",
+          "repeats": 3,
+          "live": false,
+          "warmup": null,
+          "runs": [
+            {
+              "seconds": 5.0729,
+              "requests": {
+                "querybatch": 10,
+                "detail": 131
+              },
+              "misses": [],
+              "components": 1000,
+              "affected": 163,
+              "coverage": "complete",
+              "verdict_digest": "115ed25ce539c7abcf34d5b23ce625d6a205c9284bd353891f2d8e2483ebfab1",
+              "counts": {
+                "components": 1000,
+                "occurrences": 1000,
+                "advisories": 163,
+                "affected": 163,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 35307520,
+              "peak_rss": 40914944
+            },
+            {
+              "seconds": 5.4492,
+              "requests": {
+                "querybatch": 10,
+                "detail": 131
+              },
+              "misses": [],
+              "components": 1000,
+              "affected": 163,
+              "coverage": "complete",
+              "verdict_digest": "115ed25ce539c7abcf34d5b23ce625d6a205c9284bd353891f2d8e2483ebfab1",
+              "counts": {
+                "components": 1000,
+                "occurrences": 1000,
+                "advisories": 163,
+                "affected": 163,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 40034304,
+              "peak_rss": 41426944
+            },
+            {
+              "seconds": 4.8741,
+              "requests": {
+                "querybatch": 10,
+                "detail": 131
+              },
+              "misses": [],
+              "components": 1000,
+              "affected": 163,
+              "coverage": "complete",
+              "verdict_digest": "115ed25ce539c7abcf34d5b23ce625d6a205c9284bd353891f2d8e2483ebfab1",
+              "counts": {
+                "components": 1000,
+                "occurrences": 1000,
+                "advisories": 163,
+                "affected": 163,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 40022016,
+              "peak_rss": 42385408
+            }
+          ],
+          "fixture_meta": {
+            "sample": "syn-1000-a",
+            "kind": "synthetic",
+            "recorded_at": "2026-12-13T09:30:37Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "target_components": 1000,
+              "picked": 1000,
+              "pool_available": 5053,
+              "shortfall": 0,
+              "kind": "synthetic",
+              "bytes": 75549
+            },
+            "components": 1000,
+            "advisories": 163,
+            "affected": 163,
+            "coverage": "complete",
+            "verdict_digest": "115ed25ce539c7abcf34d5b23ce625d6a205c9284bd353891f2d8e2483ebfab1",
+            "counts": {
+              "components": 1000,
+              "occurrences": 1000,
+              "advisories": 163,
+              "affected": 163,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 10,
+              "detail": 131
+            },
+            "live_requests": 141,
+            "frozen_requests": 141,
+            "failures": [],
+            "record_seconds": 48.005
+          }
+        },
+        "warm": {
+          "sample": "syn-1000-a",
+          "state": "warm",
+          "repeats": 3,
+          "live": false,
+          "warmup": {
+            "seconds": 4.7514,
+            "requests": {
+              "querybatch": 10,
+              "detail": 131
+            },
+            "misses": [],
+            "components": 1000,
+            "affected": 163,
+            "coverage": "complete",
+            "verdict_digest": "115ed25ce539c7abcf34d5b23ce625d6a205c9284bd353891f2d8e2483ebfab1",
+            "rss_before": 46075904,
+            "peak_rss": 52543488
+          },
+          "runs": [
+            {
+              "seconds": 4.5467,
+              "requests": {
+                "querybatch": 10
+              },
+              "misses": [],
+              "components": 1000,
+              "affected": 163,
+              "coverage": "complete",
+              "verdict_digest": "115ed25ce539c7abcf34d5b23ce625d6a205c9284bd353891f2d8e2483ebfab1",
+              "counts": {
+                "components": 1000,
+                "occurrences": 1000,
+                "advisories": 163,
+                "affected": 163,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 35397632,
+              "peak_rss": 41152512
+            },
+            {
+              "seconds": 4.428,
+              "requests": {
+                "querybatch": 10
+              },
+              "misses": [],
+              "components": 1000,
+              "affected": 163,
+              "coverage": "complete",
+              "verdict_digest": "115ed25ce539c7abcf34d5b23ce625d6a205c9284bd353891f2d8e2483ebfab1",
+              "counts": {
+                "components": 1000,
+                "occurrences": 1000,
+                "advisories": 163,
+                "affected": 163,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 39940096,
+              "peak_rss": 42196992
+            },
+            {
+              "seconds": 4.6189,
+              "requests": {
+                "querybatch": 10
+              },
+              "misses": [],
+              "components": 1000,
+              "affected": 163,
+              "coverage": "complete",
+              "verdict_digest": "115ed25ce539c7abcf34d5b23ce625d6a205c9284bd353891f2d8e2483ebfab1",
+              "counts": {
+                "components": 1000,
+                "occurrences": 1000,
+                "advisories": 163,
+                "affected": 163,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 40255488,
+              "peak_rss": 42196992
+            }
+          ],
+          "fixture_meta": {
+            "sample": "syn-1000-a",
+            "kind": "synthetic",
+            "recorded_at": "2026-12-13T09:30:37Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "target_components": 1000,
+              "picked": 1000,
+              "pool_available": 5053,
+              "shortfall": 0,
+              "kind": "synthetic",
+              "bytes": 75549
+            },
+            "components": 1000,
+            "advisories": 163,
+            "affected": 163,
+            "coverage": "complete",
+            "verdict_digest": "115ed25ce539c7abcf34d5b23ce625d6a205c9284bd353891f2d8e2483ebfab1",
+            "counts": {
+              "components": 1000,
+              "occurrences": 1000,
+              "advisories": 163,
+              "affected": 163,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 10,
+              "detail": 131
+            },
+            "live_requests": 141,
+            "frozen_requests": 141,
+            "failures": [],
+            "record_seconds": 48.005
+          }
+        }
+      }
+    },
+    {
+      "sample": "syn-1000-b",
+      "kind": "synthetic",
+      "input": {
+        "target_components": 1000,
+        "picked": 1000,
+        "pool_available": 5053,
+        "shortfall": 0,
+        "kind": "synthetic",
+        "bytes": 75740
+      },
+      "states": {
+        "cold": {
+          "sample": "syn-1000-b",
+          "state": "cold",
+          "repeats": 3,
+          "live": false,
+          "warmup": null,
+          "runs": [
+            {
+              "seconds": 6.2345,
+              "requests": {
+                "querybatch": 10,
+                "detail": 226
+              },
+              "misses": [],
+              "components": 1000,
+              "affected": 254,
+              "coverage": "complete",
+              "verdict_digest": "6915c951ad3003d2937d424a69f75da56ee26fa9084f7a32d5d89863ddff7c62",
+              "counts": {
+                "components": 1000,
+                "occurrences": 1000,
+                "advisories": 254,
+                "affected": 254,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 35487744,
+              "peak_rss": 42131456
+            },
+            {
+              "seconds": 5.1045,
+              "requests": {
+                "querybatch": 10,
+                "detail": 226
+              },
+              "misses": [],
+              "components": 1000,
+              "affected": 254,
+              "coverage": "complete",
+              "verdict_digest": "6915c951ad3003d2937d424a69f75da56ee26fa9084f7a32d5d89863ddff7c62",
+              "counts": {
+                "components": 1000,
+                "occurrences": 1000,
+                "advisories": 254,
+                "affected": 254,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 40271872,
+              "peak_rss": 42729472
+            },
+            {
+              "seconds": 5.1977,
+              "requests": {
+                "querybatch": 10,
+                "detail": 226
+              },
+              "misses": [],
+              "components": 1000,
+              "affected": 254,
+              "coverage": "complete",
+              "verdict_digest": "6915c951ad3003d2937d424a69f75da56ee26fa9084f7a32d5d89863ddff7c62",
+              "counts": {
+                "components": 1000,
+                "occurrences": 1000,
+                "advisories": 254,
+                "affected": 254,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 41140224,
+              "peak_rss": 42938368
+            }
+          ],
+          "fixture_meta": {
+            "sample": "syn-1000-b",
+            "kind": "synthetic",
+            "recorded_at": "2026-12-13T09:31:39Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "target_components": 1000,
+              "picked": 1000,
+              "pool_available": 5053,
+              "shortfall": 0,
+              "kind": "synthetic",
+              "bytes": 75740
+            },
+            "components": 1000,
+            "advisories": 254,
+            "affected": 254,
+            "coverage": "complete",
+            "verdict_digest": "6915c951ad3003d2937d424a69f75da56ee26fa9084f7a32d5d89863ddff7c62",
+            "counts": {
+              "components": 1000,
+              "occurrences": 1000,
+              "advisories": 254,
+              "affected": 254,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 10,
+              "detail": 226
+            },
+            "live_requests": 236,
+            "frozen_requests": 236,
+            "failures": [],
+            "record_seconds": 60.371
+          }
+        },
+        "warm": {
+          "sample": "syn-1000-b",
+          "state": "warm",
+          "repeats": 3,
+          "live": false,
+          "warmup": {
+            "seconds": 5.4485,
+            "requests": {
+              "querybatch": 10,
+              "detail": 226
+            },
+            "misses": [],
+            "components": 1000,
+            "affected": 254,
+            "coverage": "complete",
+            "verdict_digest": "6915c951ad3003d2937d424a69f75da56ee26fa9084f7a32d5d89863ddff7c62",
+            "rss_before": 47235072,
+            "peak_rss": 52543488
+          },
+          "runs": [
+            {
+              "seconds": 4.6636,
+              "requests": {
+                "querybatch": 10
+              },
+              "misses": [],
+              "components": 1000,
+              "affected": 254,
+              "coverage": "complete",
+              "verdict_digest": "6915c951ad3003d2937d424a69f75da56ee26fa9084f7a32d5d89863ddff7c62",
+              "counts": {
+                "components": 1000,
+                "occurrences": 1000,
+                "advisories": 254,
+                "affected": 254,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 35299328,
+              "peak_rss": 41070592
+            },
+            {
+              "seconds": 5.44,
+              "requests": {
+                "querybatch": 10
+              },
+              "misses": [],
+              "components": 1000,
+              "affected": 254,
+              "coverage": "complete",
+              "verdict_digest": "6915c951ad3003d2937d424a69f75da56ee26fa9084f7a32d5d89863ddff7c62",
+              "counts": {
+                "components": 1000,
+                "occurrences": 1000,
+                "advisories": 254,
+                "affected": 254,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 39276544,
+              "peak_rss": 42151936
+            },
+            {
+              "seconds": 4.7077,
+              "requests": {
+                "querybatch": 10
+              },
+              "misses": [],
+              "components": 1000,
+              "affected": 254,
+              "coverage": "complete",
+              "verdict_digest": "6915c951ad3003d2937d424a69f75da56ee26fa9084f7a32d5d89863ddff7c62",
+              "counts": {
+                "components": 1000,
+                "occurrences": 1000,
+                "advisories": 254,
+                "affected": 254,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 40620032,
+              "peak_rss": 42635264
+            }
+          ],
+          "fixture_meta": {
+            "sample": "syn-1000-b",
+            "kind": "synthetic",
+            "recorded_at": "2026-12-13T09:31:39Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "target_components": 1000,
+              "picked": 1000,
+              "pool_available": 5053,
+              "shortfall": 0,
+              "kind": "synthetic",
+              "bytes": 75740
+            },
+            "components": 1000,
+            "advisories": 254,
+            "affected": 254,
+            "coverage": "complete",
+            "verdict_digest": "6915c951ad3003d2937d424a69f75da56ee26fa9084f7a32d5d89863ddff7c62",
+            "counts": {
+              "components": 1000,
+              "occurrences": 1000,
+              "advisories": 254,
+              "affected": 254,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 10,
+              "detail": 226
+            },
+            "live_requests": 236,
+            "frozen_requests": 236,
+            "failures": [],
+            "record_seconds": 60.371
+          }
+        }
+      }
+    },
+    {
+      "sample": "syn-1000-c",
+      "kind": "synthetic",
+      "input": {
+        "target_components": 1000,
+        "picked": 1000,
+        "pool_available": 5053,
+        "shortfall": 0,
+        "kind": "synthetic",
+        "bytes": 75057
+      },
+      "states": {
+        "cold": {
+          "sample": "syn-1000-c",
+          "state": "cold",
+          "repeats": 3,
+          "live": false,
+          "warmup": null,
+          "runs": [
+            {
+              "seconds": 4.9212,
+              "requests": {
+                "querybatch": 10,
+                "detail": 152
+              },
+              "misses": [],
+              "components": 1000,
+              "affected": 207,
+              "coverage": "complete",
+              "verdict_digest": "60316ad6057eec9215d7beee1628921c833fd63db62a6c1ff35bb48b179413b7",
+              "counts": {
+                "components": 1000,
+                "occurrences": 1000,
+                "advisories": 207,
+                "affected": 207,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 35401728,
+              "peak_rss": 41414656
+            },
+            {
+              "seconds": 4.7495,
+              "requests": {
+                "querybatch": 10,
+                "detail": 152
+              },
+              "misses": [],
+              "components": 1000,
+              "affected": 207,
+              "coverage": "complete",
+              "verdict_digest": "60316ad6057eec9215d7beee1628921c833fd63db62a6c1ff35bb48b179413b7",
+              "counts": {
+                "components": 1000,
+                "occurrences": 1000,
+                "advisories": 207,
+                "affected": 207,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 39964672,
+              "peak_rss": 42360832
+            },
+            {
+              "seconds": 4.9636,
+              "requests": {
+                "querybatch": 10,
+                "detail": 152
+              },
+              "misses": [],
+              "components": 1000,
+              "affected": 207,
+              "coverage": "complete",
+              "verdict_digest": "60316ad6057eec9215d7beee1628921c833fd63db62a6c1ff35bb48b179413b7",
+              "counts": {
+                "components": 1000,
+                "occurrences": 1000,
+                "advisories": 207,
+                "affected": 207,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 40464384,
+              "peak_rss": 43274240
+            }
+          ],
+          "fixture_meta": {
+            "sample": "syn-1000-c",
+            "kind": "synthetic",
+            "recorded_at": "2026-12-13T09:32:27Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "target_components": 1000,
+              "picked": 1000,
+              "pool_available": 5053,
+              "shortfall": 0,
+              "kind": "synthetic",
+              "bytes": 75057
+            },
+            "components": 1000,
+            "advisories": 207,
+            "affected": 207,
+            "coverage": "complete",
+            "verdict_digest": "60316ad6057eec9215d7beee1628921c833fd63db62a6c1ff35bb48b179413b7",
+            "counts": {
+              "components": 1000,
+              "occurrences": 1000,
+              "advisories": 207,
+              "affected": 207,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 10,
+              "detail": 152
+            },
+            "live_requests": 162,
+            "frozen_requests": 162,
+            "failures": [],
+            "record_seconds": 46.7
+          }
+        },
+        "warm": {
+          "sample": "syn-1000-c",
+          "state": "warm",
+          "repeats": 3,
+          "live": false,
+          "warmup": {
+            "seconds": 5.7227,
+            "requests": {
+              "querybatch": 10,
+              "detail": 152
+            },
+            "misses": [],
+            "components": 1000,
+            "affected": 207,
+            "coverage": "complete",
+            "verdict_digest": "60316ad6057eec9215d7beee1628921c833fd63db62a6c1ff35bb48b179413b7",
+            "rss_before": 47280128,
+            "peak_rss": 52543488
+          },
+          "runs": [
+            {
+              "seconds": 4.5693,
+              "requests": {
+                "querybatch": 10
+              },
+              "misses": [],
+              "components": 1000,
+              "affected": 207,
+              "coverage": "complete",
+              "verdict_digest": "60316ad6057eec9215d7beee1628921c833fd63db62a6c1ff35bb48b179413b7",
+              "counts": {
+                "components": 1000,
+                "occurrences": 1000,
+                "advisories": 207,
+                "affected": 207,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 35622912,
+              "peak_rss": 40828928
+            },
+            {
+              "seconds": 4.578,
+              "requests": {
+                "querybatch": 10
+              },
+              "misses": [],
+              "components": 1000,
+              "affected": 207,
+              "coverage": "complete",
+              "verdict_digest": "60316ad6057eec9215d7beee1628921c833fd63db62a6c1ff35bb48b179413b7",
+              "counts": {
+                "components": 1000,
+                "occurrences": 1000,
+                "advisories": 207,
+                "affected": 207,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 39657472,
+              "peak_rss": 41562112
+            },
+            {
+              "seconds": 4.5873,
+              "requests": {
+                "querybatch": 10
+              },
+              "misses": [],
+              "components": 1000,
+              "affected": 207,
+              "coverage": "complete",
+              "verdict_digest": "60316ad6057eec9215d7beee1628921c833fd63db62a6c1ff35bb48b179413b7",
+              "counts": {
+                "components": 1000,
+                "occurrences": 1000,
+                "advisories": 207,
+                "affected": 207,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 41562112,
+              "peak_rss": 41873408
+            }
+          ],
+          "fixture_meta": {
+            "sample": "syn-1000-c",
+            "kind": "synthetic",
+            "recorded_at": "2026-12-13T09:32:27Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "target_components": 1000,
+              "picked": 1000,
+              "pool_available": 5053,
+              "shortfall": 0,
+              "kind": "synthetic",
+              "bytes": 75057
+            },
+            "components": 1000,
+            "advisories": 207,
+            "affected": 207,
+            "coverage": "complete",
+            "verdict_digest": "60316ad6057eec9215d7beee1628921c833fd63db62a6c1ff35bb48b179413b7",
+            "counts": {
+              "components": 1000,
+              "occurrences": 1000,
+              "advisories": 207,
+              "affected": 207,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 10,
+              "detail": 152
+            },
+            "live_requests": 162,
+            "frozen_requests": 162,
+            "failures": [],
+            "record_seconds": 46.7
+          }
+        }
+      }
+    },
+    {
+      "sample": "syn-5000-a",
+      "kind": "synthetic",
+      "input": {
+        "target_components": 5000,
+        "picked": 5000,
+        "pool_available": 5053,
+        "shortfall": 0,
+        "kind": "synthetic",
+        "bytes": 427974
+      },
+      "states": {
+        "cold": {
+          "sample": "syn-5000-a",
+          "state": "cold",
+          "repeats": 3,
+          "live": false,
+          "warmup": null,
+          "runs": [
+            {
+              "seconds": 25.2292,
+              "requests": {
+                "querybatch": 50,
+                "detail": 545
+              },
+              "misses": [],
+              "components": 5000,
+              "affected": 1055,
+              "coverage": "complete",
+              "verdict_digest": "43f465f503daaf7bbf7e2e811faf115af476c922d207ef536e9bb7d7adcb7f50",
+              "counts": {
+                "components": 5000,
+                "occurrences": 5000,
+                "advisories": 1055,
+                "affected": 1055,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 36786176,
+              "peak_rss": 58609664
+            },
+            {
+              "seconds": 25.0082,
+              "requests": {
+                "querybatch": 50,
+                "detail": 545
+              },
+              "misses": [],
+              "components": 5000,
+              "affected": 1055,
+              "coverage": "complete",
+              "verdict_digest": "43f465f503daaf7bbf7e2e811faf115af476c922d207ef536e9bb7d7adcb7f50",
+              "counts": {
+                "components": 5000,
+                "occurrences": 5000,
+                "advisories": 1055,
+                "affected": 1055,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 52621312,
+              "peak_rss": 58695680
+            },
+            {
+              "seconds": 24.7683,
+              "requests": {
+                "querybatch": 50,
+                "detail": 545
+              },
+              "misses": [],
+              "components": 5000,
+              "affected": 1055,
+              "coverage": "complete",
+              "verdict_digest": "43f465f503daaf7bbf7e2e811faf115af476c922d207ef536e9bb7d7adcb7f50",
+              "counts": {
+                "components": 5000,
+                "occurrences": 5000,
+                "advisories": 1055,
+                "affected": 1055,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 53813248,
+              "peak_rss": 58859520
+            }
+          ],
+          "fixture_meta": {
+            "sample": "syn-5000-a",
+            "kind": "synthetic",
+            "recorded_at": "2026-12-13T09:36:05Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "target_components": 5000,
+              "picked": 5000,
+              "pool_available": 5053,
+              "shortfall": 0,
+              "kind": "synthetic",
+              "bytes": 427974
+            },
+            "components": 5000,
+            "advisories": 1055,
+            "affected": 1055,
+            "coverage": "complete",
+            "verdict_digest": "43f465f503daaf7bbf7e2e811faf115af476c922d207ef536e9bb7d7adcb7f50",
+            "counts": {
+              "components": 5000,
+              "occurrences": 5000,
+              "advisories": 1055,
+              "affected": 1055,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 50,
+              "detail": 545
+            },
+            "live_requests": 595,
+            "frozen_requests": 595,
+            "failures": [],
+            "record_seconds": 215.868
+          }
+        },
+        "warm": {
+          "sample": "syn-5000-a",
+          "state": "warm",
+          "repeats": 3,
+          "live": false,
+          "warmup": {
+            "seconds": 24.7848,
+            "requests": {
+              "querybatch": 50,
+              "detail": 545
+            },
+            "misses": [],
+            "components": 5000,
+            "affected": 1055,
+            "coverage": "complete",
+            "verdict_digest": "43f465f503daaf7bbf7e2e811faf115af476c922d207ef536e9bb7d7adcb7f50",
+            "rss_before": 49221632,
+            "peak_rss": 61194240
+          },
+          "runs": [
+            {
+              "seconds": 22.7586,
+              "requests": {
+                "querybatch": 50
+              },
+              "misses": [],
+              "components": 5000,
+              "affected": 1055,
+              "coverage": "complete",
+              "verdict_digest": "43f465f503daaf7bbf7e2e811faf115af476c922d207ef536e9bb7d7adcb7f50",
+              "counts": {
+                "components": 5000,
+                "occurrences": 5000,
+                "advisories": 1055,
+                "affected": 1055,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 35684352,
+              "peak_rss": 56471552
+            },
+            {
+              "seconds": 23.3622,
+              "requests": {
+                "querybatch": 50
+              },
+              "misses": [],
+              "components": 5000,
+              "affected": 1055,
+              "coverage": "complete",
+              "verdict_digest": "43f465f503daaf7bbf7e2e811faf115af476c922d207ef536e9bb7d7adcb7f50",
+              "counts": {
+                "components": 5000,
+                "occurrences": 5000,
+                "advisories": 1055,
+                "affected": 1055,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 49922048,
+              "peak_rss": 57110528
+            },
+            {
+              "seconds": 23.3112,
+              "requests": {
+                "querybatch": 50
+              },
+              "misses": [],
+              "components": 5000,
+              "affected": 1055,
+              "coverage": "complete",
+              "verdict_digest": "43f465f503daaf7bbf7e2e811faf115af476c922d207ef536e9bb7d7adcb7f50",
+              "counts": {
+                "components": 5000,
+                "occurrences": 5000,
+                "advisories": 1055,
+                "affected": 1055,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 51240960,
+              "peak_rss": 58486784
+            }
+          ],
+          "fixture_meta": {
+            "sample": "syn-5000-a",
+            "kind": "synthetic",
+            "recorded_at": "2026-12-13T09:36:05Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "target_components": 5000,
+              "picked": 5000,
+              "pool_available": 5053,
+              "shortfall": 0,
+              "kind": "synthetic",
+              "bytes": 427974
+            },
+            "components": 5000,
+            "advisories": 1055,
+            "affected": 1055,
+            "coverage": "complete",
+            "verdict_digest": "43f465f503daaf7bbf7e2e811faf115af476c922d207ef536e9bb7d7adcb7f50",
+            "counts": {
+              "components": 5000,
+              "occurrences": 5000,
+              "advisories": 1055,
+              "affected": 1055,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 50,
+              "detail": 545
+            },
+            "live_requests": 595,
+            "frozen_requests": 595,
+            "failures": [],
+            "record_seconds": 215.868
+          }
+        }
+      }
+    },
+    {
+      "sample": "syn-5000-b",
+      "kind": "synthetic",
+      "input": {
+        "target_components": 5000,
+        "picked": 5000,
+        "pool_available": 5053,
+        "shortfall": 0,
+        "kind": "synthetic",
+        "bytes": 422891
+      },
+      "states": {
+        "cold": {
+          "sample": "syn-5000-b",
+          "state": "cold",
+          "repeats": 3,
+          "live": false,
+          "warmup": null,
+          "runs": [
+            {
+              "seconds": 25.4955,
+              "requests": {
+                "querybatch": 50,
+                "detail": 524
+              },
+              "misses": [],
+              "components": 5000,
+              "affected": 1045,
+              "coverage": "complete",
+              "verdict_digest": "d8410422f58d1215c4cc8a587f334acf2b1abe8dc906cc3be6fb5974ddaf3bbc",
+              "counts": {
+                "components": 5000,
+                "occurrences": 5000,
+                "advisories": 1045,
+                "affected": 1045,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 35655680,
+              "peak_rss": 57851904
+            },
+            {
+              "seconds": 25.3433,
+              "requests": {
+                "querybatch": 50,
+                "detail": 524
+              },
+              "misses": [],
+              "components": 5000,
+              "affected": 1045,
+              "coverage": "complete",
+              "verdict_digest": "d8410422f58d1215c4cc8a587f334acf2b1abe8dc906cc3be6fb5974ddaf3bbc",
+              "counts": {
+                "components": 5000,
+                "occurrences": 5000,
+                "advisories": 1045,
+                "affected": 1045,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 50401280,
+              "peak_rss": 58130432
+            },
+            {
+              "seconds": 24.5006,
+              "requests": {
+                "querybatch": 50,
+                "detail": 524
+              },
+              "misses": [],
+              "components": 5000,
+              "affected": 1045,
+              "coverage": "complete",
+              "verdict_digest": "d8410422f58d1215c4cc8a587f334acf2b1abe8dc906cc3be6fb5974ddaf3bbc",
+              "counts": {
+                "components": 5000,
+                "occurrences": 5000,
+                "advisories": 1045,
+                "affected": 1045,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 52232192,
+              "peak_rss": 58290176
+            }
+          ],
+          "fixture_meta": {
+            "sample": "syn-5000-b",
+            "kind": "synthetic",
+            "recorded_at": "2026-12-13T09:39:04Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "target_components": 5000,
+              "picked": 5000,
+              "pool_available": 5053,
+              "shortfall": 0,
+              "kind": "synthetic",
+              "bytes": 422891
+            },
+            "components": 5000,
+            "advisories": 1045,
+            "affected": 1045,
+            "coverage": "complete",
+            "verdict_digest": "d8410422f58d1215c4cc8a587f334acf2b1abe8dc906cc3be6fb5974ddaf3bbc",
+            "counts": {
+              "components": 5000,
+              "occurrences": 5000,
+              "advisories": 1045,
+              "affected": 1045,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 50,
+              "detail": 524
+            },
+            "live_requests": 574,
+            "frozen_requests": 574,
+            "failures": [],
+            "record_seconds": 172.536
+          }
+        },
+        "warm": {
+          "sample": "syn-5000-b",
+          "state": "warm",
+          "repeats": 3,
+          "live": false,
+          "warmup": {
+            "seconds": 24.3055,
+            "requests": {
+              "querybatch": 50,
+              "detail": 524
+            },
+            "misses": [],
+            "components": 5000,
+            "affected": 1045,
+            "coverage": "complete",
+            "verdict_digest": "d8410422f58d1215c4cc8a587f334acf2b1abe8dc906cc3be6fb5974ddaf3bbc",
+            "rss_before": 54177792,
+            "peak_rss": 61300736
+          },
+          "runs": [
+            {
+              "seconds": 23.2581,
+              "requests": {
+                "querybatch": 50
+              },
+              "misses": [],
+              "components": 5000,
+              "affected": 1045,
+              "coverage": "complete",
+              "verdict_digest": "d8410422f58d1215c4cc8a587f334acf2b1abe8dc906cc3be6fb5974ddaf3bbc",
+              "counts": {
+                "components": 5000,
+                "occurrences": 5000,
+                "advisories": 1045,
+                "affected": 1045,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 36827136,
+              "peak_rss": 58822656
+            },
+            {
+              "seconds": 23.2517,
+              "requests": {
+                "querybatch": 50
+              },
+              "misses": [],
+              "components": 5000,
+              "affected": 1045,
+              "coverage": "complete",
+              "verdict_digest": "d8410422f58d1215c4cc8a587f334acf2b1abe8dc906cc3be6fb5974ddaf3bbc",
+              "counts": {
+                "components": 5000,
+                "occurrences": 5000,
+                "advisories": 1045,
+                "affected": 1045,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 50556928,
+              "peak_rss": 58822656
+            },
+            {
+              "seconds": 22.4889,
+              "requests": {
+                "querybatch": 50
+              },
+              "misses": [],
+              "components": 5000,
+              "affected": 1045,
+              "coverage": "complete",
+              "verdict_digest": "d8410422f58d1215c4cc8a587f334acf2b1abe8dc906cc3be6fb5974ddaf3bbc",
+              "counts": {
+                "components": 5000,
+                "occurrences": 5000,
+                "advisories": 1045,
+                "affected": 1045,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 50216960,
+              "peak_rss": 58822656
+            }
+          ],
+          "fixture_meta": {
+            "sample": "syn-5000-b",
+            "kind": "synthetic",
+            "recorded_at": "2026-12-13T09:39:04Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "target_components": 5000,
+              "picked": 5000,
+              "pool_available": 5053,
+              "shortfall": 0,
+              "kind": "synthetic",
+              "bytes": 422891
+            },
+            "components": 5000,
+            "advisories": 1045,
+            "affected": 1045,
+            "coverage": "complete",
+            "verdict_digest": "d8410422f58d1215c4cc8a587f334acf2b1abe8dc906cc3be6fb5974ddaf3bbc",
+            "counts": {
+              "components": 5000,
+              "occurrences": 5000,
+              "advisories": 1045,
+              "affected": 1045,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 50,
+              "detail": 524
+            },
+            "live_requests": 574,
+            "frozen_requests": 574,
+            "failures": [],
+            "record_seconds": 172.536
+          }
+        }
+      }
+    },
+    {
+      "sample": "syn-5000-c",
+      "kind": "synthetic",
+      "input": {
+        "target_components": 5000,
+        "picked": 5000,
+        "pool_available": 5053,
+        "shortfall": 0,
+        "kind": "synthetic",
+        "bytes": 427981
+      },
+      "states": {
+        "cold": {
+          "sample": "syn-5000-c",
+          "state": "cold",
+          "repeats": 3,
+          "live": false,
+          "warmup": null,
+          "runs": [
+            {
+              "seconds": 29.6864,
+              "requests": {
+                "querybatch": 50,
+                "detail": 545
+              },
+              "misses": [],
+              "components": 5000,
+              "affected": 1062,
+              "coverage": "complete",
+              "verdict_digest": "b5016b25444c1bcb2f002a305d2cfbcdd6ba40a7eac8ea95eac148ebceeffc7a",
+              "counts": {
+                "components": 5000,
+                "occurrences": 5000,
+                "advisories": 1062,
+                "affected": 1062,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 36761600,
+              "peak_rss": 58019840
+            },
+            {
+              "seconds": 25.276,
+              "requests": {
+                "querybatch": 50,
+                "detail": 545
+              },
+              "misses": [],
+              "components": 5000,
+              "affected": 1062,
+              "coverage": "complete",
+              "verdict_digest": "b5016b25444c1bcb2f002a305d2cfbcdd6ba40a7eac8ea95eac148ebceeffc7a",
+              "counts": {
+                "components": 5000,
+                "occurrences": 5000,
+                "advisories": 1062,
+                "affected": 1062,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 52056064,
+              "peak_rss": 58707968
+            },
+            {
+              "seconds": 25.3049,
+              "requests": {
+                "querybatch": 50,
+                "detail": 545
+              },
+              "misses": [],
+              "components": 5000,
+              "affected": 1062,
+              "coverage": "complete",
+              "verdict_digest": "b5016b25444c1bcb2f002a305d2cfbcdd6ba40a7eac8ea95eac148ebceeffc7a",
+              "counts": {
+                "components": 5000,
+                "occurrences": 5000,
+                "advisories": 1062,
+                "affected": 1062,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 52264960,
+              "peak_rss": 58822656
+            }
+          ],
+          "fixture_meta": {
+            "sample": "syn-5000-c",
+            "kind": "synthetic",
+            "recorded_at": "2026-12-13T09:41:55Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "target_components": 5000,
+              "picked": 5000,
+              "pool_available": 5053,
+              "shortfall": 0,
+              "kind": "synthetic",
+              "bytes": 427981
+            },
+            "components": 5000,
+            "advisories": 1062,
+            "affected": 1062,
+            "coverage": "complete",
+            "verdict_digest": "b5016b25444c1bcb2f002a305d2cfbcdd6ba40a7eac8ea95eac148ebceeffc7a",
+            "counts": {
+              "components": 5000,
+              "occurrences": 5000,
+              "advisories": 1062,
+              "affected": 1062,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 50,
+              "detail": 545
+            },
+            "live_requests": 595,
+            "frozen_requests": 595,
+            "failures": [],
+            "record_seconds": 165.107
+          }
+        },
+        "warm": {
+          "sample": "syn-5000-c",
+          "state": "warm",
+          "repeats": 3,
+          "live": false,
+          "warmup": {
+            "seconds": 25.1709,
+            "requests": {
+              "querybatch": 50,
+              "detail": 545
+            },
+            "misses": [],
+            "components": 5000,
+            "affected": 1062,
+            "coverage": "complete",
+            "verdict_digest": "b5016b25444c1bcb2f002a305d2cfbcdd6ba40a7eac8ea95eac148ebceeffc7a",
+            "rss_before": 54423552,
+            "peak_rss": 61952000
+          },
+          "runs": [
+            {
+              "seconds": 23.2822,
+              "requests": {
+                "querybatch": 50
+              },
+              "misses": [],
+              "components": 5000,
+              "affected": 1062,
+              "coverage": "complete",
+              "verdict_digest": "b5016b25444c1bcb2f002a305d2cfbcdd6ba40a7eac8ea95eac148ebceeffc7a",
+              "counts": {
+                "components": 5000,
+                "occurrences": 5000,
+                "advisories": 1062,
+                "affected": 1062,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 36909056,
+              "peak_rss": 56942592
+            },
+            {
+              "seconds": 23.8192,
+              "requests": {
+                "querybatch": 50
+              },
+              "misses": [],
+              "components": 5000,
+              "affected": 1062,
+              "coverage": "complete",
+              "verdict_digest": "b5016b25444c1bcb2f002a305d2cfbcdd6ba40a7eac8ea95eac148ebceeffc7a",
+              "counts": {
+                "components": 5000,
+                "occurrences": 5000,
+                "advisories": 1062,
+                "affected": 1062,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 50450432,
+              "peak_rss": 57581568
+            },
+            {
+              "seconds": 23.415,
+              "requests": {
+                "querybatch": 50
+              },
+              "misses": [],
+              "components": 5000,
+              "affected": 1062,
+              "coverage": "complete",
+              "verdict_digest": "b5016b25444c1bcb2f002a305d2cfbcdd6ba40a7eac8ea95eac148ebceeffc7a",
+              "counts": {
+                "components": 5000,
+                "occurrences": 5000,
+                "advisories": 1062,
+                "affected": 1062,
+                "unknown": 0,
+                "not_affected": 0,
+                "unscanned": 0,
+                "incomplete_lookups": 0
+              },
+              "rss_before": 52690944,
+              "peak_rss": 58306560
+            }
+          ],
+          "fixture_meta": {
+            "sample": "syn-5000-c",
+            "kind": "synthetic",
+            "recorded_at": "2026-12-13T09:41:55Z",
+            "osv_base_url": "https://api.osv.dev",
+            "scan_config": {
+              "scope": "version",
+              "workers": 8,
+              "batch_size": 100,
+              "public": {
+                "mode": "all",
+                "packages": []
+              }
+            },
+            "input": {
+              "target_components": 5000,
+              "picked": 5000,
+              "pool_available": 5053,
+              "shortfall": 0,
+              "kind": "synthetic",
+              "bytes": 427981
+            },
+            "components": 5000,
+            "advisories": 1062,
+            "affected": 1062,
+            "coverage": "complete",
+            "verdict_digest": "b5016b25444c1bcb2f002a305d2cfbcdd6ba40a7eac8ea95eac148ebceeffc7a",
+            "counts": {
+              "components": 5000,
+              "occurrences": 5000,
+              "advisories": 1062,
+              "affected": 1062,
+              "unknown": 0,
+              "not_affected": 0,
+              "unscanned": 0,
+              "incomplete_lookups": 0
+            },
+            "requests": {
+              "querybatch": 50,
+              "detail": 545
+            },
+            "live_requests": 595,
+            "frozen_requests": 595,
+            "failures": [],
+            "record_seconds": 165.107
+          }
+        }
+      }
+    }
+  ]
+}

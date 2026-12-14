@@ -1,0 +1,93 @@
+{
+  "base": "http://127.0.0.1:8766",
+  "lease_seconds": 5,
+  "steps": [
+    {
+      "step": "submit_job",
+      "status": 202,
+      "state": "queued",
+      "location": "/v1/jobs/7d9dd3da08e34418e23e25fed3939784",
+      "elapsed_ms": 257.0
+    },
+    {
+      "step": "worker_claimed",
+      "state": "running",
+      "attempts": 1,
+      "pid": 20288
+    },
+    {
+      "step": "worker_killed",
+      "killed_pid": 20288,
+      "state": "running",
+      "attempts": 1,
+      "scan_id": null
+    },
+    {
+      "step": "recovered_by_second_worker",
+      "state": "succeeded",
+      "exit_code": 0,
+      "scan_id": "ab345e68640b674e803a74f7734162338aff710336e466885c0a71eee7f4749c",
+      "attempts": 2,
+      "worker_log": "worker LAPTOP-6PQJTM30:14036 lease 5s\nclaimed 7d9dd3da08e34418e23e25fed3939784 attempt 2/3 package-lock.json\n7d9dd3da08e34418e23e25fed3939784: succeeded -> ab345e68640b674e803a74f7734162338aff710336e466885c0a71eee7f4749c\nsucceeded"
+    },
+    {
+      "step": "read_scan",
+      "status": 200,
+      "affected": 6,
+      "exit_code": 1,
+      "elapsed_ms": 34.8
+    },
+    {
+      "step": "cancel_queued",
+      "cancel_status": 202,
+      "state": "cancelled",
+      "worker_exit": 0,
+      "state_after_worker": "cancelled",
+      "elapsed_ms": 96.2
+    },
+    {
+      "step": "timeout_first_attempt",
+      "state": "queued",
+      "attempts": 1,
+      "error": "scan_timeout"
+    },
+    {
+      "step": "timeout_exhausted",
+      "state": "failed",
+      "attempts": 2,
+      "error": "scan_timeout"
+    },
+    {
+      "step": "two_workers",
+      "left": "succeeded",
+      "right": "succeeded",
+      "left_scan": "ef13c510829474167f8ccd899de68d29eb7371ce28ccacc32484ef8f580ce142",
+      "right_scan": "87c8466181ef106d9c471e3f8e62f49f6a3ef156d0f612b6cc859ff5bd7ea804"
+    },
+    {
+      "step": "submit_repo_job",
+      "status": 202,
+      "source": "repo",
+      "input_name": "package-lock.json"
+    },
+    {
+      "step": "repo_job_scanned",
+      "state": "succeeded",
+      "scan_id": "b3e23f6275d1231e8120c60cf144da5e8e4a00c7302b7695ec377ca160eb2fb8",
+      "error": null
+    },
+    {
+      "step": "database",
+      "jobs_by_state": {
+        "cancelled": 1,
+        "failed": 1,
+        "succeeded": 4
+      },
+      "jobs_this_run": 6,
+      "scans_this_run": 4,
+      "jobs_with_scan": 4
+    }
+  ],
+  "job_id": "7d9dd3da08e34418e23e25fed3939784",
+  "scan_id": "ab345e68640b674e803a74f7734162338aff710336e466885c0a71eee7f4749c"
+}

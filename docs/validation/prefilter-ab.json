@@ -1,0 +1,74 @@
+{
+  "checked_at": "2026-12-09T13:50:13.845435+00:00",
+  "api": "https://api.osv.dev/v1/querybatch",
+  "packages": 8,
+  "single_digit_count": 5,
+  "removed_share": 0.7171,
+  "all_subsets": true,
+  "rows": [
+    {
+      "package": "npm:lodash@4.17.20",
+      "package_scope": 10,
+      "version_scope": 4,
+      "removed": 6,
+      "subset": true,
+      "single_digit": true
+    },
+    {
+      "package": "npm:express@4.17.1",
+      "package_scope": 5,
+      "version_scope": 2,
+      "removed": 3,
+      "subset": true,
+      "single_digit": true
+    },
+    {
+      "package": "npm:axios@0.21.1",
+      "package_scope": 56,
+      "version_scope": 24,
+      "removed": 32,
+      "subset": true,
+      "single_digit": false
+    },
+    {
+      "package": "npm:minimist@1.2.0",
+      "package_scope": 2,
+      "version_scope": 2,
+      "removed": 0,
+      "subset": true,
+      "single_digit": true
+    },
+    {
+      "package": "npm:node-fetch@2.6.0",
+      "package_scope": 3,
+      "version_scope": 2,
+      "removed": 1,
+      "subset": true,
+      "single_digit": true
+    },
+    {
+      "package": "PyPI:pyyaml@5.4",
+      "package_scope": 8,
+      "version_scope": 0,
+      "removed": 8,
+      "subset": true,
+      "single_digit": true
+    },
+    {
+      "package": "PyPI:django@3.2.0",
+      "package_scope": 324,
+      "version_scope": 66,
+      "removed": 258,
+      "subset": true,
+      "single_digit": false
+    },
+    {
+      "package": "PyPI:tensorflow@2.8.0",
+      "package_scope": 861,
+      "version_scope": 259,
+      "removed": 602,
+      "subset": true,
+      "single_digit": false
+    }
+  ]
+}

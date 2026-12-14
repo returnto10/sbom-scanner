@@ -1,0 +1,12 @@
+{
+  "id": "real-axios",
+  "url": "https://raw.githubusercontent.com/axios/axios/v1.6.0/package-lock.json",
+  "ref": "v1.6.0",
+  "ref_kind": "tag",
+  "http_status": 200,
+  "fetched_at": "2026-12-13T09:02:01Z",
+  "sha256": "cf36031a287963f632e56605703a798124964751c3646602fed49c7c7c8dbb5c",
+  "bytes": 1625098,
+  "license": "MIT",
+  "license_status": "declared"
+}
