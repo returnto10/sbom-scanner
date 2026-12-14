@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self' https://raw.githubusercontent.com https://api.osv.dev; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>SBOM Scanner · 依赖扫描</title>
+<link rel="icon" href="./mark.svg">
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.js"></script>
+</head>
+<body>
+<header><div class="bar"><a class="brand" href="#scan"><img alt="" src="mark.svg" width="38" height="38">SBOM Scanner</a>
+<nav><a href="#scan">依赖扫描</a><a href="#history">历史记录</a><a href="#help">使用指南</a></nav>
+<a class="github" target="_blank" rel="noopener" href="https://github.com/returnto10/sbom-scanner"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path fill="currentColor" d="M12 1a11 11 0 0 0-3.5 21.43c.55.1.75-.24.75-.53v-2.1c-3.06.67-3.7-1.3-3.7-1.3-.5-1.28-1.23-1.62-1.23-1.62-1-.68.08-.67.08-.67 1.1.08 1.69 1.14 1.69 1.14.98 1.69 2.58 1.2 3.2.92.1-.7.38-1.2.7-1.48-2.45-.28-5.02-1.22-5.02-5.44 0-1.2.43-2.18 1.14-2.95-.12-.28-.5-1.4.1-2.9 0 0 .93-.3 3.03 1.12a10.5 10.5 0 0 1 5.52 0c2.1-1.42 3.02-1.12 3.02-1.12.61 1.5.23 2.62.12 2.9.7.77 1.13 1.75 1.13 2.95 0 4.23-2.58 5.15-5.04 5.42.4.35.75 1.02.75 2.07v3.06c0 .3.2.64.76.53A11 11 0 0 0 12 1Z"/></svg>GitHub ↗</a>
+</div></header>
+<main>
+<section id="scan">
+<div class="intro"><div><div class="eyebrow"><i></i> SOFTWARE BILL OF MATERIALS</div>
+<h1>扫描项目依赖</h1>
+<p>生成软件物料清单，核对已知漏洞，追踪升级前后的变化。</p></div>
+<svg class="hero" viewBox="0 0 330 148" fill="none" aria-hidden="true">
+<defs><pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#b9ccc5"/></pattern>
+<g id="box" stroke="#347b66" stroke-width="1.6" stroke-linejoin="round"><path d="M0 -18 20 -7 0 5 -20 -7Z" fill="#ecfbec"/><path d="M0 5 -20 -7V15L0 27Z" fill="#acdabe"/><path d="M0 5 20 -7V15L0 27Z" fill="#70b896"/><path d="M-10 -12 10 0V8"/></g></defs>
+<path fill="url(#dots)" d="M0 0h330v148H0z"/>
+<g stroke="#7aa999" stroke-width="1.6" stroke-dasharray="5 4"><path d="M62 53 167 110 272 53M64 108 173 46 275 108"/></g>
+<use href="#box" x="64" y="38"/><use href="#box" x="269" y="36"/><use href="#box" x="66" y="103"/>
+<g transform="translate(166 63) scale(2.4)"><use href="#box"/></g>
+<path d="M215 68q12 10 28 11v17q0 23-28 36-28-13-28-36V79q16-1 28-11Z" fill="#165c49" stroke="#f5faf7" stroke-width="4"/>
+<path d="m203 98 9 9 16-18" stroke="#c5ffbc" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></div>
+<form id="form" class="card">
+<div class="switch"><button type="button" id="repoTab" aria-pressed="true">GitHub 仓库</button><button type="button" id="fileTab" aria-pressed="false">本地文件</button></div>
+<fieldset id="fields">
+<div id="remote">
+<div class="pair"><label>公开仓库地址<input id="url" type="url" placeholder="https://github.com/owner/repository" autocomplete="off"></label>
+<label>清单路径<input id="path" value="package-lock.json" list="paths" autocomplete="off"></label></div>
+<datalist id="paths"><option value="package-lock.json"><option value="requirements.txt"></datalist>
+<div class="hints"><button type="button" class="link" id="example">填入本项目地址 ↗</button><span>读取默认分支，支持子目录</span></div>
+</div>
+<label id="local" hidden>选择清单文件<input id="file" type="file" accept=".json,.txt"><small>文件内容在本机处理，不上传清单原文。</small></label>
+<div class="flags">
+<label><input type="checkbox" id="consent"><span>查询 OSV 漏洞公告<small>我有权扫描该项目，并允许发送公开包名、版本及公告查询信息。未勾选时只生成清单。</small></span></label>
+<label><input type="checkbox" id="remember"><span>在此浏览器保存结果<small>可供历史对比。公共设备请保持关闭。</small></span></label>
+</div>
+<label id="compareBox" hidden>与历史报告对比<select id="compare"></select></label>
+</fieldset>
+<div class="action"><span>npm v2 / v3 · PyPI 固定版本 · 最大 8 MiB</span>
+<button id="cancel" type="button" hidden>取消任务</button>
+<button id="run" class="primary" type="submit">生成清单 <span>→</span></button></div>
+<div id="progress" role="status" hidden></div>
+</form>
+</section>
+<section id="history" hidden><h1>历史记录</h1><p>选中一条作为基线，再扫描更新后的清单。记录仅在此浏览器中可见。</p>
+<button id="clear">删除全部记录</button><div id="records"></div></section>
+<section id="result" hidden><div class="row"><h2 id="reportTitle"></h2><button id="back">新建扫描</button></div>
+<div id="report"></div></section>
+<section id="help" hidden><h1>使用指南</h1>
+<article class="card"><h2>01　选择依赖清单</h2><p>输入有权扫描的公开 GitHub 仓库首页地址，指定默认分支的清单路径，如 frontend/package-lock.json。每次读取一个文件，不下载源代码。私有仓库请改用本地文件。支持 npm 锁文件 v2/v3 和精确固定版本的 requirements*.txt。</p>
+<h2>02　选择是否查询公告</h2><p>默认只在浏览器生成清单。启用查询后，浏览器直接向 OSV 发送允许查询的包名、版本，并按公告 ID 请求详情。请勿为含私有包名的项目开启此选项。需要精细控制时使用 CLI 的 --public-file。</p>
+<h2>03　阅读与复查</h2><p>先检查覆盖状态。未查询、上游请求失败、依赖关系不完整或无法判定都可能造成部分覆盖。PyPI 清单缺少完整依赖图，通常显示部分覆盖。修复候选来自公告，升级后请重新测试兼容性。</p>
+<p>在历史记录中选择基线后再次扫描。公告消失不代表修复。报告可下载为 HTML、JSON、CycloneDX 或 SARIF。原始快照在任务结束后释放，长期留证与离线重放请使用 CLI。</p>
+<h2>数据与限制</h2><p>首次运行需加载约 12 MB 的 Python 环境。单次任务最多发出 800 次 OSV 请求，超时可取消重试。历史默认仅在当前页面停留期间可用。选择保存时，最多保留最近 10 份报告在当前浏览器的站点存储中，可能包含内部包名和路径。共享设备、敏感项目请使用本机 CLI。</p></article></section>
+</main>
+<footer><span>SBOM Scanner · Python / WebAssembly</span><a href="https://github.com/returnto10/sbom-scanner/blob/main/THIRD_PARTY_NOTICES.md">第三方许可 ↗</a></footer>
+</body></html>
