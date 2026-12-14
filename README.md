@@ -134,7 +134,7 @@ curl.exe -s http://127.0.0.1:8765/healthz
 
 主分支推送后，[依赖工作流](.github/workflows/dependencies.yml) 独立检查本仓库 npm 锁文件和 Python 直接运行依赖，只允许外发[已审核的公开包名](.github/public-packages.txt)。在 Actions → Dependency scan 的运行页下载 `dependency-reports`，报告保留 7 天。命中、未查询、未知或查询失败会令该任务失败。单独的依赖图缺失以部分覆盖警告呈现，原 CLI 退出码保持不变。
 
-主分支 CI 成功后，[Pages 工作流](.github/workflows/pages.yml) 构建并部署 `dist/site`。首次需在 Settings → Pages → Source 选择 GitHub Actions。也可在 Actions → Pages 手动运行。开发者可用 `python tools/build_web.py --serve` 启动本机页面，使用 Node.js 22 执行 `node --test tests/browser_inputs.mjs` 验证输入边界。
+主分支 CI 成功后，[Pages 工作流](.github/workflows/pages.yml) 构建 `dist/site`。使用分支发布时会核对 `gh-pages` 中已发布的文件，有差异时明确报错，不自动覆盖分支。要随主分支自动部署，在 Settings → Pages → Source 选择 GitHub Actions，再从 Actions → Pages → Run workflow 运行一次。开发者可用 `python tools/build_web.py --serve` 启动本机页面，使用 Node.js 22 执行 `node --test tests/browser_inputs.mjs` 验证输入边界。
 
 ```powershell
 .venv/Scripts/python.exe -m pip install -r requirements-dev.txt

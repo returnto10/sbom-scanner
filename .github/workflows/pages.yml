@@ -25,7 +25,22 @@ jobs:
         github.event.workflow_run.head_sha == github.sha))
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: read
+    outputs:
+      source: ${{ steps.source.outputs.mode }}
     steps:
+      - name: Check configured Pages source
+        id: source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mode=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq '.build_type')
+          case "$mode" in
+            workflow|legacy) echo "mode=$mode" >> "$GITHUB_OUTPUT" ;;
+            *) echo "::error::Check the publishing source in Settings > Pages"; exit 1 ;;
+          esac
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
@@ -37,12 +52,25 @@ jobs:
           node-version: '22'
       - run: node --test tests/browser_inputs.mjs
       - run: python tools/build_web.py
+      - name: Retrieve the published branch for comparison
+        if: steps.source.outputs.mode == 'legacy'
+        uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: published
+          persist-credentials: false
+      - name: Check the static site against the branch
+        if: steps.source.outputs.mode == 'legacy'
+        run: |
+          python tools/check_site.py dist/site published
+          echo "当前由 gh-pages 分支发布。若要随 main 自动更新，请在 Settings → Pages → Source 选择 GitHub Actions。" >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-pages-artifact@v4
         with:
           path: dist/site
 
   deploy:
     needs: build
+    if: needs.build.outputs.source == 'workflow'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:

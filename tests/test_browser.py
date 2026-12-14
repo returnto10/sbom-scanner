@@ -4,13 +4,32 @@ from pathlib import Path
 import sys
 import tomllib
 import unittest
+from tempfile import TemporaryDirectory
+from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'web'))
 from browser_scan import evaluate
+sys.path.insert(0, str(ROOT / 'tools'))
+from check_site import compare
 
 
 class BrowserScanTests(unittest.TestCase):
+    def test_branch_site_detects_drift_across_platforms(self):
+        with TemporaryDirectory() as tmp:
+            built, published = Path(tmp) / 'build', Path(tmp) / 'pages'
+            for directory, body in [(built, b'x = 1\n'), (published, b'x = 1\r\n')]:
+                directory.mkdir()
+                with ZipFile(directory / 'scanner.zip', 'w') as archive:
+                    archive.writestr('main.py', body)
+            (published / '.nojekyll').touch()
+            self.assertEqual(compare(built, published), [])
+            (built / 'worker.js').write_bytes(b'changed')
+            self.assertEqual(compare(built, published), ['worker.js'])
+            with ZipFile(published / 'scanner.zip', 'w') as archive:
+                archive.writestr('main.py', b'x = 2\n')
+            self.assertEqual(compare(built, published), ['scanner.zip', 'worker.js'])
+
     def test_dependency_pins(self):
         pins = tomllib.loads((ROOT / 'pyproject.toml').read_text('utf8'))['project']['dependencies']
         self.assertIn('semver==3.1.3', pins)
